@@ -126,6 +126,8 @@ ol,ul{padding-left:22px} li{margin:6px 0}
   <div class="note" style="margin-top:6px">Tap a key while it plays and the music glides into the new key. Left / Right arrow keys also move the key.</div>
 
   <div id="patternBox">
+  <h2>Time signature</h2>
+  <div class="chips" id="times"></div>
   <h2>Chord pattern</h2>
   <div class="chips" id="progs"></div>
   <div class="row" style="margin-top:8px"><button id="nextProg" style="flex:1">Try next pattern &#9654;</button></div>
@@ -179,8 +181,10 @@ ol,ul{padding-left:22px} li{margin:6px 0}
   <h2>Chord chart for a song</h2>
   <div class="card">
     <div class="row" style="margin-bottom:8px">
-      <label for="chKey" class="muted">These chords are written in the key of</label>
+      <label for="chKey" class="muted">Written in the key of</label>
       <select id="chKey"></select>
+      <label for="chTime" class="muted">Time</label>
+      <select id="chTime"><option value="4/4">4/4 (most songs)</option><option value="3/4">3/4 (waltz hymns)</option><option value="6/8">6/8 (rocking hymns)</option></select>
     </div>
     <textarea id="chText" spellcheck="false" placeholder="Verse: G D Em C&#10;Chorus: C G | D Em | C G | D&#10;Order: Verse Chorus Verse Chorus"></textarea>
     <div id="chPreview" class="pv"></div>
@@ -220,7 +224,8 @@ ol,ul{padding-left:22px} li{margin:6px 0}
       <li>Song order (optional): <b>Order: Verse Chorus Verse Chorus Bridge Chorus</b>.</li>
       <li>Chord types: G, Gm, G7, Gmaj7, Gm7, Gsus4, Gsus2, Gadd9, Gdim, G6, and slash chords like G/B.</li>
       <li>Changing the key on the Play screen moves the whole chart to the new key.</li>
-      <li>Everything is in 4/4 time for now (4 beats per bar).</li>
+      <li>Choose the time signature above: <b>4/4</b>, <b>3/4</b> (waltz) or <b>6/8</b>. You can also type a line <b>Time: 3/4</b>.</li>
+      <li>In 3/4 and 6/8, two chords in one bar split it in half, and three chords split it in thirds.</li>
     </ul>
   </div>
 </section>
@@ -334,6 +339,7 @@ ol,ul{padding-left:22px} li{margin:6px 0}
       <li>This plays a synthesised accompaniment that holds the key and the rhythm. It does not follow the singers, so start it when the leader starts.</li>
       <li>Most choruses use 3 or 4 chords. If the pattern does not match a song, try the next pattern.</li>
       <li>Saved songs and tracks are kept in this browser on this computer. Use the same browser each time.</li>
+      <li>Hymns in waltz time or rocking 6/8: pick <b>3/4</b> or <b>6/8</b> under Time signature (or in Chord Chart). In 6/8, the speed counts groups of three.</li>
       <li>Space bar starts and stops the music (on the Play screen).</li>
       <li>For songs with unusual chords, use <b>Chord Chart</b>: tap in the chords once, save the song, and it plays correctly every time.</li>
     </ul>
@@ -371,7 +377,14 @@ const PROGS = [
 ];
 const progById = id => PROGS.find(p => p.id === id) || PROGS[0];
 const SPEED = { fast:8, normal:16, slow:32 };
-const SPEEDNAME = { fast:'Fast<small>2 beats</small>', normal:'Normal<small>1 bar</small>', slow:'Slow<small>2 bars</small>' };
+const SPEEDNAME = { fast:'Fast<small>half a bar</small>', normal:'Normal<small>1 bar</small>', slow:'Slow<small>2 bars</small>' };
+const TIMES = {
+  '4/4':{ bar:16, beatSteps:4, beats:4, spb:4, label:'4/4<small>most songs</small>' },
+  '3/4':{ bar:12, beatSteps:4, beats:3, spb:4, label:'3/4<small>waltz hymns</small>' },
+  '6/8':{ bar:12, beatSteps:6, beats:2, spb:6, label:'6/8<small>rocking hymns</small>' }
+};
+const DEFBPM = { '4/4':66, '3/4':84, '6/8':56 };
+const ARPS = { '4/4':[0,2,3,4,3,2,3,2], '3/4':[0,2,3,4,3,2], '6/8':[0,2,3,4,3,2] };
 const WSOUNDS = { pad:'Soft pad', piano:'Piano', padpiano:'Pad + piano', organ:'Organ' };
 const GROOVES = {
   pop:{ name:'Pop / Gospel', bpm:100, swing:0,
@@ -386,6 +399,14 @@ const GROOVES = {
   drums:{ name:'African drum praise', bpm:129, swing:0,
     kick:[], snare:[], hat:[], tom:[0,4,8,12], slap:[0,4,7,10,14], shaker:[0,3,4,7,10,11,14],
     bass:[[0,0,3],[7,0,2],[10,0,3]], stabs:[7,10,14], stabLen:1, stabSound:'guitar', clap:false },
+  waltz:{ name:'Waltz (oom-pah-pah)', time:'3/4', bpm:92, swing:0,
+    kick:[0], snare:[], hat:[4,8], bass:[[0,0,4],[4,7,2],[8,7,2]], stabs:[4,8], stabLen:3, stabSound:'piano', clap:false },
+  waltz2:{ name:'Lively gospel 3/4', time:'3/4', bpm:108, swing:0,
+    kick:[0,6], snare:[4,8], hat:[0,2,4,6,8,10], bass:[[0,0,3],[4,7,2],[6,0,2],[8,0,3]], stabs:[2,4,8,10], stabLen:2, stabSound:'piano', clap:false },
+  six:{ name:'Gospel 6/8 (rocking)', time:'6/8', bpm:62, swing:0,
+    kick:[0,6], snare:[6], hat:[0,2,4,6,8,10], bass:[[0,0,4],[6,0,3],[9,7,2]], stabs:[2,4,8,10], stabLen:2, stabSound:'piano', clap:false },
+  six2:{ name:'Slow ballad 6/8', time:'6/8', bpm:50, swing:0,
+    kick:[0], snare:[6], hat:[0,4,8], bass:[[0,0,5],[6,7,4]], stabs:[2,4,8,10], stabLen:3, stabSound:'guitar', clap:false },
   clap:{ name:'Fast joy (clapping)', bpm:124, swing:0,
     kick:[0,4,8,12], snare:[4,12], hat:[2,6,10,14],
     bass:[[0,0,2],[2,0,2],[4,0,2],[6,12,2],[8,0,2],[10,0,2],[12,0,2],[14,12,2]], stabs:[2,6,10,14], stabLen:1, stabSound:'piano', clap:true }
@@ -395,10 +416,11 @@ const INTENS = [ {n:'Soft',v:.6}, {n:'Medium',v:.85}, {n:'Strong',v:1.1} ];
 /* ---------- state ---------- */
 const defaults = { mode:'worship', key:0, prog:'std', sound:'pad', groove:'pop', bpm:66, speed:'normal',
                    intensity:1, keys:true, bass:true, drums:true, vol:.8,
-                   chart:null, src:'pattern', section:'', orderMode:false };
+                   chart:null, src:'pattern', section:'', orderMode:false, time:'4/4' };
 const state = Object.assign({}, defaults, store.get('ca_state', {}));
 if(!progById(state.prog) || !PROGS.some(p => p.id === state.prog)) state.prog = 'std';
 if(!GROOVES[state.groove]) state.groove = 'pop';
+if(!TIMES[state.time]) state.time = '4/4';
 const saveState = () => store.set('ca_state', state);
 
 /* ---------- audio engine ---------- */
@@ -623,12 +645,17 @@ function parseChordTok(tok){
   const root = pc(m[1], m[2]);
   return { root, iv, bass: m[4] ? pc(m[4], m[5]) : root, sfx: m[3], slash: !!m[4] };
 }
-function splitSteps(n){
-  const base = Math.floor(16 / n), out = new Array(n).fill(base);
-  for(let r = 16 - base*n, i = n - 1; r > 0; i--, r--) out[i]++;
+function splitSteps(n, bar){
+  const base = Math.floor(bar / n), out = new Array(n).fill(base);
+  for(let r = bar - base*n, i = n - 1; r > 0; i--, r--) out[i]++;
   return out;
 }
-function parseChart(text){
+function chartTime(text, sel){
+  const m = /^\s*time\s*:\s*(4\/4|3\/4|6\/8)/im.exec(text || '');
+  return m ? m[1] : (TIMES[sel] ? sel : '4/4');
+}
+function parseChart(text, time){
+  const bar = TIMES[time || '4/4'].bar;
   const sections = [], errors = []; let order = null, curSec = null;
   const getSec = name => {
     let sec = sections.find(x => x.name.toLowerCase() === name.toLowerCase());
@@ -640,6 +667,7 @@ function parseChart(text){
     let label = null;
     const mm = /^([A-Za-z][A-Za-z0-9 \-]{0,28}):\s*(.*)$/.exec(line);
     if(mm){ label = mm[1].trim(); line = mm[2].trim(); }
+    if(label && label.toLowerCase() === 'time') return;
     if(label && label.toLowerCase() === 'order'){ order = line.split(/[\s,>]+/).filter(Boolean); return; }
     if(label) curSec = getSec(label);
     if(!line) return;
@@ -653,7 +681,7 @@ function parseChart(text){
       b.split(/[\s,]+/).filter(Boolean).forEach(tk => { const c = parseChordTok(tk); if(c) parsed.push(c); else errors.push('Not understood: ' + tk); });
       if(!parsed.length) return;
       if(parsed.length > 8){ errors.push('Too many chords in one bar: ' + b); return; }
-      const st = splitSteps(parsed.length); parsed.forEach((c, i) => c.steps = st[i]);
+      const st = splitSteps(parsed.length, bar); parsed.forEach((c, i) => c.steps = st[i]);
       prev = parsed; parsed.forEach(c => lineChords.push(c));
     });
     if(!lineChords.length) return;
@@ -669,17 +697,25 @@ function parseChart(text){
   }
   return { sections:good, order:ord, errors };
 }
-let chartCache = { text:null, p:null };
+let chartCache = { text:null, time:null, p:null };
 function chartP(){
   if(!state.chart) return null;
-  if(chartCache.text !== state.chart.text) chartCache = { text:state.chart.text, p:parseChart(state.chart.text) };
+  const tm = state.chart.time || '4/4';
+  if(chartCache.text !== state.chart.text || chartCache.time !== tm) chartCache = { text:state.chart.text, time:tm, p:parseChart(state.chart.text, tm) };
   return chartCache.p;
+}
+function effTime(){ return chartActive() ? (state.chart.time || '4/4') : state.time; }
+function grooveFor(time){
+  const g = GROOVES[state.groove];
+  if(g && (g.time || '4/4') === time) return state.groove;
+  return Object.keys(GROOVES).find(k => (GROOVES[k].time || '4/4') === time) || 'pop';
 }
 function chartActive(){ const P = chartP(); return state.src === 'chart' && !!P && P.sections.length > 0; }
 function curSecName(){ const P = chartP(); return (P.sections.find(x => x.name === state.section) || P.sections[0]).name; }
 function evLabel(root, sfx, bass, slash){ return NOTE[root] + sfx + (slash ? '/' + NOTE[bass] : ''); }
 function buildTimeline(){
   const events = []; let pos = 0, run = -1;
+  const time = effTime(), T = TIMES[time];
   if(chartActive()){
     const P = chartP(), sh = (((state.key - state.chart.key) % 12) + 12) % 12;
     const secs = state.orderMode ? P.order : [P.sections.find(x => x.name === state.section) || P.sections[0]];
@@ -692,7 +728,7 @@ function buildTimeline(){
       });
     });
   } else {
-    const P = progById(state.prog), spc = SPEED[state.speed];
+    const P = progById(state.prog), spc = state.speed === 'fast' ? T.bar / 2 : state.speed === 'slow' ? T.bar * 2 : T.bar;
     P.ch.forEach(ch => {
       const d = DEG[ch], root = (state.key + d[0]) % 12;
       events.push({ start:pos, steps:spc, root, iv:d[1] === 'M' ? [0,4,7] : [0,3,7], bass:root, label:chordName(root, d[1]), sec:'', run:0 });
@@ -701,7 +737,7 @@ function buildTimeline(){
   }
   const at = new Int16Array(pos);
   events.forEach((e, i) => { for(let k = e.start; k < e.start + e.steps; k++) at[k] = i; });
-  return { ev:events, total:pos, at, runs:run + 1 };
+  return { ev:events, total:pos, at, runs:run + 1, time, bar:T.bar, beatSteps:T.beatSteps, beats:T.beats, spb:T.spb };
 }
 let tl = null, pendingTL = null;
 function requestTL(restart){
@@ -732,32 +768,31 @@ function newChord(ev, t, dur, force){
   }
 }
 
-const ARP = [0,2,3,4,3,2,3,2];
 function scheduleStep(step, t){
-  const stepDur = 60 / state.bpm / 4;
+  const stepDur = 60 / state.bpm / tl.spb;
   const pos = step % tl.total, ei = tl.at[pos], ev = tl.ev[ei], sic = pos - ev.start;
   const I = INTENS[state.intensity].v;
-  const force = forceNext || (keyDirty && sic !== 0 && step % 4 === 0);
+  const force = forceNext || (keyDirty && sic !== 0 && step % tl.beatSteps === 0);
   if(sic === 0 || force){
     newChord(ev, t, (ev.steps - sic) * stepDur, force);
     keyDirty = false; forceNext = false;
   }
-  if(step % 4 === 0) queue.push({ t, ei, beat:Math.floor((step % 16) / 4) });
+  if(step % tl.beatSteps === 0) queue.push({ t, ei, beat:Math.floor((step % tl.bar) / tl.beatSteps) });
   if(!cur) return;
 
   if(state.mode === 'worship'){
     if((state.sound === 'piano' || state.sound === 'padpiano') && sic % 2 === 0){
       const nn = cur.notes, list = [cur.bass + 12, nn[0], nn[1], nn[2] === undefined ? nn[0] + 12 : nn[2], nn[3] !== undefined ? nn[3] : nn[0] + 12];
-      const idx = ARP[(sic / 2) % 8];
+      const arp = ARPS[tl.time], idx = arp[(sic / 2) % arp.length];
       piano(list[idx], t, stepDur*3, (idx === 0 ? .32 : .4)*I);
     }
     return;
   }
   // praise
-  const G = GROOVES[state.groove], sb = step % 16;
+  const gk = grooveFor(tl.time), G = GROOVES[gk], sb = step % tl.bar;
   const tt = t + ((sb % 4 === 2) ? G.swing * stepDur * 2 : 0);
   if(G.kick.includes(sb)) kick(tt, .95*I);
-  if(G.snare.includes(sb)) { if(G.clap) clap(tt, .8*I); else if(state.groove === 'afro') wood(tt, .5*I); else snare(tt, .75*I); }
+  if(G.snare.includes(sb)) { if(G.clap) clap(tt, .8*I); else if(gk === 'afro') wood(tt, .5*I); else snare(tt, .75*I); }
   if(G.hat.includes(sb)) hat(tt, (sb % 4 === 0 ? .22 : .14)*I, G.clap && sb % 4 === 2);
   if(G.wood && G.wood.includes(sb)) wood(tt, .35*I);
   if(G.tom && G.tom.includes(sb)) tom(tt, .9*I);
@@ -775,9 +810,9 @@ function scheduleStep(step, t){
 function tick(){
   if(!playing) return;
   while(nextTime < ctx.currentTime + .2){
-    if(resetFlag && stepIndex % 16 === 0){ stepIndex = 0; resetFlag = false; forceNext = true; if(pendingTL){ tl = pendingTL; pendingTL = null; } }
+    if(resetFlag && stepIndex % tl.bar === 0){ stepIndex = 0; resetFlag = false; forceNext = true; if(pendingTL){ tl = pendingTL; pendingTL = null; } }
     scheduleStep(stepIndex, nextTime);
-    const stepDur = 60 / state.bpm / 4;
+    const stepDur = 60 / state.bpm / tl.spb;
     nextTime += stepDur;
     stepIndex++;
   }
@@ -876,7 +911,9 @@ function renderChords(active, beat){
   }
   const idx = ae ? evs.indexOf(ae) : -1;
   [...el.children].forEach((c, i) => c.classList.toggle('now', i === idx));
-  [...$('#beats').children].forEach((c, i) => c.classList.toggle('on', playing && i === beat));
+  const bd = $('#beats');
+  if(bd.children.length !== T.beats){ bd.innerHTML = ''; for(let i = 0; i < T.beats; i++) bd.appendChild(document.createElement('i')); }
+  [...bd.children].forEach((c, i) => c.classList.toggle('on', playing && i === beat));
   const sl = $('#secLabel');
   sl.textContent = chartActive() ? (evs[0].sec + (state.orderMode && T.runs > 1 ? '  \u00b7  part ' + (run + 1) + ' of ' + T.runs : '')) : '';
 }
@@ -891,7 +928,7 @@ function renderChartBox(){
   });
   $('#orderBtn').classList.toggle('on', state.orderMode);
   const sh = (((state.key - state.chart.key) % 12) + 12) % 12;
-  $('#chartInfo').textContent = 'Chart written in ' + NOTE[state.chart.key] + '. Playing in ' + NOTE[state.key] + (sh ? ' (' + (sh > 6 ? '-' + (12 - sh) : '+' + sh) + ' steps)' : '') + '. Tap a section to loop it, and it switches on the next bar.';
+  $('#chartInfo').textContent = 'Time ' + (state.chart.time || '4/4') + '. Chart written in ' + NOTE[state.chart.key] + '. Playing in ' + NOTE[state.key] + (sh ? ' (' + (sh > 6 ? '-' + (12 - sh) : '+' + sh) + ' steps)' : '') + '. Tap a section to loop it, and it switches on the next bar.';
 }
 function renderProgs(){
   chips($('#progs'), PROGS.map(p => ({ id:p.id, label:p.name + '<small>' + p.ch.join(' – ') + '</small>' })), state.prog, id => {
@@ -904,10 +941,18 @@ function renderSounds(){
     chips($('#sounds'), Object.entries(WSOUNDS).map(([id, n]) => ({ id, label:n })), state.sound, id => { state.sound = id; changed(true); });
   } else {
     $('#soundH').textContent = 'Groove';
-    chips($('#sounds'), Object.entries(GROOVES).map(([id, g]) => ({ id, label:g.name + '<small>' + g.bpm + ' bpm to start</small>' })), state.groove, id => {
+    const tm = effTime();
+    chips($('#sounds'), Object.entries(GROOVES).filter(([id, g]) => (g.time || '4/4') === tm).map(([id, g]) => ({ id, label:g.name + '<small>' + g.bpm + ' bpm to start</small>' })), grooveFor(tm), id => {
       state.groove = id; state.bpm = GROOVES[id].bpm; changed(true);
     });
   }
+}
+function renderTime(){
+  chips($('#times'), Object.entries(TIMES).map(([id, t]) => ({ id, label:t.label })), state.time, id => {
+    state.time = id;
+    if(state.mode === 'worship') state.bpm = DEFBPM[id]; else { state.groove = grooveFor(id); state.bpm = GROOVES[state.groove].bpm; }
+    changed(true);
+  });
 }
 function renderSpeed(){
   $('#bpm').value = state.bpm; $('#bpmVal').textContent = state.bpm + ' bpm';
@@ -929,7 +974,7 @@ function renderMode(){
   $$('#modeSeg button').forEach(b => b.classList.toggle('on', b.dataset.mode === state.mode));
 }
 function renderVol(){ $('#vol').value = Math.round(state.vol*100); $('#volVal').textContent = Math.round(state.vol*100) + '%'; }
-function renderAll(){ renderMode(); renderKeys(); renderChartBox(); renderChords(-1); renderProgs(); renderSounds(); renderSpeed(); renderLoud(); renderVol(); renderTransport(); }
+function renderAll(){ renderMode(); renderKeys(); renderChartBox(); renderChords(-1); renderProgs(); renderTime(); renderSounds(); renderSpeed(); renderLoud(); renderVol(); renderTransport(); }
 
 function changed(restart){
   requestTL(restart);
@@ -944,8 +989,8 @@ function setKey(k){
 function setMode(m){
   if(state.mode === m) return;
   state.mode = m;
-  if(m === 'worship'){ state.bpm = 66; }
-  else { state.bpm = GROOVES[state.groove].bpm; if(state.prog === 'std' || state.prog === 'hold') {} }
+  if(m === 'worship'){ state.bpm = DEFBPM[effTime()]; }
+  else { state.groove = grooveFor(effTime()); state.bpm = GROOVES[state.groove].bpm; }
   applyMix(); changed(true);
 }
 
@@ -998,11 +1043,13 @@ document.addEventListener('keydown', e => {
 });
 
 /* ---------- songs ---------- */
-const FIELDS = ['mode','key','prog','sound','groove','bpm','speed','intensity','keys','bass','drums','chart','src','section','orderMode'];
+const FIELDS = ['mode','key','prog','sound','groove','bpm','speed','intensity','keys','bass','drums','chart','src','section','orderMode','time'];
 const STARTERS = [
   { name:'Slow worship, soft pad', mode:'worship', key:0, prog:'std', sound:'pad', bpm:60, speed:'normal', intensity:0, bass:true },
   { name:'Worship, piano flow', mode:'worship', key:7, prog:'mod', sound:'padpiano', bpm:68, speed:'normal', intensity:1, bass:true },
   { name:'Hymn style, organ', mode:'worship', key:5, prog:'hymn', sound:'organ', bpm:76, speed:'normal', intensity:1, bass:true },
+  { name:'Hymn waltz 3/4, organ', mode:'worship', key:7, prog:'hymn', sound:'organ', bpm:84, speed:'normal', intensity:1, bass:true, time:'3/4' },
+  { name:'Hymn 6/8, pad and piano', mode:'worship', key:2, prog:'hymn', sound:'padpiano', bpm:56, speed:'normal', intensity:1, bass:true, time:'6/8' },
   { name:'Praise, Afrobeat / Highlife', mode:'praise', key:7, prog:'afro', groove:'afro', bpm:108, speed:'normal', intensity:1, keys:true, bass:true, drums:true },
   { name:'Praise, Gospel clap', mode:'praise', key:2, prog:'shout', groove:'clap', bpm:124, speed:'normal', intensity:2, keys:true, bass:true, drums:true },
   { name:'Praise, Gospel shuffle', mode:'praise', key:9, prog:'gos', groove:'shuffle', bpm:92, speed:'normal', intensity:1, keys:true, bass:true, drums:true }
@@ -1010,13 +1057,16 @@ const STARTERS = [
 let songs = store.get('ca_songs', []);
 function describe(s){
   const m = s.mode === 'praise' ? (GROOVES[s.groove] || GROOVES.pop).name : (WSOUNDS[s.sound] || 'Soft pad');
-  return (s.chart && s.src === 'chart' ? 'Chart \u00b7 ' : '') + 'Key ' + NOTE[s.key] + ' · ' + (s.mode === 'praise' ? 'Praise' : 'Worship') + ' · ' + m + ' · ' + s.bpm + ' bpm';
+  const tm = s.chart && s.src === 'chart' ? (s.chart.time || '4/4') : (s.time || '4/4');
+  return (s.chart && s.src === 'chart' ? 'Chart \u00b7 ' : '') + (tm !== '4/4' ? tm + ' \u00b7 ' : '') + 'Key ' + NOTE[s.key] + ' · ' + (s.mode === 'praise' ? 'Praise' : 'Worship') + ' · ' + m + ' · ' + s.bpm + ' bpm';
 }
 function loadSong(s, andStart){
   FIELDS.forEach(f => { if(s[f] !== undefined) state[f] = s[f]; });
+  if(s.time === undefined) state.time = '4/4';
   if(s.chart === undefined){ state.chart = null; state.src = 'pattern'; state.section = ''; state.orderMode = false; }
   if(!PROGS.some(p => p.id === state.prog)) state.prog = 'std';
   if(!GROOVES[state.groove]) state.groove = 'pop';
+  if(!TIMES[state.time]) state.time = '4/4';
   if(playing){ keyDirty = false; }
   requestTL(true);
   saveState(); applyMix(); renderAll();
@@ -1223,18 +1273,19 @@ $('#tFade').onclick = () => {
 };
 
 /* ---------- chart editor ---------- */
-const chText = $('#chText'), chKey = $('#chKey');
+const chText = $('#chText'), chKey = $('#chKey'), chTime = $('#chTime');
 let chDirty = false, chRoot = null;
 NOTE.forEach((n, i) => chKey.add(new Option(n, i)));
 function openChart(){
   if(!chDirty){
     chText.value = state.chart ? state.chart.text : '';
     chKey.value = state.chart ? state.chart.key : state.key;
+    chTime.value = state.chart ? (state.chart.time || '4/4') : state.time;
   }
   chPreview();
 }
 function chPreview(){
-  const P = parseChart(chText.value), k = +chKey.value;
+  const tm = chartTime(chText.value, chTime.value), P = parseChart(chText.value, tm);
   const pv = $('#chPreview');
   pv.innerHTML = '';
   P.sections.forEach(sec => {
@@ -1249,6 +1300,7 @@ function chPreview(){
 }
 chText.oninput = () => { chDirty = true; chPreview(); };
 chKey.onchange = () => { chDirty = true; };
+chTime.onchange = () => { chDirty = true; chPreview(); };
 function chAppend(str, newline){
   let v = chText.value;
   if(newline && v && !/\n$/.test(v)) v += '\n';
@@ -1256,9 +1308,11 @@ function chAppend(str, newline){
   chText.value = v + str; chDirty = true; chPreview(); chText.scrollTop = chText.scrollHeight;
 }
 function applyChart(){
-  const P = parseChart(chText.value);
+  const tm = chartTime(chText.value, chTime.value), P = parseChart(chText.value, tm);
   if(!P.sections.length){ $('#chErr').textContent = 'Please add at least one chord first.'; return false; }
-  state.chart = { text:chText.value, key:+chKey.value };
+  chTime.value = tm;
+  state.chart = { text:chText.value, key:+chKey.value, time:tm };
+  if(state.mode === 'worship') state.bpm = DEFBPM[tm]; else { state.groove = grooveFor(tm); state.bpm = GROOVES[state.groove].bpm; }
   state.src = 'chart'; state.section = P.sections[0].name; state.orderMode = false;
   state.key = state.chart.key; chDirty = false;
   changed(true); switchTab('play'); return true;
