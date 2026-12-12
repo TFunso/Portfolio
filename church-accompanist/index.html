@@ -308,6 +308,9 @@ const GROOVES = {
   shuffle:{ name:'Gospel shuffle', bpm:92, swing:.33,
     kick:[0,8], snare:[4,12], hat:[0,2,4,6,8,10,12,14],
     bass:[[0,0,3],[4,0,3],[8,7,3],[12,0,3]], stabs:[0,4,8,12], stabLen:3, stabSound:'piano', clap:false },
+  drums:{ name:'African drum praise', bpm:129, swing:0,
+    kick:[], snare:[], hat:[], tom:[0,4,8,12], slap:[0,4,7,10,14], shaker:[0,3,4,7,10,11,14],
+    bass:[[0,0,3],[7,0,2],[10,0,3]], stabs:[7,10,14], stabLen:1, stabSound:'guitar', clap:false },
   clap:{ name:'Fast joy (clapping)', bpm:124, swing:0,
     kick:[0,4,8,12], snare:[4,12], hat:[2,6,10,14],
     bass:[[0,0,2],[2,0,2],[4,0,2],[6,12,2],[8,0,2],[10,0,2],[12,0,2],[14,12,2]], stabs:[2,6,10,14], stabLen:1, stabSound:'piano', clap:true }
@@ -477,6 +480,30 @@ function hat(t, v, open){
   g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + (open ? .25 : .05));
   n.connect(hp); hp.connect(g); g.connect(drumBus);
 }
+function tom(t, v){
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.frequency.setValueAtTime(130, t); o.frequency.exponentialRampToValueAtTime(75, t + .09);
+  g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + .28);
+  o.connect(g); g.connect(drumBus); o.start(t); o.stop(t + .3);
+  const n = noiseSrc(t, .03), lp = ctx.createBiquadFilter(), ng = ctx.createGain();
+  lp.type = 'lowpass'; lp.frequency.value = 900; ng.gain.setValueAtTime(v*.4, t); ng.gain.exponentialRampToValueAtTime(.001, t + .03);
+  n.connect(lp); lp.connect(ng); ng.connect(drumBus);
+}
+function slap(t, v){
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.frequency.setValueAtTime(420, t); o.frequency.exponentialRampToValueAtTime(300, t + .08);
+  g.gain.setValueAtTime(v*.6, t); g.gain.exponentialRampToValueAtTime(.001, t + .12);
+  o.connect(g); g.connect(drumBus); o.start(t); o.stop(t + .14);
+  const n = noiseSrc(t, .06), bp = ctx.createBiquadFilter(), ng = ctx.createGain();
+  bp.type = 'bandpass'; bp.frequency.value = 2600; bp.Q.value = .8; ng.gain.setValueAtTime(v*.7, t); ng.gain.exponentialRampToValueAtTime(.001, t + .06);
+  n.connect(bp); bp.connect(ng); ng.connect(drumBus);
+}
+function shaker(t, v){
+  const n = noiseSrc(t, .1), bp = ctx.createBiquadFilter(), g = ctx.createGain();
+  bp.type = 'bandpass'; bp.frequency.value = 6500; bp.Q.value = .7;
+  g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + .012); g.gain.exponentialRampToValueAtTime(.001, t + .09);
+  n.connect(bp); bp.connect(g); g.connect(drumBus);
+}
 function wood(t, v){
   const o = ctx.createOscillator(), g = ctx.createGain();
   o.type = 'sine'; o.frequency.value = 1150;
@@ -561,6 +588,9 @@ function scheduleStep(step, t){
   if(G.snare.includes(sb)) { if(G.clap) clap(tt, .8*I); else if(state.groove === 'afro') wood(tt, .5*I); else snare(tt, .75*I); }
   if(G.hat.includes(sb)) hat(tt, (sb % 4 === 0 ? .22 : .14)*I, G.clap && sb % 4 === 2);
   if(G.wood && G.wood.includes(sb)) wood(tt, .35*I);
+  if(G.tom && G.tom.includes(sb)) tom(tt, .9*I);
+  if(G.slap && G.slap.includes(sb)) slap(tt, .55*I);
+  if(G.shaker){ if(G.shaker.includes(sb)) shaker(tt, .32*I); else shaker(tt, .1*I); }
   G.bass.forEach(([s, ivl, len]) => { if(s === sb) bass(cur.bass + ivl, tt, len*stepDur, .7*I); });
   if(G.stabs.includes(sb)){
     cur.notes.forEach(n => {
