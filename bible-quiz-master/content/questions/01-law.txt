@@ -1,0 +1,61 @@
+# Bible Quiz Master question source: Genesis to Deuteronomy
+# Format (one question per line, fields separated by " | "):
+#   reference | type | difficulty | category | question | answer | options | evidence
+# See content/README.md for the rules.
+
+Genesis 1:1 | fib | easy | verses | In the beginning God created the ____ and the earth. | heaven | | In the beginning God created the heaven and the earth
+Genesis 1:27 | mc | easy | creation | In whose image did God create man? | His own image | The image of the angels; The image of the earth; The image of the animals | God created man in his own image
+Genesis 2:7 | mc | easy | creation | From what did the LORD God form man? | The dust of the ground | A rib; Clay from the river; The waters | formed man of the dust of the ground
+Genesis 2:8 | mc | easy | geography | Where did God plant a garden for the man He had formed? | Eastward in Eden | Westward in Canaan; In the land of Nod; By the river Jordan | planted a garden eastward in Eden
+Genesis 2:22 | mc | easy | creation | What did the LORD God take from Adam to make the woman? | A rib | A bone of his hand; Dust; A lock of hair | the rib, which the LORD God had taken from man, made he a woman
+Genesis 3:20 | mc | medium | characters | Why did Adam call his wife Eve? | Because she was the mother of all living | Because she was made last; Because she ate the fruit; Because she came from the garden | because she was the mother of all living
+Genesis 4:8 | mc | easy | characters | Who killed his brother Abel? | Cain | Seth; Enoch; Lamech | Cain rose up against Abel his brother, and slew him
+Genesis 4:9 | who_said | easy | who-said-it | Who said, "Am I my brother's keeper?" | Cain | Abel; Esau; Joseph | Am I my brother's keeper
+Genesis 4:25 | mc | medium | characters | Which son was born to Adam and Eve after Abel was killed? | Seth | Enoch; Noah; Lamech | called his name Seth
+Genesis 5:24 | mc | medium | characters | Of whom does Genesis say, "He walked with God: and he was not; for God took him"? | Enoch | Elijah; Methuselah; Noah | Enoch walked with God: and he was not; for God took him
+Genesis 5:27 | mc | hard | numbers | How many years did Methuselah live? | 969 years | 950 years; 930 years; 912 years | all the days of Methuselah were nine hundred sixty and nine years
+Genesis 6:14 | mc | easy | characters | Out of what wood did God tell Noah to build the ark? | Gopher wood | Cedar wood; Acacia wood; Olive wood | Make thee an ark of gopher wood
+Genesis 7:12 | mc | easy | numbers | For how long was the rain upon the earth in Noah's flood? | Forty days and forty nights | Seven days; Seventy days; One hundred and fifty days | the rain was upon the earth forty days and forty nights
+Genesis 8:4 | tf | easy | geography | True or false: Noah's ark rested upon Mount Sinai. | False | | the ark rested in the seventh month, on the seventeenth day of the month, upon the mountains of Ararat
+Genesis 8:11 | mc | easy | history | What did the dove bring back to Noah in her mouth? | An olive leaf | A fig leaf; A twig of cedar; A grain of wheat | in her mouth was an olive leaf
+Genesis 9:13 | mc | easy | history | What sign did God set in the cloud as a token of His covenant with the earth? | A bow (rainbow) | A star; A pillar of fire; A dove | I do set my bow in the cloud
+Genesis 11:9 | mc | medium | geography | What was the city called where the LORD confounded the language of all the earth? | Babel | Nineveh; Ur; Sodom | Therefore is the name of it called Babel
+Genesis 11:31 | mc | medium | geography | From which city did Terah take Abram to go into the land of Canaan? | Ur of the Chaldees | Haran; Damascus; Babylon | went forth with them from Ur of the Chaldees
+Genesis 17:5 | mc | easy | characters | What new name did God give Abram? | Abraham | Israel; Isaac; Abimelech | thy name shall be Abraham
+Genesis 17:15 | mc | easy | women | What new name did God give Sarai? | Sarah | Rebekah; Hagar; Rachel | Sarah shall her name be
+Genesis 19:26 | mc | easy | women | What did Lot's wife become when she looked back? | A pillar of salt | A pillar of stone; A pillar of cloud; Ashes | she became a pillar of salt
+Genesis 21:5 | mc | medium | numbers | How old was Abraham when Isaac was born? | 100 years old | 75 years old; 90 years old; 120 years old | Abraham was an hundred years old, when his son Isaac was born
+Genesis 22:2 | mc | hard | geography | To which land did God send Abraham to offer Isaac? | The land of Moriah | The land of Goshen; The land of Midian; The land of Gilead | get thee into the land of Moriah
+Genesis 22:13 | mc | easy | history | What did Abraham offer in the place of Isaac? | A ram caught in a thicket | A lamb from his flock; A young bullock; Two turtledoves | a ram caught in a thicket by his horns
+Genesis 25:26 | mc | medium | characters | Whose heel was Jacob holding when he was born? | Esau's | Isaac's; Laban's; Reuben's | his hand took hold on Esau's heel
+Genesis 25:34 | mc | medium | characters | What did Jacob give Esau in exchange for his birthright? | Bread and pottage of lentiles | A flock of sheep; Thirty pieces of silver; A coat of many colours | Jacob gave Esau bread and pottage of lentiles
+Genesis 28:12 | mc | easy | history | What did Jacob see in his dream at Bethel? | A ladder set up on the earth reaching to heaven | A burning bush; Seven fat cows; A great image of gold | behold a ladder set up on the earth, and the top of it reached to heaven
+Genesis 29:20 | mc | medium | numbers | How many years did Jacob first serve for Rachel? | Seven years | Three years; Ten years; Fourteen years | Jacob served seven years for Rachel
+Genesis 32:28 | mc | easy | characters | What new name was Jacob given after he wrestled until the breaking of the day? | Israel | Judah; Abraham; Joseph | Thy name shall be called no more Jacob, but Israel
+Genesis 37:3 | mc | easy | characters | What did Israel (Jacob) make for Joseph because he loved him more than his other children? | A coat of many colours | A golden ring; A silver cup; A new tent | he made him a coat of many colours
+Genesis 37:28 | mc | medium | numbers | For how much did Joseph's brothers sell him to the Ishmeelites? | Twenty pieces of silver | Thirty pieces of silver; Ten shekels of gold; Fifty pieces of silver | sold Joseph to the Ishmeelites for twenty pieces of silver
+Genesis 41:46 | mc | hard | numbers | How old was Joseph when he stood before Pharaoh king of Egypt? | 30 years old | 17 years old; 25 years old; 40 years old | Joseph was thirty years old when he stood before Pharaoh
+Genesis 41:51-52 | mc | hard | characters | What were the names of Joseph's two sons born in Egypt? | Manasseh and Ephraim | Reuben and Simeon; Perez and Zerah; Gershom and Eliezer | called the name of the firstborn Manasseh; the name of the second called he Ephraim
+Exodus 2:10 | mc | easy | characters | Why did Pharaoh's daughter name the child Moses? | Because she drew him out of the water | Because he was a Hebrew; Because he cried in the ark; Because his mother nursed him | Because I drew him out of the water
+Exodus 3:2 | mc | easy | miracles | What was strange about the bush Moses saw at Horeb? | It burned with fire but was not consumed | It spoke with a loud voice; It bore fruit in winter; It moved from place to place | the bush burned with fire, and the bush was not consumed
+Exodus 3:14 | who_said | medium | who-said-it | Who said, "I AM THAT I AM"? | God | Moses; Aaron; Pharaoh | I AM THAT I AM
+Exodus 4:14 | mc | easy | characters | Which brother did God appoint to speak for Moses? | Aaron | Joshua; Hur; Caleb | Is not Aaron the Levite thy brother
+Exodus 7:20 | mc | easy | miracles | In the first plague, what were the waters of the river turned into? | Blood | Frogs; Ice; Dust | all the waters that were in the river were turned to blood
+Exodus 14:21 | mc | easy | miracles | What did the LORD use to make the Red Sea go back all night? | A strong east wind | A great earthquake; Fire from heaven; A mighty flood | caused the sea to go back by a strong east wind all that night
+Exodus 15:20 | mc | medium | women | Which prophetess, the sister of Aaron, took a timbrel and led the women in dancing? | Miriam | Deborah; Huldah; Zipporah | Miriam the prophetess, the sister of Aaron, took a timbrel in her hand
+Exodus 16:31 | mc | medium | history | According to Exodus, what did manna taste like? | Wafers made with honey | Fresh oil; Unleavened bread; Figs | the taste of it was like wafers made with honey
+Exodus 17:12 | mc | hard | characters | Which two men held up Moses' hands while Israel fought Amalek? | Aaron and Hur | Joshua and Caleb; Eleazar and Phinehas; Nadab and Abihu | Aaron and Hur stayed up his hands
+Exodus 20:3 | fib | easy | verses | Thou shalt have no other ____ before me. | gods | | Thou shalt have no other gods before me
+Exodus 20:12 | mc | easy | verses | Which commandment comes with the promise "that thy days may be long upon the land"? | Honour thy father and thy mother | Thou shalt not steal; Remember the sabbath day; Thou shalt not kill | Honour thy father and thy mother: that thy days may be long upon the land
+Exodus 32:4 | mc | easy | history | What idol did Aaron make for the people while Moses was on the mount? | A molten calf | A brasen serpent; A golden eagle; A silver lion | made it a molten calf
+Exodus 34:28 | mc | easy | numbers | How many commandments were written on the tables of the covenant? | Ten | Seven; Twelve; Forty | the ten commandments
+Leviticus 19:18 | which_book | hard | books | In which book of the Law is it first written, "Thou shalt love thy neighbour as thyself"? | Leviticus | Exodus; Numbers; Deuteronomy | thou shalt love thy neighbour as thyself
+Numbers 13:16 | mc | hard | characters | What was Joshua's name before Moses called him Jehoshua? | Oshea | Caleb; Hur; Eleazar | Moses called Oshea the son of Nun Jehoshua
+Numbers 14:30 | mc | medium | characters | Which two of the twelve spies were allowed to enter the promised land? | Caleb and Joshua | Aaron and Hur; Moses and Aaron; Eldad and Medad | save Caleb the son of Jephunneh, and Joshua the son of Nun
+Numbers 17:8 | mc | hard | miracles | Whose rod budded, bloomed blossoms and yielded almonds? | Aaron's | Moses'; Joshua's; Korah's | the rod of Aaron for the house of Levi was budded
+Numbers 20:11 | mc | medium | history | How many times did Moses smite the rock at Meribah? | Twice | Once; Three times; Seven times | with his rod he smote the rock twice
+Numbers 21:9 | mc | medium | history | What did Moses put upon a pole so that bitten Israelites could look and live? | A serpent of brass | A golden calf; The ark of the covenant; A silver trumpet | Moses made a serpent of brass, and put it upon a pole
+Numbers 22:28 | mc | easy | miracles | Whose donkey (ass) did the LORD cause to speak? | Balaam's | Balak's; Abraham's; Saul's | the LORD opened the mouth of the ass
+Deuteronomy 6:4 | fib | medium | verses | Hear, O Israel: The LORD our God is ____ LORD. | one | | Hear, O Israel: The LORD our God is one LORD
+Deuteronomy 34:1 | mc | hard | geography | From which mountain did Moses view the promised land before he died? | Mount Nebo | Mount Sinai; Mount Carmel; Mount Ararat | Moses went up from the plains of Moab unto the mountain of Nebo
+Deuteronomy 34:7 | mc | medium | numbers | How old was Moses when he died? | 120 years old | 100 years old; 110 years old; 130 years old | Moses was an hundred and twenty years old when he died

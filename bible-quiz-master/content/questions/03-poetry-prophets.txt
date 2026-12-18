@@ -1,0 +1,40 @@
+# Bible Quiz Master question source: Psalms to Malachi
+# reference | type | difficulty | category | question | answer | options | evidence
+
+Psalms 1:1 | fib | medium | verses | ____ is the man that walketh not in the counsel of the ungodly. | Blessed | | Blessed is the man that walketh not in the counsel of the ungodly
+Psalms 23:1 | fib | easy | verses | The LORD is my shepherd; I shall not ____. | want | | The LORD is my shepherd; I shall not want
+Psalms 46:10 | fib | easy | verses | Be still, and know that I am ____. | God | | Be still, and know that I am God
+Psalms 119:105 | fib | easy | verses | Thy word is a ____ unto my feet, and a light unto my path. | lamp | | Thy word is a lamp unto my feet, and a light unto my path
+Psalms 121:1 | fib | medium | verses | I will lift up mine eyes unto the ____, from whence cometh my help. | hills | | I will lift up mine eyes unto the hills, from whence cometh my help
+Psalms 150:6 | which_book | easy | books | In which book is it written, "Let every thing that hath breath praise the LORD"? | Psalms | Proverbs; Isaiah; Revelation | Let every thing that hath breath praise the LORD
+Proverbs 1:7 | mc | medium | verses | According to Proverbs 1:7, what is the beginning of knowledge? | The fear of the LORD | Reading the law; Love of wisdom; Listening to elders | The fear of the LORD is the beginning of knowledge
+Proverbs 3:5 | fib | easy | verses | Trust in the LORD with all thine heart; and lean not unto thine own ____. | understanding | | Trust in the LORD with all thine heart; and lean not unto thine own understanding
+Proverbs 6:6 | mc | medium | verses | To which creature is the sluggard told to go and consider her ways? | The ant | The bee; The eagle; The spider | Go to the ant, thou sluggard
+Proverbs 15:1 | fib | easy | verses | A soft answer turneth away ____. | wrath | | A soft answer turneth away wrath
+Proverbs 22:6 | which_book | easy | books | In which book is it written, "Train up a child in the way he should go"? | Proverbs | Psalms; Deuteronomy; Ecclesiastes | Train up a child in the way he should go
+Ecclesiastes 3:1 | which_book | medium | books | In which book is it written, "To every thing there is a season, and a time to every purpose under the heaven"? | Ecclesiastes | Proverbs; Job; Psalms | To every thing there is a season, and a time to every purpose under the heaven
+Isaiah 6:8 | who_said | medium | who-said-it | Which prophet said, "Here am I; send me"? | Isaiah | Jeremiah; Jonah; Ezekiel | Here am I; send me
+Isaiah 7:14 | mc | medium | prophets | In Isaiah 7:14, what shall the virgin call her son? | Immanuel | Emmanuel the Prince; Jesus; The Branch | shall call his name Immanuel
+Isaiah 9:6 | fib | medium | prophets | His name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of ____. | Peace | | The everlasting Father, The Prince of Peace
+Isaiah 40:31 | mc | easy | verses | According to Isaiah 40:31, they that wait upon the LORD shall mount up with wings as what? | Eagles | Doves; Angels; Sparrows | they shall mount up with wings as eagles
+Isaiah 53:5 | fib | medium | prophets | He was wounded for our transgressions... and with his ____ we are healed. | stripes | | with his stripes we are healed
+Jeremiah 1:5 | mc | medium | prophets | To which prophet did God say, "Before I formed thee in the belly I knew thee"? | Jeremiah | Isaiah; Samuel; Ezekiel | Before I formed thee in the belly I knew thee
+Jeremiah 18:2 | mc | medium | prophets | To whose house did the LORD send Jeremiah to hear His words? | The potter's house | The carpenter's house; The king's house; The priest's house | go down to the potter's house
+Jeremiah 38:6 | mc | hard | prophets | Into what was Jeremiah let down with cords, where he sunk in the mire? | A dungeon | A well; A pit of lions; A furnace | in the dungeon there was no water, but mire: so Jeremiah sunk in the mire
+Ezekiel 37:1 | mc | medium | prophets | What was the valley full of in Ezekiel's vision? | Bones | Chariots; Lions; Water | the valley which was full of bones
+Daniel 1:7 | mc | hard | characters | What name did the prince of the eunuchs give to Daniel? | Belteshazzar | Shadrach; Meshach; Abed-nego | unto Daniel the name of Belteshazzar
+Daniel 3:19 | mc | medium | numbers | How many times hotter than usual did Nebuchadnezzar order the furnace heated? | Seven times | Three times; Ten times; Twice | heat the furnace one seven times more than it was wont to be heated
+Daniel 3:25 | mc | medium | miracles | How many men did Nebuchadnezzar see walking in the midst of the fire? | Four | Three; Two; Seven | I see four men loose, walking in the midst of the fire
+Daniel 5:25 | mc | hard | prophets | What words were written on the wall at Belshazzar's feast? | MENE, MENE, TEKEL, UPHARSIN | HOLY, HOLY, HOLY; ALPHA, OMEGA; MENE, TEKEL, PERES | MENE, MENE, TEKEL, UPHARSIN
+Daniel 6:10 | mc | medium | numbers | How many times a day did Daniel kneel and pray? | Three times | Once; Twice; Seven times | he kneeled upon his knees three times a day
+Daniel 6:22 | mc | easy | miracles | How was Daniel kept safe in the den of lions? | God sent His angel and shut the lions' mouths | The lions were asleep; The king guarded him; The lions had been fed | God hath sent his angel, and hath shut the lions' mouths
+Hosea 1:3 | mc | hard | women | Whom did the prophet Hosea take as his wife? | Gomer | Abigail; Huldah; Keturah | he went and took Gomer the daughter of Diblaim
+Joel 2:28 | which_book | hard | books | In which prophet's book is it written, "I will pour out my spirit upon all flesh"? | Joel | Isaiah; Ezekiel; Zechariah | I will pour out my spirit upon all flesh
+Amos 7:14 | mc | hard | prophets | Before he prophesied, Amos said he was an herdman and a gatherer of what? | Sycomore fruit | Olives; Figs; Grapes | an herdman, and a gatherer of sycomore fruit
+Jonah 1:2 | mc | easy | geography | To which great city did God first send Jonah? | Nineveh | Tarshish; Babylon; Joppa | go to Nineveh, that great city
+Jonah 1:3 | mc | medium | geography | Where did Jonah try to flee from the presence of the LORD? | Tarshish | Egypt; Damascus; Tyre | rose up to flee unto Tarshish from the presence of the LORD
+Jonah 1:17 | mc | easy | miracles | How long was Jonah in the belly of the fish? | Three days and three nights | Seven days; One day and one night; Forty days | Jonah was in the belly of the fish three days and three nights
+Jonah 4:6 | mc | hard | miracles | What plant did the LORD prepare to shade Jonah? | A gourd | A vine; A fig tree; A palm tree | the LORD God prepared a gourd
+Micah 5:2 | mc | medium | prophets | According to Micah, out of which town would come the ruler in Israel? | Bethlehem Ephratah | Nazareth; Jerusalem; Hebron | But thou, Bethlehem Ephratah
+Habakkuk 2:4 | which_book | hard | books | In which Old Testament book is it written, "The just shall live by his faith"? | Habakkuk | Romans; Hebrews; Galatians | the just shall live by his faith
+Malachi 3:10 | mc | medium | prophets | According to Malachi 3:10, where should all the tithes be brought? | Into the storehouse | To the king; To the gate of the city; Into the treasury of the governor | Bring ye all the tithes into the storehouse

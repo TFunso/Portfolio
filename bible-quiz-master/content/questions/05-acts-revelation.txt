@@ -1,0 +1,48 @@
+# Bible Quiz Master question source: Acts to Revelation
+# reference | type | difficulty | category | question | answer | options | evidence
+
+Acts 1:9 | mc | easy | life-of-jesus | At His ascension, what received Jesus out of the disciples' sight? | A cloud | A chariot of fire; A whirlwind; A bright star | a cloud received him out of their sight
+Acts 1:26 | mc | medium | early-church | Who was chosen by lot to be numbered with the eleven apostles? | Matthias | Barsabas; Barnabas; Stephen | the lot fell upon Matthias
+Acts 2:1 | mc | easy | early-church | On which feast day were the disciples all with one accord in one place when the Holy Ghost came? | The day of Pentecost | The Passover; The feast of tabernacles; The day of atonement | when the day of Pentecost was fully come
+Acts 2:3 | mc | easy | early-church | What appeared to the disciples on the day of Pentecost? | Cloven tongues like as of fire | A dove from heaven; A rainbow; A pillar of cloud | there appeared unto them cloven tongues like as of fire
+Acts 2:41 | mc | medium | numbers | About how many souls were added on the day of Pentecost? | About three thousand | About five thousand; About one hundred and twenty; About twelve thousand | the same day there were added unto them about three thousand souls
+Acts 3:2 | mc | medium | geography | At which gate of the temple did the lame man sit begging? | The gate called Beautiful | The sheep gate; The golden gate; The fish gate | the gate of the temple which is called Beautiful
+Acts 3:6 | who_said | easy | who-said-it | Who said, "Silver and gold have I none; but such as I have give I thee"? | Peter | Paul; John; Barnabas | Silver and gold have I none; but such as I have give I thee
+Acts 5:1 | mc | medium | early-church | Who was the wife of Ananias, who joined him in lying about the price of their land? | Sapphira | Priscilla; Lydia; Dorcas | Ananias, with Sapphira his wife, sold a possession
+Acts 7:58 | mc | medium | early-church | At whose feet did the witnesses lay down their clothes when Stephen was stoned? | A young man named Saul | Gamaliel; Caiaphas; Barnabas | laid down their clothes at a young man's feet, whose name was Saul
+Acts 7:59 | mc | easy | early-church | How did Stephen die? | He was stoned | He was beheaded; He was crucified; He was thrown to lions | they stoned Stephen
+Acts 8:27 | mc | medium | early-church | Philip met a eunuch of great authority from which land? | Ethiopia | Egypt; Arabia; Libya | a man of Ethiopia, an eunuch of great authority
+Acts 9:11 | mc | hard | geography | On which street in Damascus was Saul staying when Ananias was sent to him? | The street called Straight | The street called Beautiful; The king's highway; The street of the gate | the street which is called Straight
+Acts 9:9 | mc | medium | early-church | How many days was Saul without sight after the light on the road to Damascus? | Three days | Seven days; One day; Forty days | he was three days without sight
+Acts 9:36 | mc | medium | women | What was the other name of Tabitha, the disciple at Joppa full of good works? | Dorcas | Lydia; Phoebe; Rhoda | Tabitha, which by interpretation is called Dorcas
+Acts 10:1 | mc | medium | early-church | Which centurion of the Italian band lived at Caesarea? | Cornelius | Julius; Claudius Lysias; Felix | Cornelius, a centurion of the band called the Italian band
+Acts 11:26 | mc | easy | early-church | Where were the disciples first called Christians? | Antioch | Jerusalem; Rome; Corinth | the disciples were called Christians first in Antioch
+Acts 13:9 | mc | easy | early-church | By what other name was Saul also called? | Paul | Silas; Simeon; Barnabas | Saul, (who also is called Paul,)
+Acts 16:14 | mc | medium | women | Lydia was a seller of what? | Purple | Fine linen; Spices; Pottery | Lydia, a seller of purple, of the city of Thyatira
+Acts 16:25 | mc | easy | early-church | What were Paul and Silas doing at midnight in the prison? | Praying and singing praises unto God | Sleeping; Planning their escape; Writing letters | at midnight Paul and Silas prayed, and sang praises unto God
+Acts 17:23 | mc | hard | early-church | What inscription did Paul find on an altar in Athens? | TO THE UNKNOWN GOD | TO THE GOD OF HEAVEN; TO ZEUS THE FATHER; TO ALL THE GODS | TO THE UNKNOWN GOD
+Acts 18:3 | mc | medium | early-church | What was the occupation of Paul, Aquila and Priscilla? | Tentmakers | Fishermen; Tanners; Carpenters | by their occupation they were tentmakers
+Acts 20:9 | mc | hard | early-church | Which young man fell from the third loft while Paul was long preaching? | Eutychus | Trophimus; Tychicus; Aristarchus | a certain young man named Eutychus
+Acts 28:1 | mc | hard | geography | On which island did Paul land after his shipwreck? | Melita | Cyprus; Crete; Patmos | they knew that the island was called Melita
+Acts 28:3 | mc | medium | miracles | What fastened on Paul's hand as he laid sticks on the fire? | A viper | A scorpion; A spider; A wasp | there came a viper out of the heat, and fastened on his hand
+Romans 3:23 | fib | easy | verses | For all have ____, and come short of the glory of God. | sinned | | For all have sinned, and come short of the glory of God
+Romans 6:23 | mc | easy | verses | According to Romans 6:23, what are the wages of sin? | Death | Sorrow; Shame; Poverty | For the wages of sin is death
+Romans 8:28 | fib | medium | verses | And we know that all things work together for ____ to them that love God. | good | | all things work together for good to them that love God
+Romans 12:1 | mc | hard | verses | In Romans 12:1, Paul beseeches believers to present their bodies as what? | A living sacrifice | A holy temple; A burnt offering; An instrument of righteousness | present your bodies a living sacrifice
+1 Corinthians 13:13 | mc | easy | verses | Of faith, hope and charity, which does 1 Corinthians 13:13 call the greatest? | Charity | Faith; Hope; They are all equal | the greatest of these is charity
+Galatians 5:22 | which_book | medium | books | In which epistle is "the fruit of the Spirit" listed as love, joy, peace, longsuffering and more? | Galatians | Ephesians; Romans; Colossians | the fruit of the Spirit is love, joy, peace, longsuffering
+Ephesians 6:17 | mc | medium | verses | In the armour of God, what is the sword of the Spirit? | The word of God | Faith; Prayer; Truth | the sword of the Spirit, which is the word of God
+Philippians 4:13 | fib | easy | verses | I can do all things through ____ which strengtheneth me. | Christ | | I can do all things through Christ which strengtheneth me
+2 Timothy 1:5 | mc | hard | women | Who were Timothy's grandmother and mother? | Lois and Eunice | Priscilla and Lydia; Mary and Elisabeth; Phoebe and Chloe | thy grandmother Lois, and thy mother Eunice
+2 Timothy 3:16 | fib | medium | verses | All scripture is given by ____ of God. | inspiration | | All scripture is given by inspiration of God
+Philemon 1:10 | mc | hard | early-church | For which runaway servant did Paul write to Philemon? | Onesimus | Onesiphorus; Epaphras; Demas | I beseech thee for my son Onesimus
+Hebrews 11:1 | fib | medium | verses | Now faith is the ____ of things hoped for, the evidence of things not seen. | substance | | faith is the substance of things hoped for, the evidence of things not seen
+Hebrews 13:8 | fib | easy | verses | Jesus Christ the same yesterday, and to day, and for ____. | ever | | Jesus Christ the same yesterday, and to day, and for ever
+James 2:26 | mc | medium | verses | According to James, faith without works is what? | Dead | Weak; Vain hope; Incomplete | faith without works is dead also
+1 Peter 5:7 | fib | medium | verses | Casting all your ____ upon him; for he careth for you. | care | | Casting all your care upon him; for he careth for you
+1 John 4:8 | fib | easy | verses | He that loveth not knoweth not God; for God is ____. | love | | for God is love
+Jude 1:9 | mc | hard | characters | Who disputed with the devil about the body of Moses? | Michael the archangel | Gabriel; Joshua; Elijah | Michael the archangel, when contending with the devil he disputed about the body of Moses
+Revelation 1:9 | mc | medium | geography | On which isle was John when he received the Revelation? | Patmos | Cyprus; Melita; Crete | was in the isle that is called Patmos
+Revelation 1:11 | mc | medium | numbers | To how many churches in Asia was John told to send what he saw? | Seven | Twelve; Three; Ten | send it unto the seven churches which are in Asia
+Revelation 21:21 | mc | medium | history | According to Revelation 21:21, what was each gate of the new Jerusalem made of? | One pearl | Pure gold; Jasper; Sapphire | every several gate was of one pearl
+Revelation 22:13 | fib | easy | verses | I am Alpha and ____, the beginning and the end, the first and the last. | Omega | | I am Alpha and Omega, the beginning and the end, the first and the last

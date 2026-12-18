@@ -40,6 +40,16 @@ Power BI Certification | Microsoft
 
 **Results:** See [`/rentradar`](./rentradar) for the full codebase and docs.
 
+#### Bible Quiz Master | Personal Project
+**Objective:** Built a Bible quiz platform in which one verified question bank powers a mobile quiz app, a quiz generator for teachers and churches, and a PDF ebook.
+
+**Actions**
+- Built a Next.js/TypeScript/Tailwind installable web app with a seeded quiz generator (filters by book, topic, difficulty, format and audience), timed quizzes, instant feedback and printable answer sheets.
+- Designed a quality pipeline in which every question cites a verse and is checked automatically against the full King James text (31,102 verses), then signed off by a human reviewer, with CI blocking any question that fails.
+- Generated a print-ready ebook (Letter and A4, with real contents page numbers) from the same data, and added signed access codes for the ebook and app bundle.
+
+**Results:** See [`/bible-quiz-master`](./bible-quiz-master) for the codebase, roadmap and docs.
+
 #### Sales Performance Dashboard | Quantum Analysis
 **Objective:** Developed a comprehensive sales performance dashboard in Power BI to provide real-time insights into key metrics.
 

@@ -1,0 +1,67 @@
+# Bible Quiz Master question source: Matthew to John
+# reference | type | difficulty | category | question | answer | options | evidence
+
+Matthew 1:21 | mc | easy | life-of-jesus | Why was the child to be named Jesus, according to the angel in Matthew 1:21? | For he shall save his people from their sins | For he shall be king of the Jews; For he was born in Bethlehem; For he shall build the temple | thou shalt call his name JESUS: for he shall save his people from their sins
+Matthew 1:23 | mc | medium | life-of-jesus | What does the name Emmanuel mean? | God with us | God is salvation; Prince of peace; Son of David | Emmanuel, which being interpreted is, God with us
+Matthew 2:1 | mc | easy | life-of-jesus | In which town was Jesus born? | Bethlehem of Judaea | Nazareth; Jerusalem; Capernaum | Jesus was born in Bethlehem of Judaea
+Matthew 2:11 | mc | easy | life-of-jesus | What gifts did the wise men present to the young child? | Gold, frankincense and myrrh | Gold, silver and incense; Oil, wine and bread; Myrrh, aloes and spices | gold, and frankincense, and myrrh
+Matthew 2:13 | mc | easy | geography | Into which country was Joseph told to flee with the young child and His mother? | Egypt | Syria; Babylon; Moab | flee into Egypt
+Matthew 3:4 | mc | easy | characters | What was the food of John the Baptist? | Locusts and wild honey | Bread and fish; Figs and dates; Manna and water | his meat was locusts and wild honey
+Matthew 3:13 | mc | easy | life-of-jesus | In which river was Jesus baptized by John? | The Jordan | The Nile; The Euphrates; The Kidron | cometh Jesus from Galilee to Jordan unto John, to be baptized of him
+Matthew 4:2 | mc | easy | numbers | For how long did Jesus fast in the wilderness? | Forty days and forty nights | Seven days; Twelve days; Three days and three nights | when he had fasted forty days and forty nights
+Matthew 4:4 | fib | easy | verses | Man shall not live by ____ alone, but by every word that proceedeth out of the mouth of God. | bread | | Man shall not live by bread alone
+Matthew 4:19 | mc | easy | life-of-jesus | What did Jesus say He would make Peter and Andrew? | Fishers of men | Shepherds of the flock; Pillars of the church; Kings and priests | I will make you fishers of men
+Matthew 5:3 | fib | medium | verses | Blessed are the poor in ____: for theirs is the kingdom of heaven. | spirit | | Blessed are the poor in spirit: for theirs is the kingdom of heaven
+Matthew 5:14 | mc | easy | verses | In the sermon on the mount, Jesus told His hearers, "Ye are the ____ of the world." | light | salt; hope; shepherds | Ye are the light of the world
+Matthew 6:9 | fib | easy | verses | Our Father which art in heaven, ____ be thy name. | Hallowed | | Our Father which art in heaven, Hallowed be thy name
+Matthew 7:24 | mc | easy | parables | In the parable, where did the wise man build his house? | Upon a rock | Upon the sand; On a hill; By the sea | a wise man, which built his house upon a rock
+Matthew 9:9 | mc | medium | early-church | What was Matthew doing when Jesus called him? | Sitting at the receipt of custom | Mending nets; Keeping sheep; Selling doves in the temple | named Matthew, sitting at the receipt of custom
+Matthew 13:31 | mc | medium | parables | To what tiny seed did Jesus liken the kingdom of heaven? | A grain of mustard seed | A grain of wheat; A seed of barley; A fig seed | The kingdom of heaven is like to a grain of mustard seed
+Matthew 14:17 | mc | easy | miracles | What food did the disciples have before Jesus fed the multitude in Matthew 14? | Five loaves and two fishes | Seven loaves and a few fishes; Two loaves and five fishes; Twelve loaves | We have here but five loaves, and two fishes
+Matthew 14:21 | mc | medium | numbers | About how many men ate when Jesus fed the multitude with five loaves? | Five thousand | Four thousand; Three thousand; Ten thousand | about five thousand men, beside women and children
+Matthew 14:29 | mc | easy | miracles | Which disciple walked on the water to go to Jesus? | Peter | John; Andrew; Thomas | when Peter was come down out of the ship, he walked on the water
+Matthew 16:16 | who_said | medium | who-said-it | Who said, "Thou art the Christ, the Son of the living God"? | Simon Peter | John the Baptist; Thomas; Nathanael | Simon Peter answered and said, Thou art the Christ, the Son of the living God
+Matthew 17:1 | mc | medium | life-of-jesus | Which three disciples did Jesus take up the high mountain where He was transfigured? | Peter, James and John | Peter, Andrew and Philip; James, John and Matthew; Thomas, Peter and John | Jesus taketh Peter, James, and John his brother
+Matthew 25:2 | mc | medium | parables | In the parable of the ten virgins, how many were wise? | Five | Two; Seven; Ten | five of them were wise, and five were foolish
+Matthew 26:15 | mc | easy | death-resurrection | For how much did Judas agree to betray Jesus? | Thirty pieces of silver | Twenty pieces of silver; Forty pieces of gold; Fifty shekels | they covenanted with him for thirty pieces of silver
+Matthew 27:2 | mc | easy | death-resurrection | Which governor was Jesus delivered to? | Pontius Pilate | Herod; Felix; Caiaphas | delivered him to Pontius Pilate the governor
+Matthew 27:32 | mc | medium | death-resurrection | Which man of Cyrene was compelled to bear the cross of Jesus? | Simon | Joseph; Alexander; Lucius | a man of Cyrene, Simon by name: him they compelled to bear his cross
+Matthew 27:33 | mc | medium | death-resurrection | What does the name Golgotha mean? | A place of a skull | Garden of olives; Hill of sorrow; Place of judgment | Golgotha, that is to say, a place of a skull
+Matthew 28:19 | mc | easy | verses | In the great commission, in whose name were the disciples to baptize? | The Father, the Son and the Holy Ghost | The Lord Jesus only; Moses and the prophets; The twelve apostles | baptizing them in the name of the Father, and of the Son, and of the Holy Ghost
+Mark 1:1 | which_book | hard | books | Which Gospel opens with "The beginning of the gospel of Jesus Christ, the Son of God"? | Mark | Matthew; Luke; John | The beginning of the gospel of Jesus Christ, the Son of God
+Mark 2:4 | mc | medium | miracles | How did four men bring a man sick of the palsy to Jesus when the house was crowded? | They uncovered the roof and let down the bed | They came through a window; They waited outside the door; They called Jesus outside | they uncovered the roof where he was
+Mark 5:9 | mc | medium | miracles | What name did the unclean spirit in the man of the Gadarenes give? | Legion | Beelzebub; Abaddon; Lucifer | My name is Legion: for we are many
+Mark 5:25 | mc | medium | miracles | For how many years had the woman with an issue of blood suffered? | Twelve years | Seven years; Eighteen years; Thirty-eight years | a certain woman, which had an issue of blood twelve years
+Mark 10:46 | mc | medium | miracles | What was the name of the blind beggar healed near Jericho in Mark 10? | Bartimaeus | Lazarus; Zacchaeus; Malchus | blind Bartimaeus, the son of Timaeus
+Mark 12:42 | mc | easy | life-of-jesus | What did the poor widow throw into the treasury? | Two mites | One talent; A silver coin; A gold ring | she threw in two mites
+Luke 1:13 | mc | medium | characters | What name did the angel tell Zacharias to give his son? | John | Jesus; Elias; Samuel | thou shalt call his name John
+Luke 1:26 | mc | easy | life-of-jesus | Which angel was sent to Mary in Nazareth? | Gabriel | Michael; Raphael; Uriel | the angel Gabriel was sent from God unto a city of Galilee, named Nazareth
+Luke 2:7 | mc | easy | life-of-jesus | Where did Mary lay the baby Jesus? | In a manger | In a cradle; In a basket; In the temple | laid him in a manger; because there was no room for them in the inn
+Luke 2:42 | mc | medium | life-of-jesus | How old was Jesus when He went up to Jerusalem and stayed behind in the temple? | Twelve years old | Eight years old; Thirteen years old; Thirty years old | when he was twelve years old, they went up to Jerusalem
+Luke 3:23 | mc | medium | life-of-jesus | About how old was Jesus when He began His ministry? | About thirty | About twenty; About twenty-five; About forty | Jesus himself began to be about thirty years of age
+Luke 10:33 | mc | easy | parables | In the parable, who had compassion on the man who fell among thieves? | A Samaritan | A priest; A Levite; A Pharisee | a certain Samaritan, as he journeyed, came where he was: and when he saw him, he had compassion on him
+Luke 10:39 | mc | easy | women | Which sister of Martha sat at Jesus' feet and heard His word? | Mary | Salome; Joanna; Susanna | a sister called Mary, which also sat at Jesus' feet, and heard his word
+Luke 15:4 | mc | easy | parables | In the parable of the lost sheep, how many sheep did the man have? | 100 | 99; 50; 12 | having an hundred sheep, if he lose one of them
+Luke 15:8 | mc | medium | parables | In the parable of the lost coin, how many pieces of silver did the woman have? | Ten | Twelve; Seven; Thirty | what woman having ten pieces of silver, if she lose one piece
+Luke 15:16 | mc | medium | parables | What did the prodigal son long to eat in the far country? | The husks that the swine did eat | Crumbs from the rich man's table; Wild honey; Barley bread | the husks that the swine did eat
+Luke 17:17 | mc | medium | miracles | Of the ten lepers Jesus cleansed, how many returned to give thanks? | One | Two; Five; None | Were there not ten cleansed? but where are the nine
+Luke 19:4 | mc | easy | characters | What did Zacchaeus climb to see Jesus? | A sycomore tree | A fig tree; A rooftop; A wall | climbed up into a sycomore tree to see him
+Luke 23:33 | mc | medium | death-resurrection | Which name does Luke give to the place where Jesus was crucified? | Calvary | Gethsemane; Bethany; Olivet | the place, which is called Calvary
+Luke 24:13 | mc | medium | death-resurrection | To which village were two disciples going when the risen Jesus walked with them? | Emmaus | Bethany; Cana; Nain | a village called Emmaus
+John 1:1 | fib | easy | verses | In the beginning was the ____, and the ____ was with God, and the ____ was God. | Word | | In the beginning was the Word, and the Word was with God, and the Word was God
+John 1:29 | who_said | medium | who-said-it | Who said of Jesus, "Behold the Lamb of God, which taketh away the sin of the world"? | John the Baptist/John | Peter; Andrew; Simeon | Behold the Lamb of God, which taketh away the sin of the world
+John 2:1 | mc | easy | miracles | At a marriage in which town did Jesus turn water into wine? | Cana of Galilee | Capernaum; Nazareth; Bethany | there was a marriage in Cana of Galilee
+John 3:2 | mc | medium | characters | Which ruler of the Jews came to Jesus by night? | Nicodemus | Joseph of Arimathaea; Jairus; Gamaliel | The same came to Jesus by night
+John 3:16 | fib | easy | verses | For God so loved the world, that he gave his only begotten ____. | Son | | For God so loved the world, that he gave his only begotten Son
+John 4:7 | mc | easy | women | Jesus asked for a drink from a woman of which region? | Samaria | Galilee; Judaea; Decapolis | There cometh a woman of Samaria to draw water
+John 6:9 | mc | medium | miracles | What kind of loaves did the lad have in John 6? | Five barley loaves | Five wheat loaves; Seven barley loaves; Two loaves of rye | There is a lad here, which hath five barley loaves, and two small fishes
+John 8:12 | who_said | easy | who-said-it | Who said, "I am the light of the world: he that followeth me shall not walk in darkness"? | Jesus | John the Baptist; Paul; Isaiah | I am the light of the world
+John 10:11 | fib | easy | verses | I am the good ____: the good ____ giveth his life for the sheep. | shepherd | | I am the good shepherd: the good shepherd giveth his life for the sheep
+John 11:35 | fib | easy | verses | Jesus ____. | wept | | Jesus wept
+John 11:39 | mc | medium | miracles | How long had Lazarus been dead when Jesus came to the grave? | Four days | Three days; Two days; Seven days | he hath been dead four days
+John 13:5 | mc | easy | life-of-jesus | At the supper, what did Jesus begin to wash? | The disciples' feet | The disciples' hands; The cups; The table | began to wash the disciples' feet
+John 14:6 | fib | easy | verses | Jesus saith unto him, I am the way, the ____, and the life. | truth | | I am the way, the truth, and the life
+John 18:10 | mc | medium | death-resurrection | What was the name of the high priest's servant whose ear Peter cut off? | Malchus | Barabbas; Alexander; Cleopas | The servant's name was Malchus
+John 19:39 | mc | hard | death-resurrection | What did Nicodemus bring for the burial of Jesus? | A mixture of myrrh and aloes | Frankincense and oil; Linen and spices from Egypt; Nard and cassia | brought a mixture of myrrh and aloes
+John 20:25 | mc | easy | death-resurrection | Which disciple said he would not believe unless he saw the print of the nails? | Thomas | Philip; Peter; Bartholomew | Except I shall see in his hands the print of the nails
+John 21:11 | mc | hard | numbers | How many great fishes were in the net Peter drew to land in John 21? | 153 | 144; 120; 200 | full of great fishes, an hundred and fifty and three
