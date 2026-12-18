@@ -12,7 +12,7 @@ The PDF and the app read the same file, so a question is written once and appear
 
 | | |
 |---|---|
-| Questions | 262, from 48 books, all passing the automatic KJV check |
+| Questions | 314, covering all 66 books, all passing the automatic KJV check |
 | Human-verified | 0. Run `npm run bank:review` before selling (see below) |
 | Working now | Quiz generator, quiz app, daily quiz, print view, PDF ebook + answer key, access codes for the bundle, offline support, review tool, CSV import/export, tests, CI |
 | Not built yet | Accounts and dashboards, Stripe checkout, church competition mode, admin web dashboard. See [docs/ROADMAP.md](docs/ROADMAP.md) |

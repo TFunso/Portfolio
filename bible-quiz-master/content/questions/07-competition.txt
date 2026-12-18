@@ -1,0 +1,25 @@
+# Bible Quiz Master question source: harder questions for competitions and tie-breakers
+# reference | type | difficulty | category | question | answer | options | evidence
+
+Genesis 10:9 | mc | hard | characters | Who was "a mighty hunter before the LORD"? | Nimrod | Esau; Ishmael; Cush | Even as Nimrod the mighty hunter before the LORD
+Genesis 14:18 | mc | hard | kings | Which king of Salem, priest of the most high God, brought forth bread and wine to Abram? | Melchizedek | Abimelech; Chedorlaomer; Bera | Melchizedek king of Salem brought forth bread and wine
+Exodus 3:1 | mc | medium | characters | Whose flock was Moses keeping when he came to the mountain of God? | Jethro's, the priest of Midian | Pharaoh's; Aaron's; Laban's | Moses kept the flock of Jethro his father in law, the priest of Midian
+Numbers 12:10 | mc | hard | women | Who became leprous, white as snow, after speaking against Moses? | Miriam | Zipporah; Elisheba; Rahab | Miriam became leprous, white as snow
+Joshua 7:21 | mc | hard | history | Besides silver and a wedge of gold, what did Achan covet and hide in his tent? | A goodly Babylonish garment | A golden idol; A jar of oil; A silver crown | a goodly Babylonish garment
+Judges 3:15 | mc | hard | characters | Which judge of Israel was lefthanded? | Ehud | Othniel; Shamgar; Barak | Ehud the son of Gera, a Benjamite, a man lefthanded
+1 Samuel 25:3 | mc | hard | women | Who was the wife of Nabal, described as a woman of good understanding? | Abigail | Michal; Ahinoam; Abishag | the name of his wife Abigail: and she was a woman of good understanding
+2 Samuel 9:6 | mc | hard | characters | Which son of Jonathan came to David and fell on his face? | Mephibosheth | Ishbosheth; Ziba; Micha | when Mephibosheth, the son of Jonathan
+1 Kings 22:34 | mc | hard | kings | How was King Ahab struck in battle at Ramoth-gilead? | A man drew a bow at a venture | He fell from his chariot; A stone from a sling; He was pierced by a spear | a certain man drew a bow at a venture, and smote the king of Israel between the joints of the harness
+2 Kings 4:35 | mc | hard | miracles | How many times did the Shunammite's son sneeze when Elisha raised him? | Seven times | Three times; Once; Twelve times | the child sneezed seven times
+Daniel 4:33 | mc | hard | kings | Which king was driven from men and did eat grass as oxen? | Nebuchadnezzar | Belshazzar; Darius; Cyrus | Nebuchadnezzar: and he was driven from men, and did eat grass as oxen
+Matthew 27:51 | mc | medium | death-resurrection | What happened to the veil of the temple when Jesus died? | It was rent in twain from the top to the bottom | It caught fire; It was taken down by the priests; Nothing happened to it | the veil of the temple was rent in twain from the top to the bottom
+Mark 15:21 | mc | hard | death-resurrection | Simon the Cyrenian, who bore the cross, was the father of whom? | Alexander and Rufus | James and John; Ananias and Simeon; Lucius and Manaen | the father of Alexander and Rufus
+Luke 2:36 | mc | hard | women | Which prophetess, the daughter of Phanuel, spoke of the child Jesus in the temple? | Anna | Elisabeth; Huldah; Joanna | Anna, a prophetess, the daughter of Phanuel
+Luke 8:3 | mc | hard | women | Which woman, the wife of Herod's steward Chuza, ministered to Jesus of her substance? | Joanna | Susanna; Salome; Mary Magdalene | Joanna the wife of Chuza Herod's steward
+John 5:2 | mc | hard | geography | What was the name of the pool at Jerusalem with five porches? | Bethesda | Siloam; Gihon; Solomon's pool | a pool, which is called in the Hebrew tongue Bethesda, having five porches
+John 5:5 | mc | hard | numbers | How long had the man at the pool of Bethesda had his infirmity? | 38 years | 12 years; 18 years; 40 years | which had an infirmity thirty and eight years
+Acts 12:13 | mc | hard | women | Which damsel came to answer when Peter knocked at the door after his release from prison? | Rhoda | Dorcas; Lydia; Damaris | a damsel came to hearken, named Rhoda
+Acts 14:12 | mc | hard | early-church | At Lystra, what did the people call Barnabas? | Jupiter | Mercurius; Apollo; Diana | they called Barnabas, Jupiter; and Paul, Mercurius
+Acts 19:19 | mc | hard | numbers | What was the value of the books of curious arts burned at Ephesus? | Fifty thousand pieces of silver | Thirty pieces of silver; Ten thousand talents; Five hundred pence | fifty thousand pieces of silver
+Revelation 2:13 | mc | hard | early-church | Who is named the faithful martyr in the letter to the church in Pergamos? | Antipas | Stephen; Polycarp; Timothy | Antipas was my faithful martyr
+Revelation 13:18 | mc | medium | numbers | According to Revelation 13:18, what is the number of the beast? | Six hundred threescore and six (666) | Six hundred and sixty (660); Seven hundred and seventy-seven (777); One hundred forty-four thousand | his number is Six hundred threescore and six

@@ -8845,5 +8845,1719 @@
   "translation": "KJV",
   "status": "auto_checked",
   "contentHash": "10120280058d8518"
+ },
+ {
+  "id": "q_c7d350619c",
+  "reference": "1 Chronicles 4:10",
+  "book": "1 Chronicles",
+  "chapter": 4,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "who_said",
+  "difficulty": "hard",
+  "category": "who-said-it",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who prayed, \"Oh that thou wouldest bless me indeed, and enlarge my coast\"?",
+  "answer": "Jabez",
+  "acceptedAnswers": [
+   "Jabez"
+  ],
+  "options": [
+   "Jabez",
+   "Jehoshaphat",
+   "Hezekiah",
+   "Nehemiah"
+  ],
+  "evidence": [
+   "Jabez called on the God of Israel, saying, Oh that thou wouldest bless me indeed, and enlarge my coast"
+  ],
+  "verseText": "And Jabez called on the God of Israel, saying, Oh that thou wouldest bless me indeed, and enlarge my coast, and that thine hand might be with me, and that thou wouldest keep me from evil, that it may not grieve me! And God granted him that which he requested.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "9a1845461703f9d5"
+ },
+ {
+  "id": "q_c5e6461bbf",
+  "reference": "1 Chronicles 11:6",
+  "book": "1 Chronicles",
+  "chapter": 11,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who went up first against the Jebusites and so became chief and captain?",
+  "answer": "Joab",
+  "acceptedAnswers": [
+   "Joab"
+  ],
+  "options": [
+   "Joab",
+   "Abner",
+   "Benaiah",
+   "Abishai"
+  ],
+  "evidence": [
+   "So Joab the son of Zeruiah went first up, and was chief"
+  ],
+  "verseText": "And David said, Whosoever smiteth the Jebusites first shall be chief and captain. So Joab the son of Zeruiah went first up, and was chief.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "767139a6b30beae2"
+ },
+ {
+  "id": "q_e1c5f4a22e",
+  "reference": "1 Chronicles 22:8",
+  "book": "1 Chronicles",
+  "chapter": 22,
+  "verseStart": 8,
+  "verseEnd": 8,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "kings",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Why did God say David would not build a house unto His name?",
+  "answer": "He had shed blood abundantly",
+  "acceptedAnswers": [
+   "He had shed blood abundantly"
+  ],
+  "options": [
+   "He had shed blood abundantly",
+   "He was too old",
+   "He had sinned with Bathsheba",
+   "He was not of the tribe of Levi"
+  ],
+  "evidence": [
+   "Thou hast shed blood abundantly"
+  ],
+  "verseText": "But the word of the LORD came to me, saying, Thou hast shed blood abundantly, and hast made great wars: thou shalt not build an house unto my name, because thou hast shed much blood upon the earth in my sight.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "a2532298424b0ef5"
+ },
+ {
+  "id": "q_97a9286926",
+  "reference": "2 Chronicles 7:14",
+  "book": "2 Chronicles",
+  "chapter": 7,
+  "verseStart": 14,
+  "verseEnd": 14,
+  "testament": "OT",
+  "type": "which_book",
+  "difficulty": "medium",
+  "category": "books",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In which book is it written, \"If my people, which are called by my name, shall humble themselves, and pray\"?",
+  "answer": "2 Chronicles",
+  "acceptedAnswers": [
+   "2 Chronicles"
+  ],
+  "options": [
+   "2 Chronicles",
+   "1 Kings",
+   "Isaiah",
+   "Psalms"
+  ],
+  "evidence": [
+   "If my people, which are called by my name, shall humble themselves, and pray"
+  ],
+  "verseText": "If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "ec22ce9f412a05b7"
+ },
+ {
+  "id": "q_8ff1f3700e",
+  "reference": "2 Chronicles 20:22",
+  "book": "2 Chronicles",
+  "chapter": 20,
+  "verseStart": 22,
+  "verseEnd": 22,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "history",
+  "ages": [
+   "adults"
+  ],
+  "question": "In Jehoshaphat's battle, when did the LORD set ambushments against the enemy?",
+  "answer": "When the people began to sing and to praise",
+  "acceptedAnswers": [
+   "When the people began to sing and to praise"
+  ],
+  "options": [
+   "When the people began to sing and to praise",
+   "When the trumpets sounded",
+   "At midnight",
+   "When Jehoshaphat raised his sword"
+  ],
+  "evidence": [
+   "when they began to sing and to praise, the LORD set ambushments"
+  ],
+  "verseText": "And when they began to sing and to praise, the LORD set ambushments against the children of Ammon, Moab, and mount Seir, which were come against Judah; and they were smitten.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "1811d51947469a3d"
+ },
+ {
+  "id": "q_fd1bdd919d",
+  "reference": "2 Chronicles 26:21",
+  "book": "2 Chronicles",
+  "chapter": 26,
+  "verseStart": 21,
+  "verseEnd": 21,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "kings",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which king was a leper unto the day of his death after burning incense in the temple?",
+  "answer": "Uzziah",
+  "acceptedAnswers": [
+   "Uzziah"
+  ],
+  "options": [
+   "Uzziah",
+   "Jotham",
+   "Ahaz",
+   "Asa"
+  ],
+  "evidence": [
+   "Uzziah the king was a leper unto the day of his death"
+  ],
+  "verseText": "And Uzziah the king was a leper unto the day of his death, and dwelt in a several house, being a leper; for he was cut off from the house of the LORD: and Jotham his son was over the king’s house, judging the people of the land.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "9861a7bb3b8e911c"
+ },
+ {
+  "id": "q_fa3eec0159",
+  "reference": "Song of Solomon 2:1",
+  "book": "Song of Solomon",
+  "chapter": 2,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "I am the rose of ____, and the lily of the valleys.",
+  "answer": "Sharon",
+  "acceptedAnswers": [
+   "Sharon"
+  ],
+  "options": [],
+  "evidence": [
+   "I am the rose of Sharon, and the lily of the valleys"
+  ],
+  "verseText": "I am the rose of Sharon, and the lily of the valleys.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "36e102cb7fb58e7a"
+ },
+ {
+  "id": "q_d174820093",
+  "reference": "Song of Solomon 8:7",
+  "book": "Song of Solomon",
+  "chapter": 8,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "verses",
+  "ages": [
+   "adults"
+  ],
+  "question": "According to the Song of Solomon, what cannot quench love?",
+  "answer": "Many waters",
+  "acceptedAnswers": [
+   "Many waters"
+  ],
+  "options": [
+   "Many waters",
+   "Strong drink",
+   "The passing of years",
+   "Fire and smoke"
+  ],
+  "evidence": [
+   "Many waters cannot quench love"
+  ],
+  "verseText": "Many waters cannot quench love, neither can the floods drown it: if a man would give all the substance of his house for love, it would utterly be contemned.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "56abf94fe5981b27"
+ },
+ {
+  "id": "q_db0d86eeaa",
+  "reference": "Lamentations 3:23",
+  "book": "Lamentations",
+  "chapter": 3,
+  "verseStart": 23,
+  "verseEnd": 23,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "They are new every ____: great is thy faithfulness.",
+  "answer": "morning",
+  "acceptedAnswers": [
+   "morning"
+  ],
+  "options": [],
+  "evidence": [
+   "They are new every morning: great is thy faithfulness"
+  ],
+  "verseText": "They are new every morning: great is thy faithfulness.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "8e12b76f34c4dd1d"
+ },
+ {
+  "id": "q_b4cf8d9b3c",
+  "reference": "Obadiah 1:1",
+  "book": "Obadiah",
+  "chapter": 1,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "prophets",
+  "ages": [
+   "adults"
+  ],
+  "question": "The vision of Obadiah is concerning which nation?",
+  "answer": "Edom",
+  "acceptedAnswers": [
+   "Edom"
+  ],
+  "options": [
+   "Edom",
+   "Moab",
+   "Assyria",
+   "Egypt"
+  ],
+  "evidence": [
+   "Thus saith the Lord GOD concerning Edom"
+  ],
+  "verseText": "The vision of Obadiah. Thus saith the Lord GOD concerning Edom; We have heard a rumour from the LORD, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "8d1c9e117651920b"
+ },
+ {
+  "id": "q_df2638460b",
+  "reference": "Nahum 1:1",
+  "book": "Nahum",
+  "chapter": 1,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "prophets",
+  "ages": [
+   "adults"
+  ],
+  "question": "The book of Nahum is \"the burden of\" which city?",
+  "answer": "Nineveh",
+  "acceptedAnswers": [
+   "Nineveh"
+  ],
+  "options": [
+   "Nineveh",
+   "Babylon",
+   "Tyre",
+   "Damascus"
+  ],
+  "evidence": [
+   "The burden of Nineveh"
+  ],
+  "verseText": "The burden of Nineveh. The book of the vision of Nahum the Elkoshite.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b18bf333f23621ba"
+ },
+ {
+  "id": "q_cec6515aac",
+  "reference": "Zephaniah 3:17",
+  "book": "Zephaniah",
+  "chapter": 3,
+  "verseStart": 17,
+  "verseEnd": 17,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "verses",
+  "ages": [
+   "adults"
+  ],
+  "question": "According to Zephaniah 3:17, how will the LORD joy over His people?",
+  "answer": "With singing",
+  "acceptedAnswers": [
+   "With singing"
+  ],
+  "options": [
+   "With singing",
+   "With dancing",
+   "With trumpets",
+   "With a feast"
+  ],
+  "evidence": [
+   "he will joy over thee with singing"
+  ],
+  "verseText": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5a13750ad5931734"
+ },
+ {
+  "id": "q_1d4368a777",
+  "reference": "Haggai 1:1",
+  "book": "Haggai",
+  "chapter": 1,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who was governor of Judah when the word of the LORD came by Haggai?",
+  "answer": "Zerubbabel",
+  "acceptedAnswers": [
+   "Zerubbabel"
+  ],
+  "options": [
+   "Zerubbabel",
+   "Nehemiah",
+   "Ezra",
+   "Sheshbazzar"
+  ],
+  "evidence": [
+   "unto Zerubbabel the son of Shealtiel, governor of Judah"
+  ],
+  "verseText": "In the second year of Darius the king, in the sixth month, in the first day of the month, came the word of the LORD by Haggai the prophet unto Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest, saying,",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "56752caac0af68d2"
+ },
+ {
+  "id": "q_e264e0ac2d",
+  "reference": "Haggai 1:4",
+  "book": "Haggai",
+  "chapter": 1,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "prophets",
+  "ages": [
+   "adults"
+  ],
+  "question": "Through Haggai, God rebuked the people for living in cieled houses while what lay waste?",
+  "answer": "The house of the LORD",
+  "acceptedAnswers": [
+   "The house of the LORD"
+  ],
+  "options": [
+   "The house of the LORD",
+   "The walls of Jerusalem",
+   "The fields of Judah",
+   "The altar of burnt offering"
+  ],
+  "evidence": [
+   "this house lie waste"
+  ],
+  "verseText": "Is it time for you, O ye, to dwell in your cieled houses, and this house lie waste?",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "180f7386e66d521e"
+ },
+ {
+  "id": "q_ef4788473d",
+  "reference": "Zechariah 4:6",
+  "book": "Zechariah",
+  "chapter": 4,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Not by might, nor by power, but by my ____, saith the LORD of hosts.",
+  "answer": "spirit",
+  "acceptedAnswers": [
+   "spirit"
+  ],
+  "options": [],
+  "evidence": [
+   "Not by might, nor by power, but by my spirit, saith the LORD of hosts"
+  ],
+  "verseText": "Then he answered and spake unto me, saying, This is the word of the LORD unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the LORD of hosts.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "8c0124eb8d051833"
+ },
+ {
+  "id": "q_84a4ee879c",
+  "reference": "Zechariah 9:9",
+  "book": "Zechariah",
+  "chapter": 9,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "prophets",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Zechariah 9:9, the king comes lowly and riding upon what?",
+  "answer": "An ass",
+  "acceptedAnswers": [
+   "An ass"
+  ],
+  "options": [
+   "An ass",
+   "A white horse",
+   "A chariot",
+   "A camel"
+  ],
+  "evidence": [
+   "lowly, and riding upon an ass"
+  ],
+  "verseText": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "798ab9728a95dc03"
+ },
+ {
+  "id": "q_541bffd734",
+  "reference": "2 Corinthians 5:17",
+  "book": "2 Corinthians",
+  "chapter": 5,
+  "verseStart": 17,
+  "verseEnd": 17,
+  "testament": "NT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Therefore if any man be in Christ, he is a new ____.",
+  "answer": "creature",
+  "acceptedAnswers": [
+   "creature"
+  ],
+  "options": [],
+  "evidence": [
+   "if any man be in Christ, he is a new creature"
+  ],
+  "verseText": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f1cd36fdfafe5017"
+ },
+ {
+  "id": "q_5bed7fa48d",
+  "reference": "2 Corinthians 9:7",
+  "book": "2 Corinthians",
+  "chapter": 9,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "According to 2 Corinthians 9:7, what kind of giver does God love?",
+  "answer": "A cheerful giver",
+  "acceptedAnswers": [
+   "A cheerful giver"
+  ],
+  "options": [
+   "A cheerful giver",
+   "A generous giver",
+   "A faithful giver",
+   "A secret giver"
+  ],
+  "evidence": [
+   "God loveth a cheerful giver"
+  ],
+  "verseText": "Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c55ffe88daf91e8d"
+ },
+ {
+  "id": "q_70c2fef4ed",
+  "reference": "2 Corinthians 12:9",
+  "book": "2 Corinthians",
+  "chapter": 12,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "NT",
+  "type": "who_said",
+  "difficulty": "medium",
+  "category": "who-said-it",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "To whom did the Lord say, \"My grace is sufficient for thee: for my strength is made perfect in weakness\"?",
+  "answer": "Paul",
+  "acceptedAnswers": [
+   "Paul"
+  ],
+  "options": [
+   "Paul",
+   "Peter",
+   "Timothy",
+   "Moses"
+  ],
+  "evidence": [
+   "My grace is sufficient for thee: for my strength is made perfect in weakness"
+  ],
+  "verseText": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "3e9c5c1a762b6842"
+ },
+ {
+  "id": "q_dfe072f88f",
+  "reference": "Colossians 3:23",
+  "book": "Colossians",
+  "chapter": 3,
+  "verseStart": 23,
+  "verseEnd": 23,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Colossians 3:23 says whatever you do, do it heartily as to whom?",
+  "answer": "To the Lord, and not unto men",
+  "acceptedAnswers": [
+   "To the Lord, and not unto men"
+  ],
+  "options": [
+   "To the Lord, and not unto men",
+   "To your master",
+   "To your elders",
+   "To the church"
+  ],
+  "evidence": [
+   "do it heartily, as to the Lord, and not unto men"
+  ],
+  "verseText": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5179f4340d120bec"
+ },
+ {
+  "id": "q_71c5c71b1b",
+  "reference": "Colossians 4:14",
+  "book": "Colossians",
+  "chapter": 4,
+  "verseStart": 14,
+  "verseEnd": 14,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "early-church",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Whom did Paul call \"the beloved physician\"?",
+  "answer": "Luke",
+  "acceptedAnswers": [
+   "Luke"
+  ],
+  "options": [
+   "Luke",
+   "Demas",
+   "Mark",
+   "Epaphras"
+  ],
+  "evidence": [
+   "Luke, the beloved physician"
+  ],
+  "verseText": "Luke, the beloved physician, and Demas, greet you.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "3d3edac9d1fe831d"
+ },
+ {
+  "id": "q_b1a59cc139",
+  "reference": "1 Thessalonians 5:17",
+  "book": "1 Thessalonians",
+  "chapter": 5,
+  "verseStart": 17,
+  "verseEnd": 17,
+  "testament": "NT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Pray without ____.",
+  "answer": "ceasing",
+  "acceptedAnswers": [
+   "ceasing"
+  ],
+  "options": [],
+  "evidence": [
+   "Pray without ceasing"
+  ],
+  "verseText": "Pray without ceasing.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "2272ac1a9ba4c20b"
+ },
+ {
+  "id": "q_3a65d28dae",
+  "reference": "1 Thessalonians 4:16",
+  "book": "1 Thessalonians",
+  "chapter": 4,
+  "verseStart": 16,
+  "verseEnd": 16,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to 1 Thessalonians 4:16, the Lord shall descend from heaven with a shout, with the voice of the archangel, and with what?",
+  "answer": "The trump of God",
+  "acceptedAnswers": [
+   "The trump of God"
+  ],
+  "options": [
+   "The trump of God",
+   "A great earthquake",
+   "A pillar of fire",
+   "Ten thousand chariots"
+  ],
+  "evidence": [
+   "with the trump of God"
+  ],
+  "verseText": "For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7ee996e6b876378e"
+ },
+ {
+  "id": "q_ad1cabda21",
+  "reference": "2 Thessalonians 3:10",
+  "book": "2 Thessalonians",
+  "chapter": 3,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Complete Paul's rule: \"If any would not work, neither should he...\"",
+  "answer": "Eat",
+  "acceptedAnswers": [
+   "Eat"
+  ],
+  "options": [
+   "Eat",
+   "Rest",
+   "Speak",
+   "Be paid"
+  ],
+  "evidence": [
+   "if any would not work, neither should he eat"
+  ],
+  "verseText": "For even when we were with you, this we commanded you, that if any would not work, neither should he eat.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b1571ffcf9da959f"
+ },
+ {
+  "id": "q_4d6aaa807b",
+  "reference": "1 Timothy 4:12",
+  "book": "1 Timothy",
+  "chapter": 4,
+  "verseStart": 12,
+  "verseEnd": 12,
+  "testament": "NT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Let no man despise thy ____; but be thou an example of the believers.",
+  "answer": "youth",
+  "acceptedAnswers": [
+   "youth"
+  ],
+  "options": [],
+  "evidence": [
+   "Let no man despise thy youth",
+   "but be thou an example of the believers"
+  ],
+  "verseText": "Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "71df790952b8e7ad"
+ },
+ {
+  "id": "q_17486b672f",
+  "reference": "1 Timothy 6:10",
+  "book": "1 Timothy",
+  "chapter": 6,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "According to 1 Timothy 6:10, what is the root of all evil?",
+  "answer": "The love of money",
+  "acceptedAnswers": [
+   "The love of money"
+  ],
+  "options": [
+   "The love of money",
+   "Money",
+   "Pride",
+   "Idleness"
+  ],
+  "evidence": [
+   "the love of money is the root of all evil"
+  ],
+  "verseText": "For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "22cd6a70c7e37356"
+ },
+ {
+  "id": "q_87577f5706",
+  "reference": "Titus 1:5",
+  "book": "Titus",
+  "chapter": 1,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "geography",
+  "ages": [
+   "adults"
+  ],
+  "question": "On which island did Paul leave Titus to set things in order?",
+  "answer": "Crete",
+  "acceptedAnswers": [
+   "Crete"
+  ],
+  "options": [
+   "Crete",
+   "Cyprus",
+   "Melita",
+   "Patmos"
+  ],
+  "evidence": [
+   "For this cause left I thee in Crete"
+  ],
+  "verseText": "For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c0bc349fb1f82b9e"
+ },
+ {
+  "id": "q_441ec7f279",
+  "reference": "2 Peter 3:8",
+  "book": "2 Peter",
+  "chapter": 3,
+  "verseStart": 8,
+  "verseEnd": 8,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to 2 Peter 3:8, one day is with the Lord as how long?",
+  "answer": "A thousand years",
+  "acceptedAnswers": [
+   "A thousand years"
+  ],
+  "options": [
+   "A thousand years",
+   "A hundred years",
+   "Seven years",
+   "Forty years"
+  ],
+  "evidence": [
+   "one day is with the Lord as a thousand years"
+  ],
+  "verseText": "But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7f51755d89ff015b"
+ },
+ {
+  "id": "q_c5a3b9aa65",
+  "reference": "2 John 1:1",
+  "book": "2 John",
+  "chapter": 1,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "books",
+  "ages": [
+   "adults"
+  ],
+  "question": "To whom is 2 John addressed?",
+  "answer": "The elect lady and her children",
+  "acceptedAnswers": [
+   "The elect lady and her children"
+  ],
+  "options": [
+   "The elect lady and her children",
+   "The wellbeloved Gaius",
+   "The church at Ephesus",
+   "Timothy, my son"
+  ],
+  "evidence": [
+   "The elder unto the elect lady and her children"
+  ],
+  "verseText": "The elder unto the elect lady and her children, whom I love in the truth; and not I only, but also all they that have known the truth;",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c62531861cf24fbd"
+ },
+ {
+  "id": "q_ddcf3fdb4b",
+  "reference": "3 John 1:1",
+  "book": "3 John",
+  "chapter": 1,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "books",
+  "ages": [
+   "adults"
+  ],
+  "question": "To whom is 3 John addressed?",
+  "answer": "The wellbeloved Gaius",
+  "acceptedAnswers": [
+   "The wellbeloved Gaius"
+  ],
+  "options": [
+   "The wellbeloved Gaius",
+   "The elect lady and her children",
+   "Philemon",
+   "Diotrephes"
+  ],
+  "evidence": [
+   "The elder unto the wellbeloved Gaius"
+  ],
+  "verseText": "The elder unto the wellbeloved Gaius, whom I love in the truth.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "12b76008efa27b66"
+ },
+ {
+  "id": "q_d6a9c1bac9",
+  "reference": "Genesis 10:9",
+  "book": "Genesis",
+  "chapter": 10,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who was \"a mighty hunter before the LORD\"?",
+  "answer": "Nimrod",
+  "acceptedAnswers": [
+   "Nimrod"
+  ],
+  "options": [
+   "Nimrod",
+   "Esau",
+   "Ishmael",
+   "Cush"
+  ],
+  "evidence": [
+   "Even as Nimrod the mighty hunter before the LORD"
+  ],
+  "verseText": "He was a mighty hunter before the LORD: wherefore it is said, Even as Nimrod the mighty hunter before the LORD.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "66f7bdf703170bdb"
+ },
+ {
+  "id": "q_28c72f18ca",
+  "reference": "Genesis 14:18",
+  "book": "Genesis",
+  "chapter": 14,
+  "verseStart": 18,
+  "verseEnd": 18,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "kings",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which king of Salem, priest of the most high God, brought forth bread and wine to Abram?",
+  "answer": "Melchizedek",
+  "acceptedAnswers": [
+   "Melchizedek"
+  ],
+  "options": [
+   "Melchizedek",
+   "Abimelech",
+   "Chedorlaomer",
+   "Bera"
+  ],
+  "evidence": [
+   "Melchizedek king of Salem brought forth bread and wine"
+  ],
+  "verseText": "And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "0871a0b4e2edf3f5"
+ },
+ {
+  "id": "q_ad0e30e391",
+  "reference": "Exodus 3:1",
+  "book": "Exodus",
+  "chapter": 3,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Whose flock was Moses keeping when he came to the mountain of God?",
+  "answer": "Jethro's, the priest of Midian",
+  "acceptedAnswers": [
+   "Jethro's, the priest of Midian"
+  ],
+  "options": [
+   "Jethro's, the priest of Midian",
+   "Pharaoh's",
+   "Aaron's",
+   "Laban's"
+  ],
+  "evidence": [
+   "Moses kept the flock of Jethro his father in law, the priest of Midian"
+  ],
+  "verseText": "Now Moses kept the flock of Jethro his father in law, the priest of Midian: and he led the flock to the backside of the desert, and came to the mountain of God, even to Horeb.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7cd541dfa7f81af5"
+ },
+ {
+  "id": "q_d067744f7f",
+  "reference": "Numbers 12:10",
+  "book": "Numbers",
+  "chapter": 12,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "women",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who became leprous, white as snow, after speaking against Moses?",
+  "answer": "Miriam",
+  "acceptedAnswers": [
+   "Miriam"
+  ],
+  "options": [
+   "Miriam",
+   "Zipporah",
+   "Elisheba",
+   "Rahab"
+  ],
+  "evidence": [
+   "Miriam became leprous, white as snow"
+  ],
+  "verseText": "And the cloud departed from off the tabernacle; and, behold, Miriam became leprous, white as snow: and Aaron looked upon Miriam, and, behold, she was leprous.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "1a0a324d1d02a663"
+ },
+ {
+  "id": "q_bd1e173698",
+  "reference": "Joshua 7:21",
+  "book": "Joshua",
+  "chapter": 7,
+  "verseStart": 21,
+  "verseEnd": 21,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "history",
+  "ages": [
+   "adults"
+  ],
+  "question": "Besides silver and a wedge of gold, what did Achan covet and hide in his tent?",
+  "answer": "A goodly Babylonish garment",
+  "acceptedAnswers": [
+   "A goodly Babylonish garment"
+  ],
+  "options": [
+   "A goodly Babylonish garment",
+   "A golden idol",
+   "A jar of oil",
+   "A silver crown"
+  ],
+  "evidence": [
+   "a goodly Babylonish garment"
+  ],
+  "verseText": "When I saw among the spoils a goodly Babylonish garment, and two hundred shekels of silver, and a wedge of gold of fifty shekels weight, then I coveted them, and took them; and, behold, they are hid in the earth in the midst of my tent, and the silver under it.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "9d3671ec077d2489"
+ },
+ {
+  "id": "q_f6c7cb5ff1",
+  "reference": "Judges 3:15",
+  "book": "Judges",
+  "chapter": 3,
+  "verseStart": 15,
+  "verseEnd": 15,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which judge of Israel was lefthanded?",
+  "answer": "Ehud",
+  "acceptedAnswers": [
+   "Ehud"
+  ],
+  "options": [
+   "Ehud",
+   "Othniel",
+   "Shamgar",
+   "Barak"
+  ],
+  "evidence": [
+   "Ehud the son of Gera, a Benjamite, a man lefthanded"
+  ],
+  "verseText": "But when the children of Israel cried unto the LORD, the LORD raised them up a deliverer, Ehud the son of Gera, a Benjamite, a man lefthanded: and by him the children of Israel sent a present unto Eglon the king of Moab.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "cf5fb99447a8b394"
+ },
+ {
+  "id": "q_2f41c8e9b0",
+  "reference": "1 Samuel 25:3",
+  "book": "1 Samuel",
+  "chapter": 25,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "women",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who was the wife of Nabal, described as a woman of good understanding?",
+  "answer": "Abigail",
+  "acceptedAnswers": [
+   "Abigail"
+  ],
+  "options": [
+   "Abigail",
+   "Michal",
+   "Ahinoam",
+   "Abishag"
+  ],
+  "evidence": [
+   "the name of his wife Abigail: and she was a woman of good understanding"
+  ],
+  "verseText": "Now the name of the man was Nabal; and the name of his wife Abigail: and she was a woman of good understanding, and of a beautiful countenance: but the man was churlish and evil in his doings; and he was of the house of Caleb.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "14d0fa1ab847b768"
+ },
+ {
+  "id": "q_d65904252c",
+  "reference": "2 Samuel 9:6",
+  "book": "2 Samuel",
+  "chapter": 9,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which son of Jonathan came to David and fell on his face?",
+  "answer": "Mephibosheth",
+  "acceptedAnswers": [
+   "Mephibosheth"
+  ],
+  "options": [
+   "Mephibosheth",
+   "Ishbosheth",
+   "Ziba",
+   "Micha"
+  ],
+  "evidence": [
+   "when Mephibosheth, the son of Jonathan"
+  ],
+  "verseText": "Now when Mephibosheth, the son of Jonathan, the son of Saul, was come unto David, he fell on his face, and did reverence. And David said, Mephibosheth. And he answered, Behold thy servant!",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "2dec396becc692a7"
+ },
+ {
+  "id": "q_c5fef02f70",
+  "reference": "1 Kings 22:34",
+  "book": "1 Kings",
+  "chapter": 22,
+  "verseStart": 34,
+  "verseEnd": 34,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "kings",
+  "ages": [
+   "adults"
+  ],
+  "question": "How was King Ahab struck in battle at Ramoth-gilead?",
+  "answer": "A man drew a bow at a venture",
+  "acceptedAnswers": [
+   "A man drew a bow at a venture"
+  ],
+  "options": [
+   "A man drew a bow at a venture",
+   "He fell from his chariot",
+   "A stone from a sling",
+   "He was pierced by a spear"
+  ],
+  "evidence": [
+   "a certain man drew a bow at a venture, and smote the king of Israel between the joints of the harness"
+  ],
+  "verseText": "And a certain man drew a bow at a venture, and smote the king of Israel between the joints of the harness: wherefore he said unto the driver of his chariot, Turn thine hand, and carry me out of the host; for I am wounded.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "49dd2d52de12a1f5"
+ },
+ {
+  "id": "q_92c7d7e246",
+  "reference": "2 Kings 4:35",
+  "book": "2 Kings",
+  "chapter": 4,
+  "verseStart": 35,
+  "verseEnd": 35,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "miracles",
+  "ages": [
+   "adults"
+  ],
+  "question": "How many times did the Shunammite's son sneeze when Elisha raised him?",
+  "answer": "Seven times",
+  "acceptedAnswers": [
+   "Seven times"
+  ],
+  "options": [
+   "Seven times",
+   "Three times",
+   "Once",
+   "Twelve times"
+  ],
+  "evidence": [
+   "the child sneezed seven times"
+  ],
+  "verseText": "Then he returned, and walked in the house to and fro; and went up, and stretched himself upon him: and the child sneezed seven times, and the child opened his eyes.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5423bcfff9bcb3e3"
+ },
+ {
+  "id": "q_e4a6982824",
+  "reference": "Daniel 4:33",
+  "book": "Daniel",
+  "chapter": 4,
+  "verseStart": 33,
+  "verseEnd": 33,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "kings",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which king was driven from men and did eat grass as oxen?",
+  "answer": "Nebuchadnezzar",
+  "acceptedAnswers": [
+   "Nebuchadnezzar"
+  ],
+  "options": [
+   "Nebuchadnezzar",
+   "Belshazzar",
+   "Darius",
+   "Cyrus"
+  ],
+  "evidence": [
+   "Nebuchadnezzar: and he was driven from men, and did eat grass as oxen"
+  ],
+  "verseText": "The same hour was the thing fulfilled upon Nebuchadnezzar: and he was driven from men, and did eat grass as oxen, and his body was wet with the dew of heaven, till his hairs were grown like eagles’ feathers, and his nails like birds’ claws.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "6e243d56c152949f"
+ },
+ {
+  "id": "q_eb41d98e31",
+  "reference": "Matthew 27:51",
+  "book": "Matthew",
+  "chapter": 27,
+  "verseStart": 51,
+  "verseEnd": 51,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "death-resurrection",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What happened to the veil of the temple when Jesus died?",
+  "answer": "It was rent in twain from the top to the bottom",
+  "acceptedAnswers": [
+   "It was rent in twain from the top to the bottom"
+  ],
+  "options": [
+   "It was rent in twain from the top to the bottom",
+   "It caught fire",
+   "It was taken down by the priests",
+   "Nothing happened to it"
+  ],
+  "evidence": [
+   "the veil of the temple was rent in twain from the top to the bottom"
+  ],
+  "verseText": "And, behold, the veil of the temple was rent in twain from the top to the bottom; and the earth did quake, and the rocks rent;",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7b4ec5cdf0174c42"
+ },
+ {
+  "id": "q_4e2c235f96",
+  "reference": "Mark 15:21",
+  "book": "Mark",
+  "chapter": 15,
+  "verseStart": 21,
+  "verseEnd": 21,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "death-resurrection",
+  "ages": [
+   "adults"
+  ],
+  "question": "Simon the Cyrenian, who bore the cross, was the father of whom?",
+  "answer": "Alexander and Rufus",
+  "acceptedAnswers": [
+   "Alexander and Rufus"
+  ],
+  "options": [
+   "Alexander and Rufus",
+   "James and John",
+   "Ananias and Simeon",
+   "Lucius and Manaen"
+  ],
+  "evidence": [
+   "the father of Alexander and Rufus"
+  ],
+  "verseText": "And they compel one Simon a Cyrenian, who passed by, coming out of the country, the father of Alexander and Rufus, to bear his cross.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "2c2e129a0b5207b7"
+ },
+ {
+  "id": "q_22275d4ede",
+  "reference": "Luke 2:36",
+  "book": "Luke",
+  "chapter": 2,
+  "verseStart": 36,
+  "verseEnd": 36,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "women",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which prophetess, the daughter of Phanuel, spoke of the child Jesus in the temple?",
+  "answer": "Anna",
+  "acceptedAnswers": [
+   "Anna"
+  ],
+  "options": [
+   "Anna",
+   "Elisabeth",
+   "Huldah",
+   "Joanna"
+  ],
+  "evidence": [
+   "Anna, a prophetess, the daughter of Phanuel"
+  ],
+  "verseText": "And there was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Aser: she was of a great age, and had lived with an husband seven years from her virginity;",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e8211a7885b86816"
+ },
+ {
+  "id": "q_f050ed2256",
+  "reference": "Luke 8:3",
+  "book": "Luke",
+  "chapter": 8,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "women",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which woman, the wife of Herod's steward Chuza, ministered to Jesus of her substance?",
+  "answer": "Joanna",
+  "acceptedAnswers": [
+   "Joanna"
+  ],
+  "options": [
+   "Joanna",
+   "Susanna",
+   "Salome",
+   "Mary Magdalene"
+  ],
+  "evidence": [
+   "Joanna the wife of Chuza Herod's steward"
+  ],
+  "verseText": "And Joanna the wife of Chuza Herod’s steward, and Susanna, and many others, which ministered unto him of their substance.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b03720d4861d6129"
+ },
+ {
+  "id": "q_cb453245f6",
+  "reference": "John 5:2",
+  "book": "John",
+  "chapter": 5,
+  "verseStart": 2,
+  "verseEnd": 2,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "geography",
+  "ages": [
+   "adults"
+  ],
+  "question": "What was the name of the pool at Jerusalem with five porches?",
+  "answer": "Bethesda",
+  "acceptedAnswers": [
+   "Bethesda"
+  ],
+  "options": [
+   "Bethesda",
+   "Siloam",
+   "Gihon",
+   "Solomon's pool"
+  ],
+  "evidence": [
+   "a pool, which is called in the Hebrew tongue Bethesda, having five porches"
+  ],
+  "verseText": "Now there is at Jerusalem by the sheep market a pool, which is called in the Hebrew tongue Bethesda, having five porches.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c2d174cdf16fa609"
+ },
+ {
+  "id": "q_4d1e6555f9",
+  "reference": "John 5:5",
+  "book": "John",
+  "chapter": 5,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "numbers",
+  "ages": [
+   "adults"
+  ],
+  "question": "How long had the man at the pool of Bethesda had his infirmity?",
+  "answer": "38 years",
+  "acceptedAnswers": [
+   "38 years"
+  ],
+  "options": [
+   "38 years",
+   "12 years",
+   "18 years",
+   "40 years"
+  ],
+  "evidence": [
+   "which had an infirmity thirty and eight years"
+  ],
+  "verseText": "And a certain man was there, which had an infirmity thirty and eight years.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b63c410d601d26a5"
+ },
+ {
+  "id": "q_22f2a2c97a",
+  "reference": "Acts 12:13",
+  "book": "Acts",
+  "chapter": 12,
+  "verseStart": 13,
+  "verseEnd": 13,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "women",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which damsel came to answer when Peter knocked at the door after his release from prison?",
+  "answer": "Rhoda",
+  "acceptedAnswers": [
+   "Rhoda"
+  ],
+  "options": [
+   "Rhoda",
+   "Dorcas",
+   "Lydia",
+   "Damaris"
+  ],
+  "evidence": [
+   "a damsel came to hearken, named Rhoda"
+  ],
+  "verseText": "And as Peter knocked at the door of the gate, a damsel came to hearken, named Rhoda.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "9699f6ab339da601"
+ },
+ {
+  "id": "q_5f54fa8ef5",
+  "reference": "Acts 14:12",
+  "book": "Acts",
+  "chapter": 14,
+  "verseStart": 12,
+  "verseEnd": 12,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "early-church",
+  "ages": [
+   "adults"
+  ],
+  "question": "At Lystra, what did the people call Barnabas?",
+  "answer": "Jupiter",
+  "acceptedAnswers": [
+   "Jupiter"
+  ],
+  "options": [
+   "Jupiter",
+   "Mercurius",
+   "Apollo",
+   "Diana"
+  ],
+  "evidence": [
+   "they called Barnabas, Jupiter",
+   "and Paul, Mercurius"
+  ],
+  "verseText": "And they called Barnabas, Jupiter; and Paul, Mercurius, because he was the chief speaker.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "46844f7fae0f16c6"
+ },
+ {
+  "id": "q_b4d1de9ae6",
+  "reference": "Acts 19:19",
+  "book": "Acts",
+  "chapter": 19,
+  "verseStart": 19,
+  "verseEnd": 19,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "numbers",
+  "ages": [
+   "adults"
+  ],
+  "question": "What was the value of the books of curious arts burned at Ephesus?",
+  "answer": "Fifty thousand pieces of silver",
+  "acceptedAnswers": [
+   "Fifty thousand pieces of silver"
+  ],
+  "options": [
+   "Fifty thousand pieces of silver",
+   "Thirty pieces of silver",
+   "Ten thousand talents",
+   "Five hundred pence"
+  ],
+  "evidence": [
+   "fifty thousand pieces of silver"
+  ],
+  "verseText": "Many of them also which used curious arts brought their books together, and burned them before all men: and they counted the price of them, and found it fifty thousand pieces of silver.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "3b57e9fa46ad039b"
+ },
+ {
+  "id": "q_b88b65755e",
+  "reference": "Revelation 2:13",
+  "book": "Revelation",
+  "chapter": 2,
+  "verseStart": 13,
+  "verseEnd": 13,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "early-church",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who is named the faithful martyr in the letter to the church in Pergamos?",
+  "answer": "Antipas",
+  "acceptedAnswers": [
+   "Antipas"
+  ],
+  "options": [
+   "Antipas",
+   "Stephen",
+   "Polycarp",
+   "Timothy"
+  ],
+  "evidence": [
+   "Antipas was my faithful martyr"
+  ],
+  "verseText": "I know thy works, and where thou dwellest, even where Satan’s seat is: and thou holdest fast my name, and hast not denied my faith, even in those days wherein Antipas was my faithful martyr, who was slain among you, where Satan dwelleth.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "48e5d5e13dbda413"
+ },
+ {
+  "id": "q_ef2e2f1b8a",
+  "reference": "Revelation 13:18",
+  "book": "Revelation",
+  "chapter": 13,
+  "verseStart": 18,
+  "verseEnd": 18,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "numbers",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Revelation 13:18, what is the number of the beast?",
+  "answer": "Six hundred threescore and six (666)",
+  "acceptedAnswers": [
+   "Six hundred threescore and six (666)"
+  ],
+  "options": [
+   "Six hundred threescore and six (666)",
+   "Six hundred and sixty (660)",
+   "Seven hundred and seventy-seven (777)",
+   "One hundred forty-four thousand"
+  ],
+  "evidence": [
+   "his number is Six hundred threescore and six"
+  ],
+  "verseText": "Here is wisdom. Let him that hath understanding count the number of the beast: for it is the number of a man; and his number is Six hundred threescore and six.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "be5a565c36e7b554"
  }
 ]

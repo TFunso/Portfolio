@@ -1,0 +1,33 @@
+# Bible Quiz Master question source: books that had no questions yet
+# reference | type | difficulty | category | question | answer | options | evidence
+
+1 Chronicles 4:10 | who_said | hard | who-said-it | Who prayed, "Oh that thou wouldest bless me indeed, and enlarge my coast"? | Jabez | Jehoshaphat; Hezekiah; Nehemiah | Jabez called on the God of Israel, saying, Oh that thou wouldest bless me indeed, and enlarge my coast
+1 Chronicles 11:6 | mc | hard | characters | Who went up first against the Jebusites and so became chief and captain? | Joab | Abner; Benaiah; Abishai | So Joab the son of Zeruiah went first up, and was chief
+1 Chronicles 22:8 | mc | medium | kings | Why did God say David would not build a house unto His name? | He had shed blood abundantly | He was too old; He had sinned with Bathsheba; He was not of the tribe of Levi | Thou hast shed blood abundantly
+2 Chronicles 7:14 | which_book | medium | books | In which book is it written, "If my people, which are called by my name, shall humble themselves, and pray"? | 2 Chronicles | 1 Kings; Isaiah; Psalms | If my people, which are called by my name, shall humble themselves, and pray
+2 Chronicles 20:22 | mc | hard | history | In Jehoshaphat's battle, when did the LORD set ambushments against the enemy? | When the people began to sing and to praise | When the trumpets sounded; At midnight; When Jehoshaphat raised his sword | when they began to sing and to praise, the LORD set ambushments
+2 Chronicles 26:21 | mc | hard | kings | Which king was a leper unto the day of his death after burning incense in the temple? | Uzziah | Jotham; Ahaz; Asa | Uzziah the king was a leper unto the day of his death
+Song of Solomon 2:1 | fib | medium | verses | I am the rose of ____, and the lily of the valleys. | Sharon | | I am the rose of Sharon, and the lily of the valleys
+Song of Solomon 8:7 | mc | hard | verses | According to the Song of Solomon, what cannot quench love? | Many waters | Strong drink; The passing of years; Fire and smoke | Many waters cannot quench love
+Lamentations 3:23 | fib | easy | verses | They are new every ____: great is thy faithfulness. | morning | | They are new every morning: great is thy faithfulness
+Obadiah 1:1 | mc | hard | prophets | The vision of Obadiah is concerning which nation? | Edom | Moab; Assyria; Egypt | Thus saith the Lord GOD concerning Edom
+Nahum 1:1 | mc | hard | prophets | The book of Nahum is "the burden of" which city? | Nineveh | Babylon; Tyre; Damascus | The burden of Nineveh
+Zephaniah 3:17 | mc | hard | verses | According to Zephaniah 3:17, how will the LORD joy over His people? | With singing | With dancing; With trumpets; With a feast | he will joy over thee with singing
+Haggai 1:1 | mc | hard | characters | Who was governor of Judah when the word of the LORD came by Haggai? | Zerubbabel | Nehemiah; Ezra; Sheshbazzar | unto Zerubbabel the son of Shealtiel, governor of Judah
+Haggai 1:4 | mc | hard | prophets | Through Haggai, God rebuked the people for living in cieled houses while what lay waste? | The house of the LORD | The walls of Jerusalem; The fields of Judah; The altar of burnt offering | this house lie waste
+Zechariah 4:6 | fib | medium | verses | Not by might, nor by power, but by my ____, saith the LORD of hosts. | spirit | | Not by might, nor by power, but by my spirit, saith the LORD of hosts
+Zechariah 9:9 | mc | medium | prophets | According to Zechariah 9:9, the king comes lowly and riding upon what? | An ass | A white horse; A chariot; A camel | lowly, and riding upon an ass
+2 Corinthians 5:17 | fib | easy | verses | Therefore if any man be in Christ, he is a new ____. | creature | | if any man be in Christ, he is a new creature
+2 Corinthians 9:7 | mc | easy | verses | According to 2 Corinthians 9:7, what kind of giver does God love? | A cheerful giver | A generous giver; A faithful giver; A secret giver | God loveth a cheerful giver
+2 Corinthians 12:9 | who_said | medium | who-said-it | To whom did the Lord say, "My grace is sufficient for thee: for my strength is made perfect in weakness"? | Paul | Peter; Timothy; Moses | My grace is sufficient for thee: for my strength is made perfect in weakness
+Colossians 3:23 | mc | medium | verses | Colossians 3:23 says whatever you do, do it heartily as to whom? | To the Lord, and not unto men | To your master; To your elders; To the church | do it heartily, as to the Lord, and not unto men
+Colossians 4:14 | mc | medium | early-church | Whom did Paul call "the beloved physician"? | Luke | Demas; Mark; Epaphras | Luke, the beloved physician
+1 Thessalonians 5:17 | fib | easy | verses | Pray without ____. | ceasing | | Pray without ceasing
+1 Thessalonians 4:16 | mc | medium | verses | According to 1 Thessalonians 4:16, the Lord shall descend from heaven with a shout, with the voice of the archangel, and with what? | The trump of God | A great earthquake; A pillar of fire; Ten thousand chariots | with the trump of God
+2 Thessalonians 3:10 | mc | medium | verses | Complete Paul's rule: "If any would not work, neither should he..." | Eat | Rest; Speak; Be paid | if any would not work, neither should he eat
+1 Timothy 4:12 | fib | easy | verses | Let no man despise thy ____; but be thou an example of the believers. | youth | | Let no man despise thy youth; but be thou an example of the believers
+1 Timothy 6:10 | mc | easy | verses | According to 1 Timothy 6:10, what is the root of all evil? | The love of money | Money; Pride; Idleness | the love of money is the root of all evil
+Titus 1:5 | mc | hard | geography | On which island did Paul leave Titus to set things in order? | Crete | Cyprus; Melita; Patmos | For this cause left I thee in Crete
+2 Peter 3:8 | mc | medium | verses | According to 2 Peter 3:8, one day is with the Lord as how long? | A thousand years | A hundred years; Seven years; Forty years | one day is with the Lord as a thousand years
+2 John 1:1 | mc | hard | books | To whom is 2 John addressed? | The elect lady and her children | The wellbeloved Gaius; The church at Ephesus; Timothy, my son | The elder unto the elect lady and her children
+3 John 1:1 | mc | hard | books | To whom is 3 John addressed? | The wellbeloved Gaius | The elect lady and her children; Philemon; Diotrephes | The elder unto the wellbeloved Gaius

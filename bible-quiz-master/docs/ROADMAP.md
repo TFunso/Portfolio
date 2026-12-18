@@ -7,7 +7,7 @@ Status of the Bible Quiz Master master prompt, stage by stage. The first release
 - [x] Application structure (Next.js 14, TypeScript, Tailwind, mobile-first, installable PWA with offline fallback)
 - [x] Question schema: reference, book, chapter, verses, testament, type, difficulty, category, age groups, answer, accepted answers, options, evidence, KJV text, status, reviewer, review date, content fingerprint
 - [x] Verification workflow: automatic KJV check → human review → verified; edits after approval send a question back for review
-- [x] Question bank: 262 questions from 48 books, 16 categories, 5 formats, 3 difficulty levels
+- [x] Question bank: 314 questions covering all 66 books, 16 categories, 5 formats, 3 difficulty levels (68 advanced)
 - [x] Quiz generator: books, testament, topics, difficulty, format, audience, length (5 to 100), time limit, feedback timing, seeded randomization; reports shortfalls instead of inventing questions
 - [x] Quiz experience: progress, timer, immediate or end-of-quiz feedback, verse after each answer, score, breakdown by topic, review of every answer, retake, new questions with the same choices, shareable link, keyboard and screen-reader labels
 - [x] Daily quiz (same 10 questions for everyone each day)
@@ -52,5 +52,5 @@ Needs a database and accounts. Recommended: Supabase (Postgres, Auth, Row Level 
 ## Content
 
 - [ ] Grow to 500 verified questions (first paid release), then 3,000
-- [ ] Cover the 18 books with no questions yet (see `reports/verification-report.md`)
-- [ ] More `hard` questions for competitions
+- [x] Cover all 66 books
+- [ ] More `hard` questions for competitions (68 so far)
