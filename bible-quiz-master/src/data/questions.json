@@ -10559,5 +10559,6937 @@
   "translation": "KJV",
   "status": "auto_checked",
   "contentHash": "be5a565c36e7b554"
+ },
+ {
+  "id": "q_64f65b5d1a",
+  "reference": "Genesis 1:3",
+  "book": "Genesis",
+  "chapter": 1,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "And God said, Let there be ____: and there was ____.",
+  "answer": "light",
+  "acceptedAnswers": [
+   "light"
+  ],
+  "options": [],
+  "evidence": [
+   "And God said, Let there be light: and there was light"
+  ],
+  "verseText": "And God said, Let there be light: and there was light.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "d1a09efa4e5bdcea"
+ },
+ {
+  "id": "q_5581dc61cd",
+  "reference": "Genesis 1:5",
+  "book": "Genesis",
+  "chapter": 1,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "creation",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did God call the darkness?",
+  "answer": "Night",
+  "acceptedAnswers": [
+   "Night"
+  ],
+  "options": [
+   "Night",
+   "Evening",
+   "Shadow",
+   "Deep"
+  ],
+  "evidence": [
+   "the darkness he called Night"
+  ],
+  "verseText": "And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7c04904aceaba088"
+ },
+ {
+  "id": "q_813bf928bc",
+  "reference": "Genesis 1:16-19",
+  "book": "Genesis",
+  "chapter": 1,
+  "verseStart": 16,
+  "verseEnd": 19,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "medium",
+  "category": "creation",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: God made the sun, moon and stars on the fourth day.",
+  "answer": "True",
+  "acceptedAnswers": [
+   "True"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "he made the stars also",
+   "the evening and the morning were the fourth day"
+  ],
+  "verseText": "And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also. And God set them in the firmament of the heaven to give light upon the earth, And to rule over the day and over the night, and to divide the light from the darkness: and God saw that it was good. And the evening and the morning were the fourth day.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "634da0378f714eb2"
+ },
+ {
+  "id": "q_06accc6e2b",
+  "reference": "Genesis 1:31",
+  "book": "Genesis",
+  "chapter": 1,
+  "verseStart": 31,
+  "verseEnd": 31,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "creation",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "When God saw every thing that He had made, how did He describe it?",
+  "answer": "Very good",
+  "acceptedAnswers": [
+   "Very good"
+  ],
+  "options": [
+   "Very good",
+   "Finished",
+   "Holy",
+   "Perfect"
+  ],
+  "evidence": [
+   "behold, it was very good"
+  ],
+  "verseText": "And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "4a7392f47c2e777e"
+ },
+ {
+  "id": "q_8d0e971621",
+  "reference": "Genesis 2:2",
+  "book": "Genesis",
+  "chapter": 2,
+  "verseStart": 2,
+  "verseEnd": 2,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "creation",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "On which day did God rest from all His work?",
+  "answer": "The seventh day",
+  "acceptedAnswers": [
+   "The seventh day"
+  ],
+  "options": [
+   "The seventh day",
+   "The sixth day",
+   "The first day",
+   "The eighth day"
+  ],
+  "evidence": [
+   "he rested on the seventh day"
+  ],
+  "verseText": "And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "8d6dea13c97d4020"
+ },
+ {
+  "id": "q_2138a219a6",
+  "reference": "Genesis 2:10",
+  "book": "Genesis",
+  "chapter": 2,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "geography",
+  "ages": [
+   "adults"
+  ],
+  "question": "Into how many heads did the river that went out of Eden part?",
+  "answer": "Four",
+  "acceptedAnswers": [
+   "Four"
+  ],
+  "options": [
+   "Four",
+   "Two",
+   "Three",
+   "Seven"
+  ],
+  "evidence": [
+   "became into four heads"
+  ],
+  "verseText": "And a river went out of Eden to water the garden; and from thence it was parted, and became into four heads.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f7bd36f14cc38741"
+ },
+ {
+  "id": "q_a25c513c70",
+  "reference": "Genesis 2:17",
+  "book": "Genesis",
+  "chapter": 2,
+  "verseStart": 17,
+  "verseEnd": 17,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "creation",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Of which tree did God command Adam not to eat?",
+  "answer": "The tree of the knowledge of good and evil",
+  "acceptedAnswers": [
+   "The tree of the knowledge of good and evil"
+  ],
+  "options": [
+   "The tree of the knowledge of good and evil",
+   "The tree of life",
+   "The fig tree",
+   "The olive tree"
+  ],
+  "evidence": [
+   "of the tree of the knowledge of good and evil, thou shalt not eat of it"
+  ],
+  "verseText": "But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "08a788ef840e2332"
+ },
+ {
+  "id": "q_ef25734c7f",
+  "reference": "Genesis 2:19",
+  "book": "Genesis",
+  "chapter": 2,
+  "verseStart": 19,
+  "verseEnd": 19,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "creation",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Who gave names to every living creature?",
+  "answer": "Adam",
+  "acceptedAnswers": [
+   "Adam"
+  ],
+  "options": [
+   "Adam",
+   "God",
+   "Eve",
+   "Noah"
+  ],
+  "evidence": [
+   "whatsoever Adam called every living creature, that was the name thereof"
+  ],
+  "verseText": "And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "30da0243767b51ea"
+ },
+ {
+  "id": "q_01c44b663d",
+  "reference": "Genesis 3:1",
+  "book": "Genesis",
+  "chapter": 3,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "creation",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Which creature was \"more subtil than any beast of the field\"?",
+  "answer": "The serpent",
+  "acceptedAnswers": [
+   "The serpent"
+  ],
+  "options": [
+   "The serpent",
+   "The fox",
+   "The lion",
+   "The raven"
+  ],
+  "evidence": [
+   "the serpent was more subtil than any beast of the field"
+  ],
+  "verseText": "Now the serpent was more subtil than any beast of the field which the LORD God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "869d19bfada6f18b"
+ },
+ {
+  "id": "q_cc9e0f104d",
+  "reference": "Genesis 3:7",
+  "book": "Genesis",
+  "chapter": 3,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "creation",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did Adam and Eve sew together to make aprons?",
+  "answer": "Fig leaves",
+  "acceptedAnswers": [
+   "Fig leaves"
+  ],
+  "options": [
+   "Fig leaves",
+   "Olive leaves",
+   "Animal skins",
+   "Palm branches"
+  ],
+  "evidence": [
+   "they sewed fig leaves together, and made themselves aprons"
+  ],
+  "verseText": "And the eyes of them both were opened, and they knew that they were naked; and they sewed fig leaves together, and made themselves aprons.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "99d66ae39686f7c2"
+ },
+ {
+  "id": "q_cc01b92605",
+  "reference": "Genesis 3:21",
+  "book": "Genesis",
+  "chapter": 3,
+  "verseStart": 21,
+  "verseEnd": 21,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "creation",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did the LORD God make to clothe Adam and his wife?",
+  "answer": "Coats of skins",
+  "acceptedAnswers": [
+   "Coats of skins"
+  ],
+  "options": [
+   "Coats of skins",
+   "Robes of linen",
+   "Garments of wool",
+   "Aprons of leaves"
+  ],
+  "evidence": [
+   "Unto Adam also and to his wife did the LORD God make coats of skins"
+  ],
+  "verseText": "Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c34425a500c011e8"
+ },
+ {
+  "id": "q_264e8bbb55",
+  "reference": "Genesis 3:24",
+  "book": "Genesis",
+  "chapter": 3,
+  "verseStart": 24,
+  "verseEnd": 24,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "creation",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did God place east of the garden of Eden to keep the way of the tree of life?",
+  "answer": "Cherubims and a flaming sword",
+  "acceptedAnswers": [
+   "Cherubims and a flaming sword"
+  ],
+  "options": [
+   "Cherubims and a flaming sword",
+   "A great wall",
+   "A river of fire",
+   "A pillar of cloud"
+  ],
+  "evidence": [
+   "Cherubims, and a flaming sword which turned every way"
+  ],
+  "verseText": "So he drove out the man; and he placed at the east of the garden of Eden Cherubims, and a flaming sword which turned every way, to keep the way of the tree of life.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "0bb96692ae8bcee3"
+ },
+ {
+  "id": "q_358cbce7d0",
+  "reference": "Genesis 4:2",
+  "book": "Genesis",
+  "chapter": 4,
+  "verseStart": 2,
+  "verseEnd": 2,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What was Abel's work?",
+  "answer": "A keeper of sheep",
+  "acceptedAnswers": [
+   "A keeper of sheep"
+  ],
+  "options": [
+   "A keeper of sheep",
+   "A tiller of the ground",
+   "A hunter",
+   "A builder of cities"
+  ],
+  "evidence": [
+   "Abel was a keeper of sheep, but Cain was a tiller of the ground"
+  ],
+  "verseText": "And she again bare his brother Abel. And Abel was a keeper of sheep, but Cain was a tiller of the ground.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c434a84deb62640f"
+ },
+ {
+  "id": "q_ce9483c01d",
+  "reference": "Genesis 4:17",
+  "book": "Genesis",
+  "chapter": 4,
+  "verseStart": 17,
+  "verseEnd": 17,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Cain named the city he built after which son?",
+  "answer": "Enoch",
+  "acceptedAnswers": [
+   "Enoch"
+  ],
+  "options": [
+   "Enoch",
+   "Irad",
+   "Lamech",
+   "Seth"
+  ],
+  "evidence": [
+   "called the name of the city, after the name of his son, Enoch"
+  ],
+  "verseText": "And Cain knew his wife; and she conceived, and bare Enoch: and he builded a city, and called the name of the city, after the name of his son, Enoch.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "61353a1c2797dc14"
+ },
+ {
+  "id": "q_c1b74d46ab",
+  "reference": "Genesis 4:21",
+  "book": "Genesis",
+  "chapter": 4,
+  "verseStart": 21,
+  "verseEnd": 21,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who was the father of all such as handle the harp and organ?",
+  "answer": "Jubal",
+  "acceptedAnswers": [
+   "Jubal"
+  ],
+  "options": [
+   "Jubal",
+   "Jabal",
+   "Tubalcain",
+   "Lamech"
+  ],
+  "evidence": [
+   "Jubal: he was the father of all such as handle the harp and organ"
+  ],
+  "verseText": "And his brother’s name was Jubal: he was the father of all such as handle the harp and organ.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "827707371b8150b4"
+ },
+ {
+  "id": "q_f6bb7faa45",
+  "reference": "Genesis 5:32",
+  "book": "Genesis",
+  "chapter": 5,
+  "verseStart": 32,
+  "verseEnd": 32,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What were the names of Noah's three sons?",
+  "answer": "Shem, Ham and Japheth",
+  "acceptedAnswers": [
+   "Shem, Ham and Japheth"
+  ],
+  "options": [
+   "Shem, Ham and Japheth",
+   "Cain, Abel and Seth",
+   "Abraham, Nahor and Haran",
+   "Esau, Jacob and Ishmael"
+  ],
+  "evidence": [
+   "Noah begat Shem, Ham, and Japheth"
+  ],
+  "verseText": "And Noah was five hundred years old: and Noah begat Shem, Ham, and Japheth.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "4f37690d627a7a83"
+ },
+ {
+  "id": "q_9c1530ba27",
+  "reference": "Genesis 6:15",
+  "book": "Genesis",
+  "chapter": 6,
+  "verseStart": 15,
+  "verseEnd": 15,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "numbers",
+  "ages": [
+   "adults"
+  ],
+  "question": "How long was the ark to be?",
+  "answer": "300 cubits",
+  "acceptedAnswers": [
+   "300 cubits"
+  ],
+  "options": [
+   "300 cubits",
+   "100 cubits",
+   "150 cubits",
+   "500 cubits"
+  ],
+  "evidence": [
+   "The length of the ark shall be three hundred cubits"
+  ],
+  "verseText": "And this is the fashion which thou shalt make it of: The length of the ark shall be three hundred cubits, the breadth of it fifty cubits, and the height of it thirty cubits.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "a60eb2ea99ac7eba"
+ },
+ {
+  "id": "q_77f3499e37",
+  "reference": "Genesis 7:2",
+  "book": "Genesis",
+  "chapter": 7,
+  "verseStart": 2,
+  "verseEnd": 2,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: Noah was told to take every clean beast into the ark by sevens.",
+  "answer": "True",
+  "acceptedAnswers": [
+   "True"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "Of every clean beast thou shalt take to thee by sevens"
+  ],
+  "verseText": "Of every clean beast thou shalt take to thee by sevens, the male and his female: and of beasts that are not clean by two, the male and his female.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "52ec4f0aec5ac3bd"
+ },
+ {
+  "id": "q_a0198d762e",
+  "reference": "Genesis 8:7",
+  "book": "Genesis",
+  "chapter": 8,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which bird did Noah send out first?",
+  "answer": "A raven",
+  "acceptedAnswers": [
+   "A raven"
+  ],
+  "options": [
+   "A raven",
+   "A dove",
+   "An eagle",
+   "A sparrow"
+  ],
+  "evidence": [
+   "he sent forth a raven"
+  ],
+  "verseText": "And he sent forth a raven, which went forth to and fro, until the waters were dried up from off the earth.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "eb81dd452143d9da"
+ },
+ {
+  "id": "q_58b23b493b",
+  "reference": "Genesis 9:20",
+  "book": "Genesis",
+  "chapter": 9,
+  "verseStart": 20,
+  "verseEnd": 20,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Noah plant after the flood?",
+  "answer": "A vineyard",
+  "acceptedAnswers": [
+   "A vineyard"
+  ],
+  "options": [
+   "A vineyard",
+   "A fig tree",
+   "An olive grove",
+   "A garden of herbs"
+  ],
+  "evidence": [
+   "he planted a vineyard"
+  ],
+  "verseText": "And Noah began to be an husbandman, and he planted a vineyard:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "1285d18190b66334"
+ },
+ {
+  "id": "q_e7c7dba13e",
+  "reference": "Genesis 11:4",
+  "book": "Genesis",
+  "chapter": 11,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "history",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "At Babel, how high did the people want their tower to reach?",
+  "answer": "Unto heaven",
+  "acceptedAnswers": [
+   "Unto heaven"
+  ],
+  "options": [
+   "Unto heaven",
+   "To the clouds",
+   "Above the mountains",
+   "As high as the sun"
+  ],
+  "evidence": [
+   "a tower, whose top may reach unto heaven"
+  ],
+  "verseText": "And they said, Go to, let us build us a city and a tower, whose top may reach unto heaven; and let us make us a name, lest we be scattered abroad upon the face of the whole earth.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c5843c759c98859f"
+ },
+ {
+  "id": "q_fa045eda1d",
+  "reference": "Genesis 11:26",
+  "book": "Genesis",
+  "chapter": 11,
+  "verseStart": 26,
+  "verseEnd": 26,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who were the three sons of Terah?",
+  "answer": "Abram, Nahor and Haran",
+  "acceptedAnswers": [
+   "Abram, Nahor and Haran"
+  ],
+  "options": [
+   "Abram, Nahor and Haran",
+   "Abram, Lot and Isaac",
+   "Shem, Ham and Japheth",
+   "Nahor, Bethuel and Laban"
+  ],
+  "evidence": [
+   "Terah lived seventy years, and begat Abram, Nahor, and Haran"
+  ],
+  "verseText": "And Terah lived seventy years, and begat Abram, Nahor, and Haran.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "9f73eb589f319aec"
+ },
+ {
+  "id": "q_973d55cdd2",
+  "reference": "Genesis 12:4",
+  "book": "Genesis",
+  "chapter": 12,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "numbers",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "How old was Abram when he departed out of Haran?",
+  "answer": "75 years old",
+  "acceptedAnswers": [
+   "75 years old"
+  ],
+  "options": [
+   "75 years old",
+   "50 years old",
+   "90 years old",
+   "100 years old"
+  ],
+  "evidence": [
+   "Abram was seventy and five years old when he departed out of Haran"
+  ],
+  "verseText": "So Abram departed, as the LORD had spoken unto him; and Lot went with him: and Abram was seventy and five years old when he departed out of Haran.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e1d24f83ff747f8c"
+ },
+ {
+  "id": "q_1c219579cb",
+  "reference": "Genesis 12:10",
+  "book": "Genesis",
+  "chapter": 12,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Why did Abram go down into Egypt?",
+  "answer": "There was a famine in the land",
+  "acceptedAnswers": [
+   "There was a famine in the land"
+  ],
+  "options": [
+   "There was a famine in the land",
+   "He was sent by Pharaoh",
+   "He was fleeing from Lot",
+   "To buy cattle"
+  ],
+  "evidence": [
+   "there was a famine in the land: and Abram went down into Egypt"
+  ],
+  "verseText": "And there was a famine in the land: and Abram went down into Egypt to sojourn there; for the famine was grievous in the land.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5d67cb45ee977073"
+ },
+ {
+  "id": "q_0426be95e5",
+  "reference": "Genesis 13:11",
+  "book": "Genesis",
+  "chapter": 13,
+  "verseStart": 11,
+  "verseEnd": 11,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which land did Lot choose when he parted from Abram?",
+  "answer": "All the plain of Jordan",
+  "acceptedAnswers": [
+   "All the plain of Jordan"
+  ],
+  "options": [
+   "All the plain of Jordan",
+   "The land of Canaan",
+   "The hill country of Bethel",
+   "The land of Egypt"
+  ],
+  "evidence": [
+   "Lot chose him all the plain of Jordan"
+  ],
+  "verseText": "Then Lot chose him all the plain of Jordan; and Lot journeyed east: and they separated themselves the one from the other.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "ed319a7413945505"
+ },
+ {
+  "id": "q_7a9b102614",
+  "reference": "Genesis 15:5",
+  "book": "Genesis",
+  "chapter": 15,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "history",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "God told Abram to count what, saying \"So shall thy seed be\"?",
+  "answer": "The stars",
+  "acceptedAnswers": [
+   "The stars"
+  ],
+  "options": [
+   "The stars",
+   "The sand",
+   "The dust",
+   "The trees"
+  ],
+  "evidence": [
+   "tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be"
+  ],
+  "verseText": "And he brought him forth abroad, and said, Look now toward heaven, and tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "6cb7b1771503cc49"
+ },
+ {
+  "id": "q_0ff7c95df5",
+  "reference": "Genesis 16:15",
+  "book": "Genesis",
+  "chapter": 16,
+  "verseStart": 15,
+  "verseEnd": 15,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "women",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What was the name of the son Hagar bare to Abram?",
+  "answer": "Ishmael",
+  "acceptedAnswers": [
+   "Ishmael"
+  ],
+  "options": [
+   "Ishmael",
+   "Isaac",
+   "Esau",
+   "Midian"
+  ],
+  "evidence": [
+   "Abram called his son's name, which Hagar bare, Ishmael"
+  ],
+  "verseText": "And Hagar bare Abram a son: and Abram called his son’s name, which Hagar bare, Ishmael.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "a9c0d778b7557774"
+ },
+ {
+  "id": "q_be362a3db3",
+  "reference": "Genesis 18:12",
+  "book": "Genesis",
+  "chapter": 18,
+  "verseStart": 12,
+  "verseEnd": 12,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "women",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "How did Sarah react when she heard she would have a son in her old age?",
+  "answer": "She laughed",
+  "acceptedAnswers": [
+   "She laughed"
+  ],
+  "options": [
+   "She laughed",
+   "She wept",
+   "She sang",
+   "She fainted"
+  ],
+  "evidence": [
+   "Sarah laughed within herself"
+  ],
+  "verseText": "Therefore Sarah laughed within herself, saying, After I am waxed old shall I have pleasure, my lord being old also?",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "420ca4e5a431f3cb"
+ },
+ {
+  "id": "q_61d5209927",
+  "reference": "Genesis 23:19",
+  "book": "Genesis",
+  "chapter": 23,
+  "verseStart": 19,
+  "verseEnd": 19,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "geography",
+  "ages": [
+   "adults"
+  ],
+  "question": "In which cave did Abraham bury Sarah?",
+  "answer": "The cave of Machpelah",
+  "acceptedAnswers": [
+   "The cave of Machpelah"
+  ],
+  "options": [
+   "The cave of Machpelah",
+   "The cave of Adullam",
+   "The cave of Makkedah",
+   "The cave at Bethel"
+  ],
+  "evidence": [
+   "Abraham buried Sarah his wife in the cave of the field of Machpelah"
+  ],
+  "verseText": "And after this, Abraham buried Sarah his wife in the cave of the field of Machpelah before Mamre: the same is Hebron in the land of Canaan.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "99fb6afe124e6da3"
+ },
+ {
+  "id": "q_9211c55809",
+  "reference": "Genesis 24:67",
+  "book": "Genesis",
+  "chapter": 24,
+  "verseStart": 67,
+  "verseEnd": 67,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "women",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Whom did Isaac take to be his wife?",
+  "answer": "Rebekah",
+  "acceptedAnswers": [
+   "Rebekah"
+  ],
+  "options": [
+   "Rebekah",
+   "Rachel",
+   "Leah",
+   "Keturah"
+  ],
+  "evidence": [
+   "took Rebekah, and she became his wife"
+  ],
+  "verseText": "And Isaac brought her into his mother Sarah’s tent, and took Rebekah, and she became his wife; and he loved her: and Isaac was comforted after his mother’s death.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "99f1a45ca254ce86"
+ },
+ {
+  "id": "q_e3e57a7059",
+  "reference": "Genesis 25:25",
+  "book": "Genesis",
+  "chapter": 25,
+  "verseStart": 25,
+  "verseEnd": 25,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which twin came out red, all over like an hairy garment?",
+  "answer": "Esau",
+  "acceptedAnswers": [
+   "Esau"
+  ],
+  "options": [
+   "Esau",
+   "Jacob",
+   "Ishmael",
+   "Reuben"
+  ],
+  "evidence": [
+   "the first came out red, all over like an hairy garment",
+   "and they called his name Esau"
+  ],
+  "verseText": "And the first came out red, all over like an hairy garment; and they called his name Esau.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "2b4664dd21bfa9ce"
+ },
+ {
+  "id": "q_eb4b1fbdca",
+  "reference": "Genesis 27:16",
+  "book": "Genesis",
+  "chapter": 27,
+  "verseStart": 16,
+  "verseEnd": 16,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "women",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Rebekah put on Jacob's hands so that Isaac would think he was Esau?",
+  "answer": "The skins of the kids of the goats",
+  "acceptedAnswers": [
+   "The skins of the kids of the goats"
+  ],
+  "options": [
+   "The skins of the kids of the goats",
+   "Leather gloves",
+   "Esau's ring",
+   "Sheep's wool"
+  ],
+  "evidence": [
+   "she put the skins of the kids of the goats upon his hands"
+  ],
+  "verseText": "And she put the skins of the kids of the goats upon his hands, and upon the smooth of his neck:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "a94cc6b02a517cea"
+ },
+ {
+  "id": "q_a79fedb13a",
+  "reference": "Genesis 28:19",
+  "book": "Genesis",
+  "chapter": 28,
+  "verseStart": 19,
+  "verseEnd": 19,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "geography",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Jacob call the place where he dreamed of the ladder?",
+  "answer": "Bethel",
+  "acceptedAnswers": [
+   "Bethel"
+  ],
+  "options": [
+   "Bethel",
+   "Peniel",
+   "Mahanaim",
+   "Shechem"
+  ],
+  "evidence": [
+   "he called the name of that place Beth-el"
+  ],
+  "verseText": "And he called the name of that place Beth-el: but the name of that city was called Luz at the first.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "93524dabeb4d642e"
+ },
+ {
+  "id": "q_71ab4be29f",
+  "reference": "Genesis 29:25",
+  "book": "Genesis",
+  "chapter": 29,
+  "verseStart": 25,
+  "verseEnd": 25,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "women",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Whom did Laban give to Jacob in place of Rachel?",
+  "answer": "Leah",
+  "acceptedAnswers": [
+   "Leah"
+  ],
+  "options": [
+   "Leah",
+   "Bilhah",
+   "Zilpah",
+   "Dinah"
+  ],
+  "evidence": [
+   "behold, it was Leah"
+  ],
+  "verseText": "And it came to pass, that in the morning, behold, it was Leah: and he said to Laban, What is this thou hast done unto me? did not I serve with thee for Rachel? wherefore then hast thou beguiled me?",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "eacd4bc7922ab665"
+ },
+ {
+  "id": "q_88a9d4c5e4",
+  "reference": "Genesis 35:18",
+  "book": "Genesis",
+  "chapter": 35,
+  "verseStart": 18,
+  "verseEnd": 18,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "What name did Rachel give her last son before she died, which Jacob changed to Benjamin?",
+  "answer": "Benoni",
+  "acceptedAnswers": [
+   "Benoni"
+  ],
+  "options": [
+   "Benoni",
+   "Benammi",
+   "Benaiah",
+   "Ben-hadad"
+  ],
+  "evidence": [
+   "she called his name Ben-oni: but his father called him Benjamin"
+  ],
+  "verseText": "And it came to pass, as her soul was in departing, (for she died) that she called his name Ben-oni: but his father called him Benjamin.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "774eb4139ecfda15"
+ },
+ {
+  "id": "q_8f13ce9131",
+  "reference": "Genesis 37:9",
+  "book": "Genesis",
+  "chapter": 37,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In Joseph's second dream, what made obeisance to him?",
+  "answer": "The sun, the moon and the eleven stars",
+  "acceptedAnswers": [
+   "The sun, the moon and the eleven stars"
+  ],
+  "options": [
+   "The sun, the moon and the eleven stars",
+   "Eleven sheaves of wheat",
+   "Seven fat kine",
+   "Twelve lions"
+  ],
+  "evidence": [
+   "the sun and the moon and the eleven stars made obeisance to me"
+  ],
+  "verseText": "And he dreamed yet another dream, and told it his brethren, and said, Behold, I have dreamed a dream more; and, behold, the sun and the moon and the eleven stars made obeisance to me.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7c80df40b0bbeaea"
+ },
+ {
+  "id": "q_7f3490fcfe",
+  "reference": "Genesis 37:24",
+  "book": "Genesis",
+  "chapter": 37,
+  "verseStart": 24,
+  "verseEnd": 24,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: When Joseph's brothers cast him into the pit, it was full of water.",
+  "answer": "False",
+  "acceptedAnswers": [
+   "False"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "the pit was empty, there was no water in it"
+  ],
+  "verseText": "And they took him, and cast him into a pit: and the pit was empty, there was no water in it.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "048c9be21489639e"
+ },
+ {
+  "id": "q_2bbfd6895a",
+  "reference": "Genesis 39:1",
+  "book": "Genesis",
+  "chapter": 39,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Who bought Joseph in Egypt?",
+  "answer": "Potiphar, captain of the guard",
+  "acceptedAnswers": [
+   "Potiphar, captain of the guard"
+  ],
+  "options": [
+   "Potiphar, captain of the guard",
+   "Pharaoh's butler",
+   "Pharaoh himself",
+   "The chief baker"
+  ],
+  "evidence": [
+   "Potiphar, an officer of Pharaoh, captain of the guard"
+  ],
+  "verseText": "And Joseph was brought down to Egypt; and Potiphar, an officer of Pharaoh, captain of the guard, an Egyptian, bought him of the hands of the Ishmeelites, which had brought him down thither.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "268e24d85c55ca51"
+ },
+ {
+  "id": "q_09d5d59784",
+  "reference": "Genesis 40:2",
+  "book": "Genesis",
+  "chapter": 40,
+  "verseStart": 2,
+  "verseEnd": 2,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which two officers of Pharaoh were in prison with Joseph?",
+  "answer": "The chief butler and the chief baker",
+  "acceptedAnswers": [
+   "The chief butler and the chief baker"
+  ],
+  "options": [
+   "The chief butler and the chief baker",
+   "The captain and the scribe",
+   "Two magicians",
+   "The steward and the porter"
+  ],
+  "evidence": [
+   "the chief of the butlers, and against the chief of the bakers"
+  ],
+  "verseText": "And Pharaoh was wroth against two of his officers, against the chief of the butlers, and against the chief of the bakers.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "cf131142970a8156"
+ },
+ {
+  "id": "q_be3425b83c",
+  "reference": "Genesis 41:26",
+  "book": "Genesis",
+  "chapter": 41,
+  "verseStart": 26,
+  "verseEnd": 26,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "history",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "In Pharaoh's dream, what did the seven good kine stand for?",
+  "answer": "Seven years",
+  "acceptedAnswers": [
+   "Seven years"
+  ],
+  "options": [
+   "Seven years",
+   "Seven kings",
+   "Seven cities",
+   "Seven rivers"
+  ],
+  "evidence": [
+   "The seven good kine are seven years"
+  ],
+  "verseText": "The seven good kine are seven years; and the seven good ears are seven years: the dream is one.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "3c6fe94416b4a5aa"
+ },
+ {
+  "id": "q_2e6401b636",
+  "reference": "Genesis 42:3",
+  "book": "Genesis",
+  "chapter": 42,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "numbers",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "How many of Joseph's brethren went down to buy corn in Egypt?",
+  "answer": "Ten",
+  "acceptedAnswers": [
+   "Ten"
+  ],
+  "options": [
+   "Ten",
+   "Eleven",
+   "Twelve",
+   "Nine"
+  ],
+  "evidence": [
+   "Joseph's ten brethren went down to buy corn in Egypt"
+  ],
+  "verseText": "And Joseph’s ten brethren went down to buy corn in Egypt.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "1872e446bd7b1e88"
+ },
+ {
+  "id": "q_8d3135bca7",
+  "reference": "Genesis 44:2",
+  "book": "Genesis",
+  "chapter": 44,
+  "verseStart": 2,
+  "verseEnd": 2,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Joseph have hidden in Benjamin's sack?",
+  "answer": "His silver cup",
+  "acceptedAnswers": [
+   "His silver cup"
+  ],
+  "options": [
+   "His silver cup",
+   "A golden ring",
+   "A bag of gold",
+   "A royal seal"
+  ],
+  "evidence": [
+   "put my cup, the silver cup, in the sack's mouth of the youngest"
+  ],
+  "verseText": "And put my cup, the silver cup, in the sack’s mouth of the youngest, and his corn money. And he did according to the word that Joseph had spoken.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "0c51be67f842e187"
+ },
+ {
+  "id": "q_3095e1e15c",
+  "reference": "Genesis 45:4",
+  "book": "Genesis",
+  "chapter": 45,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "who_said",
+  "difficulty": "easy",
+  "category": "who-said-it",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Who said, \"I am Joseph your brother, whom ye sold into Egypt\"?",
+  "answer": "Joseph",
+  "acceptedAnswers": [
+   "Joseph"
+  ],
+  "options": [
+   "Joseph",
+   "Judah",
+   "Reuben",
+   "Benjamin"
+  ],
+  "evidence": [
+   "I am Joseph your brother, whom ye sold into Egypt"
+  ],
+  "verseText": "And Joseph said unto his brethren, Come near to me, I pray you. And they came near. And he said, I am Joseph your brother, whom ye sold into Egypt.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7bf48d26890aa39d"
+ },
+ {
+  "id": "q_5b379aa13d",
+  "reference": "Genesis 47:6",
+  "book": "Genesis",
+  "chapter": 47,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "geography",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In which land of Egypt did Pharaoh let Jacob's family dwell?",
+  "answer": "Goshen",
+  "acceptedAnswers": [
+   "Goshen"
+  ],
+  "options": [
+   "Goshen",
+   "Rameses",
+   "On",
+   "Zoan"
+  ],
+  "evidence": [
+   "in the land of Goshen let them dwell"
+  ],
+  "verseText": "The land of Egypt is before thee; in the best of the land make thy father and brethren to dwell; in the land of Goshen let them dwell: and if thou knowest any men of activity among them, then make them rulers over my cattle.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "26a88af38639f79d"
+ },
+ {
+  "id": "q_01092e2134",
+  "reference": "Genesis 49:10",
+  "book": "Genesis",
+  "chapter": 49,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "prophets",
+  "ages": [
+   "adults"
+  ],
+  "question": "From which tribe did Jacob say \"the sceptre shall not depart\"?",
+  "answer": "Judah",
+  "acceptedAnswers": [
+   "Judah"
+  ],
+  "options": [
+   "Judah",
+   "Joseph",
+   "Levi",
+   "Benjamin"
+  ],
+  "evidence": [
+   "The sceptre shall not depart from Judah"
+  ],
+  "verseText": "The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5297bbde3c335fb5"
+ },
+ {
+  "id": "q_10b0df4981",
+  "reference": "Genesis 50:20",
+  "book": "Genesis",
+  "chapter": 50,
+  "verseStart": 20,
+  "verseEnd": 20,
+  "testament": "OT",
+  "type": "who_said",
+  "difficulty": "medium",
+  "category": "who-said-it",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Who said, \"Ye thought evil against me; but God meant it unto good\"?",
+  "answer": "Joseph",
+  "acceptedAnswers": [
+   "Joseph"
+  ],
+  "options": [
+   "Joseph",
+   "Jacob",
+   "Moses",
+   "David"
+  ],
+  "evidence": [
+   "ye thought evil against me",
+   "but God meant it unto good"
+  ],
+  "verseText": "But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "a5ac48a40ebaae5f"
+ },
+ {
+  "id": "q_d948d80758",
+  "reference": "Genesis 50:26",
+  "book": "Genesis",
+  "chapter": 50,
+  "verseStart": 26,
+  "verseEnd": 26,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "numbers",
+  "ages": [
+   "adults"
+  ],
+  "question": "How old was Joseph when he died?",
+  "answer": "110 years old",
+  "acceptedAnswers": [
+   "110 years old"
+  ],
+  "options": [
+   "110 years old",
+   "120 years old",
+   "100 years old",
+   "147 years old"
+  ],
+  "evidence": [
+   "Joseph died, being an hundred and ten years old"
+  ],
+  "verseText": "So Joseph died, being an hundred and ten years old: and they embalmed him, and he was put in a coffin in Egypt.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f3e7c21d68624096"
+ },
+ {
+  "id": "q_415a736cd7",
+  "reference": "Exodus 1:8",
+  "book": "Exodus",
+  "chapter": 1,
+  "verseStart": 8,
+  "verseEnd": 8,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What was true of the new king who arose over Egypt?",
+  "answer": "He knew not Joseph",
+  "acceptedAnswers": [
+   "He knew not Joseph"
+  ],
+  "options": [
+   "He knew not Joseph",
+   "He was Joseph's son",
+   "He was a Hebrew",
+   "He feared the LORD"
+  ],
+  "evidence": [
+   "a new king over Egypt, which knew not Joseph"
+  ],
+  "verseText": "Now there arose up a new king over Egypt, which knew not Joseph.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "fb89610a879979e0"
+ },
+ {
+  "id": "q_d725281a2c",
+  "reference": "Exodus 1:17",
+  "book": "Exodus",
+  "chapter": 1,
+  "verseStart": 17,
+  "verseEnd": 17,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "medium",
+  "category": "women",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: The Hebrew midwives obeyed the king of Egypt and killed the baby boys.",
+  "answer": "False",
+  "acceptedAnswers": [
+   "False"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "the midwives feared God, and did not as the king of Egypt commanded them"
+  ],
+  "verseText": "But the midwives feared God, and did not as the king of Egypt commanded them, but saved the men children alive.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "8e391bd7c6fef53f"
+ },
+ {
+  "id": "q_67f9f34166",
+  "reference": "Exodus 2:3",
+  "book": "Exodus",
+  "chapter": 2,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did Moses' mother make to hide him in the river?",
+  "answer": "An ark of bulrushes",
+  "acceptedAnswers": [
+   "An ark of bulrushes"
+  ],
+  "options": [
+   "An ark of bulrushes",
+   "A wooden box",
+   "A reed basket of gold",
+   "A small boat of cedar"
+  ],
+  "evidence": [
+   "she took for him an ark of bulrushes"
+  ],
+  "verseText": "And when she could not longer hide him, she took for him an ark of bulrushes, and daubed it with slime and with pitch, and put the child therein; and she laid it in the flags by the river’s brink.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b95723f2f2b52cbc"
+ },
+ {
+  "id": "q_a2199e14dd",
+  "reference": "Exodus 2:15",
+  "book": "Exodus",
+  "chapter": 2,
+  "verseStart": 15,
+  "verseEnd": 15,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "geography",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Where did Moses flee from the face of Pharaoh?",
+  "answer": "The land of Midian",
+  "acceptedAnswers": [
+   "The land of Midian"
+  ],
+  "options": [
+   "The land of Midian",
+   "The land of Goshen",
+   "The land of Canaan",
+   "The land of Moab"
+  ],
+  "evidence": [
+   "Moses fled from the face of Pharaoh, and dwelt in the land of Midian"
+  ],
+  "verseText": "Now when Pharaoh heard this thing, he sought to slay Moses. But Moses fled from the face of Pharaoh, and dwelt in the land of Midian: and he sat down by a well.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "3fe9986c9cb0890e"
+ },
+ {
+  "id": "q_e1d53d0e2c",
+  "reference": "Exodus 2:21",
+  "book": "Exodus",
+  "chapter": 2,
+  "verseStart": 21,
+  "verseEnd": 21,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "women",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Whom did Moses marry?",
+  "answer": "Zipporah",
+  "acceptedAnswers": [
+   "Zipporah"
+  ],
+  "options": [
+   "Zipporah",
+   "Miriam",
+   "Jochebed",
+   "Rahab"
+  ],
+  "evidence": [
+   "he gave Moses Zipporah his daughter"
+  ],
+  "verseText": "And Moses was content to dwell with the man: and he gave Moses Zipporah his daughter.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "a7f66405e28b3cfa"
+ },
+ {
+  "id": "q_54002da838",
+  "reference": "Exodus 3:5",
+  "book": "Exodus",
+  "chapter": 3,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did God tell Moses to put off at the burning bush?",
+  "answer": "His shoes",
+  "acceptedAnswers": [
+   "His shoes"
+  ],
+  "options": [
+   "His shoes",
+   "His coat",
+   "His staff",
+   "His girdle"
+  ],
+  "evidence": [
+   "put off thy shoes from off thy feet"
+  ],
+  "verseText": "And he said, Draw not nigh hither: put off thy shoes from off thy feet, for the place whereon thou standest is holy ground.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7984a1edd3eb7fde"
+ },
+ {
+  "id": "q_028036867f",
+  "reference": "Exodus 4:3",
+  "book": "Exodus",
+  "chapter": 4,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "miracles",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did Moses' rod become when he cast it on the ground?",
+  "answer": "A serpent",
+  "acceptedAnswers": [
+   "A serpent"
+  ],
+  "options": [
+   "A serpent",
+   "A tree",
+   "A dove",
+   "A river"
+  ],
+  "evidence": [
+   "he cast it on the ground, and it became a serpent"
+  ],
+  "verseText": "And he said, Cast it on the ground. And he cast it on the ground, and it became a serpent; and Moses fled from before it.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c8b0761c970450cd"
+ },
+ {
+  "id": "q_90070c0d3a",
+  "reference": "Exodus 5:7",
+  "book": "Exodus",
+  "chapter": 5,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "After Moses first spoke to Pharaoh, what did Pharaoh stop giving the people to make brick?",
+  "answer": "Straw",
+  "acceptedAnswers": [
+   "Straw"
+  ],
+  "options": [
+   "Straw",
+   "Clay",
+   "Water",
+   "Wood"
+  ],
+  "evidence": [
+   "Ye shall no more give the people straw to make brick"
+  ],
+  "verseText": "Ye shall no more give the people straw to make brick, as heretofore: let them go and gather straw for themselves.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b34302be10226e99"
+ },
+ {
+  "id": "q_3aa53d3e98",
+  "reference": "Exodus 8:6",
+  "book": "Exodus",
+  "chapter": 8,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "miracles",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Which creatures covered the land of Egypt in the second plague?",
+  "answer": "Frogs",
+  "acceptedAnswers": [
+   "Frogs"
+  ],
+  "options": [
+   "Frogs",
+   "Locusts",
+   "Flies",
+   "Lice"
+  ],
+  "evidence": [
+   "the frogs came up, and covered the land of Egypt"
+  ],
+  "verseText": "And Aaron stretched out his hand over the waters of Egypt; and the frogs came up, and covered the land of Egypt.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "560fd214e8908aa0"
+ },
+ {
+  "id": "q_c255fc0aab",
+  "reference": "Exodus 10:22",
+  "book": "Exodus",
+  "chapter": 10,
+  "verseStart": 22,
+  "verseEnd": 22,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "miracles",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "How long did the thick darkness last in all the land of Egypt?",
+  "answer": "Three days",
+  "acceptedAnswers": [
+   "Three days"
+  ],
+  "options": [
+   "Three days",
+   "One day",
+   "Seven days",
+   "Forty days"
+  ],
+  "evidence": [
+   "there was a thick darkness in all the land of Egypt three days"
+  ],
+  "verseText": "And Moses stretched forth his hand toward heaven; and there was a thick darkness in all the land of Egypt three days:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5032a9e30cb22676"
+ },
+ {
+  "id": "q_d6a32ec5de",
+  "reference": "Exodus 12:7",
+  "book": "Exodus",
+  "chapter": 12,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "history",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Where were the Israelites told to put the blood of the Passover lamb?",
+  "answer": "On the two side posts and the upper door post",
+  "acceptedAnswers": [
+   "On the two side posts and the upper door post"
+  ],
+  "options": [
+   "On the two side posts and the upper door post",
+   "On their foreheads",
+   "On the altar",
+   "On the doors of the Egyptians"
+  ],
+  "evidence": [
+   "strike it on the two side posts and on the upper door post of the houses"
+  ],
+  "verseText": "And they shall take of the blood, and strike it on the two side posts and on the upper door post of the houses, wherein they shall eat it.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "8fd089c22847c942"
+ },
+ {
+  "id": "q_829f240683",
+  "reference": "Exodus 12:40",
+  "book": "Exodus",
+  "chapter": 12,
+  "verseStart": 40,
+  "verseEnd": 40,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "numbers",
+  "ages": [
+   "adults"
+  ],
+  "question": "How long did the children of Israel sojourn in Egypt?",
+  "answer": "430 years",
+  "acceptedAnswers": [
+   "430 years"
+  ],
+  "options": [
+   "430 years",
+   "400 years",
+   "40 years",
+   "210 years"
+  ],
+  "evidence": [
+   "was four hundred and thirty years"
+  ],
+  "verseText": "Now the sojourning of the children of Israel, who dwelt in Egypt, was four hundred and thirty years.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "d97a66e0c5df52ca"
+ },
+ {
+  "id": "q_b536f02f05",
+  "reference": "Exodus 13:21",
+  "book": "Exodus",
+  "chapter": 13,
+  "verseStart": 21,
+  "verseEnd": 21,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "miracles",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "How did the LORD lead Israel by night?",
+  "answer": "In a pillar of fire",
+  "acceptedAnswers": [
+   "In a pillar of fire"
+  ],
+  "options": [
+   "In a pillar of fire",
+   "By a bright star",
+   "By an angel with a lamp",
+   "In a pillar of cloud"
+  ],
+  "evidence": [
+   "by night in a pillar of fire, to give them light"
+  ],
+  "verseText": "And the LORD went before them by day in a pillar of a cloud, to lead them the way; and by night in a pillar of fire, to give them light; to go by day and night:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5cd6c1a6ca16cb9d"
+ },
+ {
+  "id": "q_0c7f084cdf",
+  "reference": "Exodus 15:23",
+  "book": "Exodus",
+  "chapter": 15,
+  "verseStart": 23,
+  "verseEnd": 23,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "geography",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "At which place could Israel not drink the water because it was bitter?",
+  "answer": "Marah",
+  "acceptedAnswers": [
+   "Marah"
+  ],
+  "options": [
+   "Marah",
+   "Elim",
+   "Rephidim",
+   "Kadesh"
+  ],
+  "evidence": [
+   "they could not drink of the waters of Marah, for they were bitter"
+  ],
+  "verseText": "And when they came to Marah, they could not drink of the waters of Marah, for they were bitter: therefore the name of it was called Marah.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "d5eeb72b77a0afe5"
+ },
+ {
+  "id": "q_c5299ecb51",
+  "reference": "Exodus 15:27",
+  "book": "Exodus",
+  "chapter": 15,
+  "verseStart": 27,
+  "verseEnd": 27,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "geography",
+  "ages": [
+   "adults"
+  ],
+  "question": "At Elim, how many wells of water and palm trees were there?",
+  "answer": "Twelve wells and seventy palm trees",
+  "acceptedAnswers": [
+   "Twelve wells and seventy palm trees"
+  ],
+  "options": [
+   "Twelve wells and seventy palm trees",
+   "Seven wells and twelve palm trees",
+   "Ten wells and forty palm trees",
+   "Three wells and thirty palm trees"
+  ],
+  "evidence": [
+   "twelve wells of water, and threescore and ten palm trees"
+  ],
+  "verseText": "And they came to Elim, where were twelve wells of water, and threescore and ten palm trees: and they encamped there by the waters.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "013921a931a0f751"
+ },
+ {
+  "id": "q_a2d3d79710",
+  "reference": "Exodus 16:15",
+  "book": "Exodus",
+  "chapter": 16,
+  "verseStart": 15,
+  "verseEnd": 15,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "medium",
+  "category": "miracles",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: When the Israelites first saw manna, they knew at once what it was.",
+  "answer": "False",
+  "acceptedAnswers": [
+   "False"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "for they wist not what it was"
+  ],
+  "verseText": "And when the children of Israel saw it, they said one to another, It is manna: for they wist not what it was. And Moses said unto them, This is the bread which the LORD hath given you to eat.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c3ccdfe14db89868"
+ },
+ {
+  "id": "q_296189db06",
+  "reference": "Exodus 18:17-21",
+  "book": "Exodus",
+  "chapter": 18,
+  "verseStart": 17,
+  "verseEnd": 21,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Who advised Moses to choose able men as rulers to help him judge the people?",
+  "answer": "His father in law",
+  "acceptedAnswers": [
+   "His father in law"
+  ],
+  "options": [
+   "His father in law",
+   "Aaron, his brother",
+   "Joshua, his minister",
+   "Caleb the spy"
+  ],
+  "evidence": [
+   "Moses' father in law said unto him",
+   "thou shalt provide out of all the people able men"
+  ],
+  "verseText": "And Moses’ father in law said unto him, The thing that thou doest is not good. Thou wilt surely wear away, both thou, and this people that is with thee: for this thing is too heavy for thee; thou art not able to perform it thyself alone. Hearken now unto my voice, I will give thee counsel, and God shall be with thee: Be thou for the people to God-ward, that thou mayest bring the causes unto God: And thou shalt teach them ordinances and laws, and shalt shew them the way wherein they must walk, and the work that they must do. Moreover thou shalt provide out of all the people able men, such as fear God, men of truth, hating covetousness; and place such over them, to be rulers of thousands, and rulers of hundreds, rulers of fifties, and rulers of tens:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b013942bdea91084"
+ },
+ {
+  "id": "q_d8f6d2abe4",
+  "reference": "Exodus 20:8",
+  "book": "Exodus",
+  "chapter": 20,
+  "verseStart": 8,
+  "verseEnd": 8,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Remember the ____ day, to keep it holy.",
+  "answer": "sabbath",
+  "acceptedAnswers": [
+   "sabbath"
+  ],
+  "options": [],
+  "evidence": [
+   "Remember the sabbath day, to keep it holy"
+  ],
+  "verseText": "Remember the sabbath day, to keep it holy.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "fd6c93054f935191"
+ },
+ {
+  "id": "q_81d13d6c19",
+  "reference": "Exodus 25:10",
+  "book": "Exodus",
+  "chapter": 25,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Of what wood was the ark of the covenant made?",
+  "answer": "Shittim wood",
+  "acceptedAnswers": [
+   "Shittim wood"
+  ],
+  "options": [
+   "Shittim wood",
+   "Cedar wood",
+   "Olive wood",
+   "Gopher wood"
+  ],
+  "evidence": [
+   "they shall make an ark of shittim wood"
+  ],
+  "verseText": "And they shall make an ark of shittim wood: two cubits and a half shall be the length thereof, and a cubit and a half the breadth thereof, and a cubit and a half the height thereof.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "9429cf991843b1cf"
+ },
+ {
+  "id": "q_5bc5d13655",
+  "reference": "Exodus 31:18",
+  "book": "Exodus",
+  "chapter": 31,
+  "verseStart": 18,
+  "verseEnd": 18,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "history",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "With what were the two tables of testimony written?",
+  "answer": "The finger of God",
+  "acceptedAnswers": [
+   "The finger of God"
+  ],
+  "options": [
+   "The finger of God",
+   "A chisel of iron",
+   "The rod of Moses",
+   "A pen of gold"
+  ],
+  "evidence": [
+   "written with the finger of God"
+  ],
+  "verseText": "And he gave unto Moses, when he had made an end of communing with him upon mount Sinai, two tables of testimony, tables of stone, written with the finger of God.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "65ce3b7d89b30f67"
+ },
+ {
+  "id": "q_f491a01196",
+  "reference": "Exodus 32:19",
+  "book": "Exodus",
+  "chapter": 32,
+  "verseStart": 19,
+  "verseEnd": 19,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Moses do with the tables when he saw the golden calf and the dancing?",
+  "answer": "He cast them out of his hands and brake them",
+  "acceptedAnswers": [
+   "He cast them out of his hands and brake them"
+  ],
+  "options": [
+   "He cast them out of his hands and brake them",
+   "He hid them in the tent",
+   "He gave them to Aaron",
+   "He buried them in the sand"
+  ],
+  "evidence": [
+   "he cast the tables out of his hands, and brake them beneath the mount"
+  ],
+  "verseText": "And it came to pass, as soon as he came nigh unto the camp, that he saw the calf, and the dancing: and Moses’ anger waxed hot, and he cast the tables out of his hands, and brake them beneath the mount.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b3c3fdfa06ac2f64"
+ },
+ {
+  "id": "q_3e49b1bf20",
+  "reference": "Exodus 34:29",
+  "book": "Exodus",
+  "chapter": 34,
+  "verseStart": 29,
+  "verseEnd": 29,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "True or false: When Moses came down from mount Sinai, he knew that the skin of his face shone.",
+  "answer": "False",
+  "acceptedAnswers": [
+   "False"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "Moses wist not that the skin of his face shone"
+  ],
+  "verseText": "And it came to pass, when Moses came down from mount Sinai with the two tables of testimony in Moses’ hand, when he came down from the mount, that Moses wist not that the skin of his face shone while he talked with him.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "0cead0493b6adb02"
+ },
+ {
+  "id": "q_593b400fd5",
+  "reference": "Leviticus 11:7",
+  "book": "Leviticus",
+  "chapter": 11,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which animal was unclean to Israel because it divides the hoof but does not chew the cud?",
+  "answer": "The swine",
+  "acceptedAnswers": [
+   "The swine"
+  ],
+  "options": [
+   "The swine",
+   "The ox",
+   "The sheep",
+   "The goat"
+  ],
+  "evidence": [
+   "the swine, though he divide the hoof"
+  ],
+  "verseText": "And the swine, though he divide the hoof, and be clovenfooted, yet he cheweth not the cud; he is unclean to you.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f0b6831c0fd0df01"
+ },
+ {
+  "id": "q_6066a1f97c",
+  "reference": "Leviticus 16:10",
+  "book": "Leviticus",
+  "chapter": 16,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "history",
+  "ages": [
+   "adults"
+  ],
+  "question": "On the day of atonement, what was the second goat, the one on which the lot fell, called?",
+  "answer": "The scapegoat",
+  "acceptedAnswers": [
+   "The scapegoat"
+  ],
+  "options": [
+   "The scapegoat",
+   "The sin goat",
+   "The wave goat",
+   "The firstling"
+  ],
+  "evidence": [
+   "to let him go for a scapegoat into the wilderness"
+  ],
+  "verseText": "But the goat, on which the lot fell to be the scapegoat, shall be presented alive before the LORD, to make an atonement with him, and to let him go for a scapegoat into the wilderness.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "4da3f97bc535a539"
+ },
+ {
+  "id": "q_7df95d65e5",
+  "reference": "Numbers 6:24",
+  "book": "Numbers",
+  "chapter": 6,
+  "verseStart": 24,
+  "verseEnd": 24,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "The LORD ____ thee, and keep thee.",
+  "answer": "bless",
+  "acceptedAnswers": [
+   "bless"
+  ],
+  "options": [],
+  "evidence": [
+   "The LORD bless thee, and keep thee"
+  ],
+  "verseText": "The LORD bless thee, and keep thee:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "59ce337a007534fa"
+ },
+ {
+  "id": "q_1a7a552e0c",
+  "reference": "Numbers 11:31",
+  "book": "Numbers",
+  "chapter": 11,
+  "verseStart": 31,
+  "verseEnd": 31,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "miracles",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did a wind from the LORD bring from the sea to feed Israel in the wilderness?",
+  "answer": "Quails",
+  "acceptedAnswers": [
+   "Quails"
+  ],
+  "options": [
+   "Quails",
+   "Doves",
+   "Locusts",
+   "Fish"
+  ],
+  "evidence": [
+   "brought quails from the sea"
+  ],
+  "verseText": "And there went forth a wind from the LORD, and brought quails from the sea, and let them fall by the camp, as it were a day’s journey on this side, and as it were a day’s journey on the other side, round about the camp, and as it were two cubits high upon the face of the earth.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "6c25f2ef1bd3489c"
+ },
+ {
+  "id": "q_d5840df617",
+  "reference": "Numbers 13:23",
+  "book": "Numbers",
+  "chapter": 13,
+  "verseStart": 23,
+  "verseEnd": 23,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "geography",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "From which brook did the spies cut a branch with one cluster of grapes carried between two on a staff?",
+  "answer": "Eshcol",
+  "acceptedAnswers": [
+   "Eshcol"
+  ],
+  "options": [
+   "Eshcol",
+   "Kidron",
+   "Jabbok",
+   "Arnon"
+  ],
+  "evidence": [
+   "came unto the brook of Eshcol"
+  ],
+  "verseText": "And they came unto the brook of Eshcol, and cut down from thence a branch with one cluster of grapes, and they bare it between two upon a staff; and they brought of the pomegranates, and of the figs.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "bc5b5930e3a0952e"
+ },
+ {
+  "id": "q_e5408be627",
+  "reference": "Numbers 14:34",
+  "book": "Numbers",
+  "chapter": 14,
+  "verseStart": 34,
+  "verseEnd": 34,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "numbers",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "For how many years did Israel bear their iniquities in the wilderness, a year for each day of searching the land?",
+  "answer": "Forty years",
+  "acceptedAnswers": [
+   "Forty years"
+  ],
+  "options": [
+   "Forty years",
+   "Seven years",
+   "Twelve years",
+   "Thirty years"
+  ],
+  "evidence": [
+   "each day for a year, shall ye bear your iniquities, even forty years"
+  ],
+  "verseText": "After the number of the days in which ye searched the land, even forty days, each day for a year, shall ye bear your iniquities, even forty years, and ye shall know my breach of promise.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "0ee9351df16b9f90"
+ },
+ {
+  "id": "q_2b863ac984",
+  "reference": "Numbers 32:33",
+  "book": "Numbers",
+  "chapter": 32,
+  "verseStart": 33,
+  "verseEnd": 33,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "geography",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which two and a half tribes received land on the east side of Jordan?",
+  "answer": "Gad, Reuben and half of Manasseh",
+  "acceptedAnswers": [
+   "Gad, Reuben and half of Manasseh"
+  ],
+  "options": [
+   "Gad, Reuben and half of Manasseh",
+   "Judah, Benjamin and half of Ephraim",
+   "Dan, Asher and half of Naphtali",
+   "Simeon, Levi and half of Issachar"
+  ],
+  "evidence": [
+   "the children of Gad, and to the children of Reuben, and unto half the tribe of Manasseh"
+  ],
+  "verseText": "And Moses gave unto them, even to the children of Gad, and to the children of Reuben, and unto half the tribe of Manasseh the son of Joseph, the kingdom of Sihon king of the Amorites, and the kingdom of Og king of Bashan, the land, with the cities thereof in the coasts, even the cities of the country round about.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c947ee720a0cfd5b"
+ },
+ {
+  "id": "q_e095d43050",
+  "reference": "Deuteronomy 6:5",
+  "book": "Deuteronomy",
+  "chapter": 6,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "And thou shalt love the LORD thy God with all thine ____, and with all thy soul, and with all thy might.",
+  "answer": "heart",
+  "acceptedAnswers": [
+   "heart"
+  ],
+  "options": [],
+  "evidence": [
+   "thou shalt love the LORD thy God with all thine heart"
+  ],
+  "verseText": "And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "59d0e50ccf59c14f"
+ },
+ {
+  "id": "q_72441e7279",
+  "reference": "Deuteronomy 8:3",
+  "book": "Deuteronomy",
+  "chapter": 8,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Man doth not live by bread only, but by what?",
+  "answer": "Every word that proceedeth out of the mouth of the LORD",
+  "acceptedAnswers": [
+   "Every word that proceedeth out of the mouth of the LORD"
+  ],
+  "options": [
+   "Every word that proceedeth out of the mouth of the LORD",
+   "The work of his own hands",
+   "The rain of heaven",
+   "The fruit of the land"
+  ],
+  "evidence": [
+   "by every word that proceedeth out of the mouth of the LORD doth man live"
+  ],
+  "verseText": "And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "1f2cee0a1c6e9cc2"
+ },
+ {
+  "id": "q_28a0581745",
+  "reference": "Deuteronomy 31:6",
+  "book": "Deuteronomy",
+  "chapter": 31,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In Deuteronomy 31:6, what does Moses say the LORD will not do?",
+  "answer": "Fail thee, nor forsake thee",
+  "acceptedAnswers": [
+   "Fail thee, nor forsake thee"
+  ],
+  "options": [
+   "Fail thee, nor forsake thee",
+   "Sleep, nor slumber",
+   "Change, nor turn",
+   "Forget thee, nor leave thee"
+  ],
+  "evidence": [
+   "he will not fail thee, nor forsake thee"
+  ],
+  "verseText": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "616b881c2267fb34"
+ },
+ {
+  "id": "q_0a09833a44",
+  "reference": "Deuteronomy 34:6",
+  "book": "Deuteronomy",
+  "chapter": 34,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "True or false: The place of Moses' burial is known to this day.",
+  "answer": "False",
+  "acceptedAnswers": [
+   "False"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "no man knoweth of his sepulchre unto this day"
+  ],
+  "verseText": "And he buried him in a valley in the land of Moab, over against Beth-peor: but no man knoweth of his sepulchre unto this day.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "407e545bac9170ba"
+ },
+ {
+  "id": "q_fa0c6e8bd0",
+  "reference": "Joshua 1:9",
+  "book": "Joshua",
+  "chapter": 1,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Why did the LORD tell Joshua not to be afraid or dismayed?",
+  "answer": "The LORD thy God is with thee whithersoever thou goest",
+  "acceptedAnswers": [
+   "The LORD thy God is with thee whithersoever thou goest"
+  ],
+  "options": [
+   "The LORD thy God is with thee whithersoever thou goest",
+   "The enemy is few in number",
+   "Moses will return to lead them",
+   "The walls will fall by themselves"
+  ],
+  "evidence": [
+   "the LORD thy God is with thee whithersoever thou goest"
+  ],
+  "verseText": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "90fd706f4eee60da"
+ },
+ {
+  "id": "q_b43741d18e",
+  "reference": "Joshua 3:17",
+  "book": "Joshua",
+  "chapter": 3,
+  "verseStart": 17,
+  "verseEnd": 17,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "miracles",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "How did the priests stand in the midst of Jordan while Israel crossed?",
+  "answer": "On dry ground",
+  "acceptedAnswers": [
+   "On dry ground"
+  ],
+  "options": [
+   "On dry ground",
+   "On a bridge",
+   "In the deep water",
+   "On a raft"
+  ],
+  "evidence": [
+   "stood firm on dry ground in the midst of Jordan"
+  ],
+  "verseText": "And the priests that bare the ark of the covenant of the LORD stood firm on dry ground in the midst of Jordan, and all the Israelites passed over on dry ground, until all the people were passed clean over Jordan.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "dd88bb50fceee892"
+ },
+ {
+  "id": "q_03712ca921",
+  "reference": "Joshua 4:3",
+  "book": "Joshua",
+  "chapter": 4,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "numbers",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "How many stones were taken out of the midst of Jordan as a memorial?",
+  "answer": "Twelve",
+  "acceptedAnswers": [
+   "Twelve"
+  ],
+  "options": [
+   "Twelve",
+   "Seven",
+   "Ten",
+   "Three"
+  ],
+  "evidence": [
+   "take you hence out of the midst of Jordan, out of the place where the priests' feet stood firm, twelve stones"
+  ],
+  "verseText": "And command ye them, saying, Take you hence out of the midst of Jordan, out of the place where the priests’ feet stood firm, twelve stones, and ye shall carry them over with you, and leave them in the lodging place, where ye shall lodge this night.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f1d1a32aba05d366"
+ },
+ {
+  "id": "q_baceff5f1b",
+  "reference": "Joshua 5:12",
+  "book": "Joshua",
+  "chapter": 5,
+  "verseStart": 12,
+  "verseEnd": 12,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "miracles",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What ceased the day after Israel ate the old corn of the land of Canaan?",
+  "answer": "The manna",
+  "acceptedAnswers": [
+   "The manna"
+  ],
+  "options": [
+   "The manna",
+   "The rain",
+   "The quails",
+   "The pillar of fire"
+  ],
+  "evidence": [
+   "the manna ceased on the morrow"
+  ],
+  "verseText": "And the manna ceased on the morrow after they had eaten of the old corn of the land; neither had the children of Israel manna any more; but they did eat of the fruit of the land of Canaan that year.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "fc488b7b4ae4353f"
+ },
+ {
+  "id": "q_b551a163c5",
+  "reference": "Joshua 6:3",
+  "book": "Joshua",
+  "chapter": 6,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "numbers",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "For how many days did Israel compass Jericho once each day?",
+  "answer": "Six days",
+  "acceptedAnswers": [
+   "Six days"
+  ],
+  "options": [
+   "Six days",
+   "Three days",
+   "Seven days",
+   "Ten days"
+  ],
+  "evidence": [
+   "Thus shalt thou do six days"
+  ],
+  "verseText": "And ye shall compass the city, all ye men of war, and go round about the city once. Thus shalt thou do six days.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "16927bd8602be653"
+ },
+ {
+  "id": "q_4065678634",
+  "reference": "Joshua 8:28",
+  "book": "Joshua",
+  "chapter": 8,
+  "verseStart": 28,
+  "verseEnd": 28,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "geography",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which city did Joshua burn and make an heap for ever after Achan's sin was dealt with?",
+  "answer": "Ai",
+  "acceptedAnswers": [
+   "Ai"
+  ],
+  "options": [
+   "Ai",
+   "Jericho",
+   "Gibeon",
+   "Bethel"
+  ],
+  "evidence": [
+   "Joshua burnt Ai, and made it an heap for ever"
+  ],
+  "verseText": "And Joshua burnt Ai, and made it an heap for ever, even a desolation unto this day.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "d797dcbcd6797594"
+ },
+ {
+  "id": "q_9a352fa1e3",
+  "reference": "Joshua 9:4",
+  "book": "Joshua",
+  "chapter": 9,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "How did the Gibeonites trick Joshua?",
+  "answer": "They pretended to come from a far country with old sacks and wine bottles",
+  "acceptedAnswers": [
+   "They pretended to come from a far country with old sacks and wine bottles"
+  ],
+  "options": [
+   "They pretended to come from a far country with old sacks and wine bottles",
+   "They dressed as priests",
+   "They hid in the river",
+   "They sent a false prophet"
+  ],
+  "evidence": [
+   "took old sacks upon their asses, and wine bottles, old, and rent, and bound up"
+  ],
+  "verseText": "They did work wilily, and went and made as if they had been ambassadors, and took old sacks upon their asses, and wine bottles, old, and rent, and bound up;",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "d368915a6125d07b"
+ },
+ {
+  "id": "q_998ea22bf2",
+  "reference": "Joshua 14:10",
+  "book": "Joshua",
+  "chapter": 14,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "numbers",
+  "ages": [
+   "adults"
+  ],
+  "question": "How old was Caleb when he asked Joshua for Hebron?",
+  "answer": "85 years old",
+  "acceptedAnswers": [
+   "85 years old"
+  ],
+  "options": [
+   "85 years old",
+   "40 years old",
+   "70 years old",
+   "120 years old"
+  ],
+  "evidence": [
+   "I am this day fourscore and five years old"
+  ],
+  "verseText": "And now, behold, the LORD hath kept me alive, as he said, these forty and five years, even since the LORD spake this word unto Moses, while the children of Israel wandered in the wilderness: and now, lo, I am this day fourscore and five years old.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "32cba2cbfd7d2228"
+ },
+ {
+  "id": "q_06153105d1",
+  "reference": "Judges 2:16",
+  "book": "Judges",
+  "chapter": 2,
+  "verseStart": 16,
+  "verseEnd": 16,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "history",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Whom did the LORD raise up to deliver Israel out of the hand of those that spoiled them?",
+  "answer": "Judges",
+  "acceptedAnswers": [
+   "Judges"
+  ],
+  "options": [
+   "Judges",
+   "Kings",
+   "Priests",
+   "Prophets"
+  ],
+  "evidence": [
+   "the LORD raised up judges, which delivered them"
+  ],
+  "verseText": "Nevertheless the LORD raised up judges, which delivered them out of the hand of those that spoiled them.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "0c025924996a0795"
+ },
+ {
+  "id": "q_fa365a94db",
+  "reference": "Judges 3:9",
+  "book": "Judges",
+  "chapter": 3,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who was the first deliverer the LORD raised up for Israel in the book of Judges?",
+  "answer": "Othniel",
+  "acceptedAnswers": [
+   "Othniel"
+  ],
+  "options": [
+   "Othniel",
+   "Ehud",
+   "Shamgar",
+   "Gideon"
+  ],
+  "evidence": [
+   "Othniel the son of Kenaz, Caleb's younger brother"
+  ],
+  "verseText": "And when the children of Israel cried unto the LORD, the LORD raised up a deliverer to the children of Israel, who delivered them, even Othniel the son of Kenaz, Caleb’s younger brother.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f6d8df66bc513a9e"
+ },
+ {
+  "id": "q_b8ce84ccd4",
+  "reference": "Judges 3:31",
+  "book": "Judges",
+  "chapter": 3,
+  "verseStart": 31,
+  "verseEnd": 31,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which judge slew six hundred Philistines with an ox goad?",
+  "answer": "Shamgar",
+  "acceptedAnswers": [
+   "Shamgar"
+  ],
+  "options": [
+   "Shamgar",
+   "Ehud",
+   "Tola",
+   "Jair"
+  ],
+  "evidence": [
+   "Shamgar the son of Anath, which slew of the Philistines six hundred men with an ox goad"
+  ],
+  "verseText": "And after him was Shamgar the son of Anath, which slew of the Philistines six hundred men with an ox goad: and he also delivered Israel.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "cecc76e67e7300ca"
+ },
+ {
+  "id": "q_d97a90f38f",
+  "reference": "Judges 6:11",
+  "book": "Judges",
+  "chapter": 6,
+  "verseStart": 11,
+  "verseEnd": 11,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Where was Gideon threshing wheat when the angel of the LORD appeared to him?",
+  "answer": "By the winepress",
+  "acceptedAnswers": [
+   "By the winepress"
+  ],
+  "options": [
+   "By the winepress",
+   "In the field",
+   "On the threshingfloor at Shiloh",
+   "Inside a cave"
+  ],
+  "evidence": [
+   "threshed wheat by the winepress"
+  ],
+  "verseText": "And there came an angel of the LORD, and sat under an oak which was in Ophrah, that pertained unto Joash the Abi-ezrite: and his son Gideon threshed wheat by the winepress, to hide it from the Midianites.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "eeca165b8ab8c7fb"
+ },
+ {
+  "id": "q_3e905e8c33",
+  "reference": "Judges 7:20",
+  "book": "Judges",
+  "chapter": 7,
+  "verseStart": 20,
+  "verseEnd": 20,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Gideon's three companies hold in their left hands?",
+  "answer": "Lamps",
+  "acceptedAnswers": [
+   "Lamps"
+  ],
+  "options": [
+   "Lamps",
+   "Swords",
+   "Shields",
+   "Bread"
+  ],
+  "evidence": [
+   "held the lamps in their left hands, and the trumpets in their right hands"
+  ],
+  "verseText": "And the three companies blew the trumpets, and brake the pitchers, and held the lamps in their left hands, and the trumpets in their right hands to blow withal: and they cried, The sword of the LORD, and of Gideon.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "54c8a771b75ca3b7"
+ },
+ {
+  "id": "q_5609b7cd22",
+  "reference": "Judges 11:1",
+  "book": "Judges",
+  "chapter": 11,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which judge of Israel was the son of an harlot and a mighty man of valour from Gilead?",
+  "answer": "Jephthah",
+  "acceptedAnswers": [
+   "Jephthah"
+  ],
+  "options": [
+   "Jephthah",
+   "Gideon",
+   "Abimelech",
+   "Samson"
+  ],
+  "evidence": [
+   "Jephthah the Gileadite was a mighty man of valour"
+  ],
+  "verseText": "Now Jephthah the Gileadite was a mighty man of valour, and he was the son of an harlot: and Gilead begat Jephthah.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "3bb2b1506207e968"
+ },
+ {
+  "id": "q_e3ebfd188b",
+  "reference": "Judges 13:5",
+  "book": "Judges",
+  "chapter": 13,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What was to be true of Samson from his birth?",
+  "answer": "He would be a Nazarite unto God",
+  "acceptedAnswers": [
+   "He would be a Nazarite unto God"
+  ],
+  "options": [
+   "He would be a Nazarite unto God",
+   "He would be a priest",
+   "He would be king over Israel",
+   "He would never see the sea"
+  ],
+  "evidence": [
+   "the child shall be a Nazarite unto God from the womb"
+  ],
+  "verseText": "For, lo, thou shalt conceive, and bear a son; and no razor shall come on his head: for the child shall be a Nazarite unto God from the womb: and he shall begin to deliver Israel out of the hand of the Philistines.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7d620c8b1345b458"
+ },
+ {
+  "id": "q_bdaefd9f56",
+  "reference": "Judges 16:4",
+  "book": "Judges",
+  "chapter": 16,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "women",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Which woman did Samson love in the valley of Sorek?",
+  "answer": "Delilah",
+  "acceptedAnswers": [
+   "Delilah"
+  ],
+  "options": [
+   "Delilah",
+   "Deborah",
+   "Jael",
+   "Ruth"
+  ],
+  "evidence": [
+   "a woman in the valley of Sorek, whose name was Delilah"
+  ],
+  "verseText": "And it came to pass afterward, that he loved a woman in the valley of Sorek, whose name was Delilah.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "ac7ca5cf8a0b4808"
+ },
+ {
+  "id": "q_531cc52f15",
+  "reference": "Judges 16:30",
+  "book": "Judges",
+  "chapter": 16,
+  "verseStart": 30,
+  "verseEnd": 30,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Samson pull down at his death?",
+  "answer": "The house of the Philistines",
+  "acceptedAnswers": [
+   "The house of the Philistines"
+  ],
+  "options": [
+   "The house of the Philistines",
+   "The walls of Gaza",
+   "The temple at Jerusalem",
+   "The gate of the city"
+  ],
+  "evidence": [
+   "he bowed himself with all his might",
+   "and the house fell"
+  ],
+  "verseText": "And Samson said, Let me die with the Philistines. And he bowed himself with all his might; and the house fell upon the lords, and upon all the people that were therein. So the dead which he slew at his death were more than they which he slew in his life.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5b3be7901d9411e8"
+ },
+ {
+  "id": "q_fd0796fcae",
+  "reference": "Judges 21:25",
+  "book": "Judges",
+  "chapter": 21,
+  "verseStart": 25,
+  "verseEnd": 25,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "How does the book of Judges describe the time when there was no king in Israel?",
+  "answer": "Every man did that which was right in his own eyes",
+  "acceptedAnswers": [
+   "Every man did that which was right in his own eyes"
+  ],
+  "options": [
+   "Every man did that which was right in his own eyes",
+   "All the people served the LORD",
+   "There was peace in the land",
+   "The priests ruled the land"
+  ],
+  "evidence": [
+   "every man did that which was right in his own eyes"
+  ],
+  "verseText": "In those days there was no king in Israel: every man did that which was right in his own eyes.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b52f2a2fa31d82d2"
+ },
+ {
+  "id": "q_b3b8f30bf2",
+  "reference": "Ruth 1:1",
+  "book": "Ruth",
+  "chapter": 1,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "geography",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "From which town did Elimelech's family go to sojourn in Moab?",
+  "answer": "Bethlehemjudah",
+  "acceptedAnswers": [
+   "Bethlehemjudah"
+  ],
+  "options": [
+   "Bethlehemjudah",
+   "Jericho",
+   "Hebron",
+   "Shiloh"
+  ],
+  "evidence": [
+   "a certain man of Beth-lehem-judah went to sojourn in the country of Moab"
+  ],
+  "verseText": "Now it came to pass in the days when the judges ruled, that there was a famine in the land. And a certain man of Beth-lehem-judah went to sojourn in the country of Moab, he, and his wife, and his two sons.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "cf2fb33b68937606"
+ },
+ {
+  "id": "q_00e43b5dfe",
+  "reference": "Ruth 1:20",
+  "book": "Ruth",
+  "chapter": 1,
+  "verseStart": 20,
+  "verseEnd": 20,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "women",
+  "ages": [
+   "adults"
+  ],
+  "question": "What did Naomi ask to be called when she returned to Bethlehem?",
+  "answer": "Mara",
+  "acceptedAnswers": [
+   "Mara"
+  ],
+  "options": [
+   "Mara",
+   "Orpah",
+   "Hannah",
+   "Peninnah"
+  ],
+  "evidence": [
+   "call me Mara: for the Almighty hath dealt very bitterly with me"
+  ],
+  "verseText": "And she said unto them, Call me not Naomi, call me Mara: for the Almighty hath dealt very bitterly with me.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "53ff73474aa9da81"
+ },
+ {
+  "id": "q_b06c03898a",
+  "reference": "Ruth 2:3",
+  "book": "Ruth",
+  "chapter": 2,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "women",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "In whose field did Ruth glean?",
+  "answer": "Boaz's",
+  "acceptedAnswers": [
+   "Boaz's"
+  ],
+  "options": [
+   "Boaz's",
+   "Elimelech's",
+   "Naomi's",
+   "The king's"
+  ],
+  "evidence": [
+   "a part of the field belonging unto Boaz"
+  ],
+  "verseText": "And she went, and came, and gleaned in the field after the reapers: and her hap was to light on a part of the field belonging unto Boaz, who was of the kindred of Elimelech.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c07eff9f3e359a81"
+ },
+ {
+  "id": "q_ff016200c4",
+  "reference": "Ruth 3:7",
+  "book": "Ruth",
+  "chapter": 3,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "women",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Where did Ruth lie down at the threshingfloor?",
+  "answer": "At the feet of Boaz",
+  "acceptedAnswers": [
+   "At the feet of Boaz"
+  ],
+  "options": [
+   "At the feet of Boaz",
+   "Beside the heap of corn",
+   "At the door of the barn",
+   "Next to Naomi"
+  ],
+  "evidence": [
+   "uncovered his feet, and laid her down"
+  ],
+  "verseText": "And when Boaz had eaten and drunk, and his heart was merry, he went to lie down at the end of the heap of corn: and she came softly, and uncovered his feet, and laid her down.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "6efc9ce87f0ff748"
+ },
+ {
+  "id": "q_8f1042b2c4",
+  "reference": "Ruth 4:7",
+  "book": "Ruth",
+  "chapter": 4,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "history",
+  "ages": [
+   "adults"
+  ],
+  "question": "In Israel, what did a man pluck off and give to his neighbour to confirm a redeeming?",
+  "answer": "His shoe",
+  "acceptedAnswers": [
+   "His shoe"
+  ],
+  "options": [
+   "His shoe",
+   "His ring",
+   "His coat",
+   "His girdle"
+  ],
+  "evidence": [
+   "a man plucked off his shoe, and gave it to his neighbour"
+  ],
+  "verseText": "Now this was the manner in former time in Israel concerning redeeming and concerning changing, for to confirm all things; a man plucked off his shoe, and gave it to his neighbour: and this was a testimony in Israel.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "3153333d79fd6e17"
+ },
+ {
+  "id": "q_2fd1fa1080",
+  "reference": "1 Samuel 3:4",
+  "book": "1 Samuel",
+  "chapter": 3,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: When the LORD first called Samuel, Samuel answered, \"Here am I.\"",
+  "answer": "True",
+  "acceptedAnswers": [
+   "True"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "That the LORD called Samuel: and he answered, Here am I"
+  ],
+  "verseText": "That the LORD called Samuel: and he answered, Here am I.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "968e0851092d1ee8"
+ },
+ {
+  "id": "q_079f17a4db",
+  "reference": "1 Samuel 8:4-5",
+  "book": "1 Samuel",
+  "chapter": 8,
+  "verseStart": 4,
+  "verseEnd": 5,
+  "testament": "OT",
+  "type": "who_said",
+  "difficulty": "medium",
+  "category": "who-said-it",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Who said to Samuel, \"Now make us a king to judge us like all the nations\"?",
+  "answer": "The elders of Israel",
+  "acceptedAnswers": [
+   "The elders of Israel"
+  ],
+  "options": [
+   "The elders of Israel",
+   "Saul",
+   "The Philistines",
+   "Eli's sons"
+  ],
+  "evidence": [
+   "all the elders of Israel gathered themselves together",
+   "make us a king to judge us like all the nations"
+  ],
+  "verseText": "Then all the elders of Israel gathered themselves together, and came to Samuel unto Ramah, And said unto him, Behold, thou art old, and thy sons walk not in thy ways: now make us a king to judge us like all the nations.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e84bc63894d65df1"
+ },
+ {
+  "id": "q_6f1561276c",
+  "reference": "1 Samuel 15:22",
+  "book": "1 Samuel",
+  "chapter": 15,
+  "verseStart": 22,
+  "verseEnd": 22,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Samuel, what is better than sacrifice?",
+  "answer": "To obey",
+  "acceptedAnswers": [
+   "To obey"
+  ],
+  "options": [
+   "To obey",
+   "To fast",
+   "To give alms",
+   "To sing praise"
+  ],
+  "evidence": [
+   "to obey is better than sacrifice"
+  ],
+  "verseText": "And Samuel said, Hath the LORD as great delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey is better than sacrifice, and to hearken than the fat of rams.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "aadd4c6385059e05"
+ },
+ {
+  "id": "q_234b327bef",
+  "reference": "1 Samuel 16:7",
+  "book": "1 Samuel",
+  "chapter": 16,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "When choosing David, what did the LORD say He looks on?",
+  "answer": "The heart",
+  "acceptedAnswers": [
+   "The heart"
+  ],
+  "options": [
+   "The heart",
+   "The outward appearance",
+   "The height of a man",
+   "The strength of the arm"
+  ],
+  "evidence": [
+   "the LORD looketh on the heart"
+  ],
+  "verseText": "But the LORD said unto Samuel, Look not on his countenance, or on the height of his stature; because I have refused him: for the Lord seeth not as man seeth; for man looketh on the outward appearance, but the LORD looketh on the heart.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e60d2b91361068e4"
+ },
+ {
+  "id": "q_a5c41da21f",
+  "reference": "1 Samuel 16:23",
+  "book": "1 Samuel",
+  "chapter": 16,
+  "verseStart": 23,
+  "verseEnd": 23,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did David play to refresh Saul when the evil spirit troubled him?",
+  "answer": "An harp",
+  "acceptedAnswers": [
+   "An harp"
+  ],
+  "options": [
+   "An harp",
+   "A trumpet",
+   "A flute",
+   "A cymbal"
+  ],
+  "evidence": [
+   "David took an harp, and played with his hand"
+  ],
+  "verseText": "And it came to pass, when the evil spirit from God was upon Saul, that David took an harp, and played with his hand: so Saul was refreshed, and was well, and the evil spirit departed from him.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "fe844b3e6eb074ea"
+ },
+ {
+  "id": "q_4982eaed13",
+  "reference": "1 Samuel 17:45",
+  "book": "1 Samuel",
+  "chapter": 17,
+  "verseStart": 45,
+  "verseEnd": 45,
+  "testament": "OT",
+  "type": "who_said",
+  "difficulty": "easy",
+  "category": "who-said-it",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Who said, \"I come to thee in the name of the LORD of hosts\"?",
+  "answer": "David",
+  "acceptedAnswers": [
+   "David"
+  ],
+  "options": [
+   "David",
+   "Saul",
+   "Jonathan",
+   "Samuel"
+  ],
+  "evidence": [
+   "I come to thee in the name of the LORD of hosts"
+  ],
+  "verseText": "Then said David to the Philistine, Thou comest to me with a sword, and with a spear, and with a shield: but I come to thee in the name of the LORD of hosts, the God of the armies of Israel, whom thou hast defied.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e89cffa2f8868b55"
+ },
+ {
+  "id": "q_0983c87108",
+  "reference": "1 Samuel 24:4",
+  "book": "1 Samuel",
+  "chapter": 24,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "kings",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did David secretly cut from Saul in the cave?",
+  "answer": "The skirt of Saul's robe",
+  "acceptedAnswers": [
+   "The skirt of Saul's robe"
+  ],
+  "options": [
+   "The skirt of Saul's robe",
+   "A lock of his hair",
+   "His spear",
+   "His crown"
+  ],
+  "evidence": [
+   "cut off the skirt of Saul's robe privily"
+  ],
+  "verseText": "And the men of David said unto him, Behold the day of which the LORD said unto thee, Behold, I will deliver thine enemy into thine hand, that thou mayest do to him as it shall seem good unto thee. Then David arose, and cut off the skirt of Saul’s robe privily.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "1d672c020898da12"
+ },
+ {
+  "id": "q_aced3df931",
+  "reference": "2 Samuel 6:14",
+  "book": "2 Samuel",
+  "chapter": 6,
+  "verseStart": 14,
+  "verseEnd": 14,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "kings",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did David do before the LORD with all his might as the ark was brought up?",
+  "answer": "He danced",
+  "acceptedAnswers": [
+   "He danced"
+  ],
+  "options": [
+   "He danced",
+   "He wept",
+   "He fasted",
+   "He slept"
+  ],
+  "evidence": [
+   "David danced before the LORD with all his might"
+  ],
+  "verseText": "And David danced before the LORD with all his might; and David was girded with a linen ephod.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "506eb491fa0a58f0"
+ },
+ {
+  "id": "q_0fe1ac2b86",
+  "reference": "2 Samuel 7:13",
+  "book": "2 Samuel",
+  "chapter": 7,
+  "verseStart": 13,
+  "verseEnd": 13,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "kings",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did God say David's son would build for His name?",
+  "answer": "An house",
+  "acceptedAnswers": [
+   "An house"
+  ],
+  "options": [
+   "An house",
+   "A city",
+   "A wall",
+   "An altar of gold"
+  ],
+  "evidence": [
+   "He shall build an house for my name"
+  ],
+  "verseText": "He shall build an house for my name, and I will stablish the throne of his kingdom for ever.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "1618a562e607ef39"
+ },
+ {
+  "id": "q_8e22d2c1ed",
+  "reference": "1 Kings 1:39",
+  "book": "1 Kings",
+  "chapter": 1,
+  "verseStart": 39,
+  "verseEnd": 39,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "kings",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which priest anointed Solomon king?",
+  "answer": "Zadok",
+  "acceptedAnswers": [
+   "Zadok"
+  ],
+  "options": [
+   "Zadok",
+   "Abiathar",
+   "Nathan",
+   "Eli"
+  ],
+  "evidence": [
+   "Zadok the priest took an horn of oil out of the tabernacle, and anointed Solomon"
+  ],
+  "verseText": "And Zadok the priest took an horn of oil out of the tabernacle, and anointed Solomon. And they blew the trumpet; and all the people said, God save king Solomon.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "27f92f731cc9e4a9"
+ },
+ {
+  "id": "q_f7f848987c",
+  "reference": "1 Kings 4:32",
+  "book": "1 Kings",
+  "chapter": 4,
+  "verseStart": 32,
+  "verseEnd": 32,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "numbers",
+  "ages": [
+   "adults"
+  ],
+  "question": "How many proverbs did Solomon speak?",
+  "answer": "Three thousand",
+  "acceptedAnswers": [
+   "Three thousand"
+  ],
+  "options": [
+   "Three thousand",
+   "One thousand",
+   "Five hundred",
+   "Ten thousand"
+  ],
+  "evidence": [
+   "he spake three thousand proverbs"
+  ],
+  "verseText": "And he spake three thousand proverbs: and his songs were a thousand and five.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "ab3ce041bba051a6"
+ },
+ {
+  "id": "q_08dab1f700",
+  "reference": "1 Kings 12:16",
+  "book": "1 Kings",
+  "chapter": 12,
+  "verseStart": 16,
+  "verseEnd": 16,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "hard",
+  "category": "kings",
+  "ages": [
+   "adults"
+  ],
+  "question": "True or false: After Rehoboam's harsh answer, all the tribes of Israel stayed loyal to the house of David.",
+  "answer": "False",
+  "acceptedAnswers": [
+   "False"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "What portion have we in David"
+  ],
+  "verseText": "So when all Israel saw that the king hearkened not unto them, the people answered the king, saying, What portion have we in David? neither have we inheritance in the son of Jesse: to your tents, O Israel: now see to thine own house, David. So Israel departed unto their tents.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "3e2da47827ee0e24"
+ },
+ {
+  "id": "q_a826cd454e",
+  "reference": "1 Kings 17:16",
+  "book": "1 Kings",
+  "chapter": 17,
+  "verseStart": 16,
+  "verseEnd": 16,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "miracles",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did not fail for the widow of Zarephath while Elijah stayed with her?",
+  "answer": "The barrel of meal and the cruse of oil",
+  "acceptedAnswers": [
+   "The barrel of meal and the cruse of oil"
+  ],
+  "options": [
+   "The barrel of meal and the cruse of oil",
+   "The well of water and the fig tree",
+   "The bread and the wine",
+   "The flock and the herd"
+  ],
+  "evidence": [
+   "the barrel of meal wasted not, neither did the cruse of oil fail"
+  ],
+  "verseText": "And the barrel of meal wasted not, neither did the cruse of oil fail, according to the word of the LORD, which he spake by Elijah.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "2ed3ecfbe2217d76"
+ },
+ {
+  "id": "q_d1b933e414",
+  "reference": "1 Kings 18:21",
+  "book": "1 Kings",
+  "chapter": 18,
+  "verseStart": 21,
+  "verseEnd": 21,
+  "testament": "OT",
+  "type": "who_said",
+  "difficulty": "medium",
+  "category": "who-said-it",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Who said, \"How long halt ye between two opinions?\"",
+  "answer": "Elijah",
+  "acceptedAnswers": [
+   "Elijah"
+  ],
+  "options": [
+   "Elijah",
+   "Elisha",
+   "Ahab",
+   "Obadiah"
+  ],
+  "evidence": [
+   "How long halt ye between two opinions"
+  ],
+  "verseText": "And Elijah came unto all the people, and said, How long halt ye between two opinions? if the LORD be God, follow him: but if Baal, then follow him. And the people answered him not a word.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "791f46e68d726de9"
+ },
+ {
+  "id": "q_8b02def53d",
+  "reference": "1 Kings 19:4",
+  "book": "1 Kings",
+  "chapter": 19,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "prophets",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Under what kind of tree did Elijah sit and request that he might die?",
+  "answer": "A juniper tree",
+  "acceptedAnswers": [
+   "A juniper tree"
+  ],
+  "options": [
+   "A juniper tree",
+   "An oak",
+   "A sycomore tree",
+   "A palm tree"
+  ],
+  "evidence": [
+   "came and sat down under a juniper tree"
+  ],
+  "verseText": "But he himself went a day’s journey into the wilderness, and came and sat down under a juniper tree: and he requested for himself that he might die; and said, It is enough; now, O LORD, take away my life; for I am not better than my fathers.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e39c42b9e0399028"
+ },
+ {
+  "id": "q_c8b6e3b9e6",
+  "reference": "2 Kings 2:23",
+  "book": "2 Kings",
+  "chapter": 2,
+  "verseStart": 23,
+  "verseEnd": 23,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "prophets",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did the little children call out to mock Elisha?",
+  "answer": "Go up, thou bald head",
+  "acceptedAnswers": [
+   "Go up, thou bald head"
+  ],
+  "options": [
+   "Go up, thou bald head",
+   "Go home, old man",
+   "Where is thy master",
+   "Prophet of Baal"
+  ],
+  "evidence": [
+   "Go up, thou bald head"
+  ],
+  "verseText": "And he went up from thence unto Beth-el: and as he was going up by the way, there came forth little children out of the city, and mocked him, and said unto him, Go up, thou bald head; go up, thou bald head.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "4c0145b48bbdfb0f"
+ },
+ {
+  "id": "q_55d73e31c3",
+  "reference": "2 Kings 5:1",
+  "book": "2 Kings",
+  "chapter": 5,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Naaman, captain of the host of the king of Syria, had which disease?",
+  "answer": "Leprosy",
+  "acceptedAnswers": [
+   "Leprosy"
+  ],
+  "options": [
+   "Leprosy",
+   "Blindness",
+   "The palsy",
+   "A fever"
+  ],
+  "evidence": [
+   "he was a leper"
+  ],
+  "verseText": "Now Naaman, captain of the host of the king of Syria, was a great man with his master, and honourable, because by him the LORD had given deliverance unto Syria: he was also a mighty man in valour, but he was a leper.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "617b216678f8a653"
+ },
+ {
+  "id": "q_f4647b631d",
+  "reference": "2 Kings 11:21",
+  "book": "2 Kings",
+  "chapter": 11,
+  "verseStart": 21,
+  "verseEnd": 21,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "kings",
+  "ages": [
+   "adults"
+  ],
+  "question": "How old was Jehoash when he began to reign?",
+  "answer": "Seven years old",
+  "acceptedAnswers": [
+   "Seven years old"
+  ],
+  "options": [
+   "Seven years old",
+   "Twelve years old",
+   "Eight years old",
+   "Sixteen years old"
+  ],
+  "evidence": [
+   "Seven years old was Jehoash when he began to reign"
+  ],
+  "verseText": "Seven years old was Jehoash when he began to reign.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "416b67217aae7df5"
+ },
+ {
+  "id": "q_cadf6de268",
+  "reference": "2 Kings 25:9",
+  "book": "2 Kings",
+  "chapter": 25,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Nebuzaradan burn in Jerusalem?",
+  "answer": "The house of the LORD and the king's house",
+  "acceptedAnswers": [
+   "The house of the LORD and the king's house"
+  ],
+  "options": [
+   "The house of the LORD and the king's house",
+   "Only the city gates",
+   "The ships of Tarshish",
+   "The tents of the Levites"
+  ],
+  "evidence": [
+   "he burnt the house of the LORD, and the king's house"
+  ],
+  "verseText": "And he burnt the house of the LORD, and the king’s house, and all the houses of Jerusalem, and every great man’s house burnt he with fire.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "eeb6e8d91ddecb85"
+ },
+ {
+  "id": "q_9be83d90be",
+  "reference": "Nehemiah 8:1",
+  "book": "Nehemiah",
+  "chapter": 8,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which scribe brought the book of the law of Moses before the people at the water gate?",
+  "answer": "Ezra",
+  "acceptedAnswers": [
+   "Ezra"
+  ],
+  "options": [
+   "Ezra",
+   "Nehemiah",
+   "Baruch",
+   "Shaphan"
+  ],
+  "evidence": [
+   "they spake unto Ezra the scribe to bring the book of the law of Moses"
+  ],
+  "verseText": "And all the people gathered themselves together as one man into the street that was before the water gate; and they spake unto Ezra the scribe to bring the book of the law of Moses, which the LORD had commanded to Israel.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "384cc0218bf8d7c5"
+ },
+ {
+  "id": "q_57dfb22d3b",
+  "reference": "Esther 3:6",
+  "book": "Esther",
+  "chapter": 3,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Whom did Haman seek to destroy throughout the kingdom of Ahasuerus?",
+  "answer": "All the Jews",
+  "acceptedAnswers": [
+   "All the Jews"
+  ],
+  "options": [
+   "All the Jews",
+   "All the Persians",
+   "The king's servants",
+   "The priests of Babylon"
+  ],
+  "evidence": [
+   "Haman sought to destroy all the Jews"
+  ],
+  "verseText": "And he thought scorn to lay hands on Mordecai alone; for they had shewed him the people of Mordecai: wherefore Haman sought to destroy all the Jews that were throughout the whole kingdom of Ahasuerus, even the people of Mordecai.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e05f6c1d49d5be95"
+ },
+ {
+  "id": "q_5256a23c4f",
+  "reference": "Esther 5:2",
+  "book": "Esther",
+  "chapter": 5,
+  "verseStart": 2,
+  "verseEnd": 2,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "women",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did King Ahasuerus hold out to Esther when she came to him uncalled?",
+  "answer": "The golden sceptre",
+  "acceptedAnswers": [
+   "The golden sceptre"
+  ],
+  "options": [
+   "The golden sceptre",
+   "His signet ring",
+   "A silver cup",
+   "A royal crown"
+  ],
+  "evidence": [
+   "the king held out to Esther the golden sceptre"
+  ],
+  "verseText": "And it was so, when the king saw Esther the queen standing in the court, that she obtained favour in his sight: and the king held out to Esther the golden sceptre that was in his hand. So Esther drew near, and touched the top of the sceptre.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "0d76951673d4751b"
+ },
+ {
+  "id": "q_4a22eec2cc",
+  "reference": "Job 2:7",
+  "book": "Job",
+  "chapter": 2,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "characters",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "With what did Satan smite Job from the sole of his foot unto his crown?",
+  "answer": "Sore boils",
+  "acceptedAnswers": [
+   "Sore boils"
+  ],
+  "options": [
+   "Sore boils",
+   "Blindness",
+   "Leprosy",
+   "Fever"
+  ],
+  "evidence": [
+   "smote Job with sore boils from the sole of his foot unto his crown"
+  ],
+  "verseText": "So went Satan forth from the presence of the LORD, and smote Job with sore boils from the sole of his foot unto his crown.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c2bc1b6ea28bed39"
+ },
+ {
+  "id": "q_94aba659c5",
+  "reference": "Job 38:1-4",
+  "book": "Job",
+  "chapter": 38,
+  "verseStart": 1,
+  "verseEnd": 4,
+  "testament": "OT",
+  "type": "who_said",
+  "difficulty": "hard",
+  "category": "who-said-it",
+  "ages": [
+   "adults"
+  ],
+  "question": "Who asked, \"Where wast thou when I laid the foundations of the earth?\"",
+  "answer": "The LORD",
+  "acceptedAnswers": [
+   "The LORD"
+  ],
+  "options": [
+   "The LORD",
+   "Elihu",
+   "Eliphaz",
+   "Job"
+  ],
+  "evidence": [
+   "Then the LORD answered Job",
+   "Where wast thou when I laid the foundations of the earth"
+  ],
+  "verseText": "Then the LORD answered Job out of the whirlwind, and said, Who is this that darkeneth counsel by words without knowledge? Gird up now thy loins like a man; for I will demand of thee, and answer thou me. Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "218f8c5463c0c594"
+ },
+ {
+  "id": "q_1a30eabae1",
+  "reference": "Psalms 19:1",
+  "book": "Psalms",
+  "chapter": 19,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "which_book",
+  "difficulty": "easy",
+  "category": "books",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "In which book is it written, \"The heavens declare the glory of God\"?",
+  "answer": "Psalms",
+  "acceptedAnswers": [
+   "Psalms"
+  ],
+  "options": [
+   "Psalms",
+   "Job",
+   "Isaiah",
+   "Genesis"
+  ],
+  "evidence": [
+   "The heavens declare the glory of God"
+  ],
+  "verseText": "The heavens declare the glory of God; and the firmament sheweth his handywork.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5e720d8a90bd1207"
+ },
+ {
+  "id": "q_6b58302d1b",
+  "reference": "Psalms 51:10",
+  "book": "Psalms",
+  "chapter": 51,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Create in me a clean ____, O God; and renew a right spirit within me.",
+  "answer": "heart",
+  "acceptedAnswers": [
+   "heart"
+  ],
+  "options": [],
+  "evidence": [
+   "Create in me a clean heart, O God"
+  ],
+  "verseText": "Create in me a clean heart, O God; and renew a right spirit within me.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f7735d249eff332b"
+ },
+ {
+  "id": "q_7f90a09145",
+  "reference": "Psalms 90:10",
+  "book": "Psalms",
+  "chapter": 90,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "numbers",
+  "ages": [
+   "adults"
+  ],
+  "question": "According to Psalm 90, what are the days of our years?",
+  "answer": "Threescore years and ten",
+  "acceptedAnswers": [
+   "Threescore years and ten"
+  ],
+  "options": [
+   "Threescore years and ten",
+   "An hundred years",
+   "Forty years",
+   "Fifty years and five"
+  ],
+  "evidence": [
+   "The days of our years are threescore years and ten"
+  ],
+  "verseText": "The days of our years are threescore years and ten; and if by reason of strength they be fourscore years, yet is their strength labour and sorrow; for it is soon cut off, and we fly away.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "199eb2dd6f61001a"
+ },
+ {
+  "id": "q_b1202bbcce",
+  "reference": "Psalms 118:24",
+  "book": "Psalms",
+  "chapter": 118,
+  "verseStart": 24,
+  "verseEnd": 24,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "This is the ____ which the LORD hath made; we will rejoice and be glad in it.",
+  "answer": "day",
+  "acceptedAnswers": [
+   "day"
+  ],
+  "options": [],
+  "evidence": [
+   "This is the day which the LORD hath made"
+  ],
+  "verseText": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "01c92311307a0f28"
+ },
+ {
+  "id": "q_76a3d5d3a4",
+  "reference": "Proverbs 16:18",
+  "book": "Proverbs",
+  "chapter": 16,
+  "verseStart": 18,
+  "verseEnd": 18,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Proverbs, what goeth before destruction?",
+  "answer": "Pride",
+  "acceptedAnswers": [
+   "Pride"
+  ],
+  "options": [
+   "Pride",
+   "Anger",
+   "Sloth",
+   "Folly"
+  ],
+  "evidence": [
+   "Pride goeth before destruction"
+  ],
+  "verseText": "Pride goeth before destruction, and an haughty spirit before a fall.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e6650458c5fbfb62"
+ },
+ {
+  "id": "q_92d72ce2b4",
+  "reference": "Proverbs 31:10",
+  "book": "Proverbs",
+  "chapter": 31,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "OT",
+  "type": "which_book",
+  "difficulty": "medium",
+  "category": "books",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In which book is it asked, \"Who can find a virtuous woman? for her price is far above rubies\"?",
+  "answer": "Proverbs",
+  "acceptedAnswers": [
+   "Proverbs"
+  ],
+  "options": [
+   "Proverbs",
+   "Ruth",
+   "Song of Solomon",
+   "Ecclesiastes"
+  ],
+  "evidence": [
+   "Who can find a virtuous woman"
+  ],
+  "verseText": "Who can find a virtuous woman? for her price is far above rubies.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c02ea58542844d84"
+ },
+ {
+  "id": "q_bf26a71c6f",
+  "reference": "Ecclesiastes 12:1",
+  "book": "Ecclesiastes",
+  "chapter": 12,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "fib",
+  "difficulty": "hard",
+  "category": "verses",
+  "ages": [
+   "adults"
+  ],
+  "question": "Remember now thy ____ in the days of thy youth.",
+  "answer": "Creator",
+  "acceptedAnswers": [
+   "Creator"
+  ],
+  "options": [],
+  "evidence": [
+   "Remember now thy Creator in the days of thy youth"
+  ],
+  "verseText": "Remember now thy Creator in the days of thy youth, while the evil days come not, nor the years draw nigh, when thou shalt say, I have no pleasure in them;",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "4bdfb6e2d3e634da"
+ },
+ {
+  "id": "q_f1b48d90bb",
+  "reference": "Isaiah 1:18",
+  "book": "Isaiah",
+  "chapter": 1,
+  "verseStart": 18,
+  "verseEnd": 18,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "prophets",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In Isaiah 1:18, though your sins be as scarlet, they shall be as white as what?",
+  "answer": "Snow",
+  "acceptedAnswers": [
+   "Snow"
+  ],
+  "options": [
+   "Snow",
+   "Wool",
+   "Milk",
+   "Linen"
+  ],
+  "evidence": [
+   "they shall be as white as snow"
+  ],
+  "verseText": "Come now, and let us reason together, saith the LORD: though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "13b8d9c2ad7e9ddb"
+ },
+ {
+  "id": "q_8577ec75d7",
+  "reference": "Isaiah 6:6",
+  "book": "Isaiah",
+  "chapter": 6,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "prophets",
+  "ages": [
+   "adults"
+  ],
+  "question": "What did the seraphim lay upon Isaiah's mouth?",
+  "answer": "A live coal from off the altar",
+  "acceptedAnswers": [
+   "A live coal from off the altar"
+  ],
+  "options": [
+   "A live coal from off the altar",
+   "A drop of oil",
+   "A scroll",
+   "A golden key"
+  ],
+  "evidence": [
+   "having a live coal in his hand, which he had taken with the tongs from off the altar"
+  ],
+  "verseText": "Then flew one of the seraphims unto me, having a live coal in his hand, which he had taken with the tongs from off the altar:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c7d1779545891f03"
+ },
+ {
+  "id": "q_de9dbeec01",
+  "reference": "Isaiah 11:6",
+  "book": "Isaiah",
+  "chapter": 11,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "prophets",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In Isaiah's vision of peace, with whom shall the wolf dwell?",
+  "answer": "The lamb",
+  "acceptedAnswers": [
+   "The lamb"
+  ],
+  "options": [
+   "The lamb",
+   "The lion",
+   "The kid",
+   "The bear"
+  ],
+  "evidence": [
+   "The wolf also shall dwell with the lamb"
+  ],
+  "verseText": "The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "53ec34dd93034d18"
+ },
+ {
+  "id": "q_d3dfef62c8",
+  "reference": "Jeremiah 29:11",
+  "book": "Jeremiah",
+  "chapter": 29,
+  "verseStart": 11,
+  "verseEnd": 11,
+  "testament": "OT",
+  "type": "which_book",
+  "difficulty": "medium",
+  "category": "books",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In which book is it written, \"For I know the thoughts that I think toward you, saith the LORD\"?",
+  "answer": "Jeremiah",
+  "acceptedAnswers": [
+   "Jeremiah"
+  ],
+  "options": [
+   "Jeremiah",
+   "Isaiah",
+   "Ezekiel",
+   "Psalms"
+  ],
+  "evidence": [
+   "I know the thoughts that I think toward you"
+  ],
+  "verseText": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5c6337e7b7a12277"
+ },
+ {
+  "id": "q_9eeaebc518",
+  "reference": "Ezekiel 1:1",
+  "book": "Ezekiel",
+  "chapter": 1,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "geography",
+  "ages": [
+   "adults"
+  ],
+  "question": "By which river was Ezekiel among the captives when the heavens were opened?",
+  "answer": "The river of Chebar",
+  "acceptedAnswers": [
+   "The river of Chebar"
+  ],
+  "options": [
+   "The river of Chebar",
+   "The river Euphrates",
+   "The river Jordan",
+   "The river Nile"
+  ],
+  "evidence": [
+   "by the river of Chebar"
+  ],
+  "verseText": "Now it came to pass in the thirtieth year, in the fourth month, in the fifth day of the month, as I was among the captives by the river of Chebar, that the heavens were opened, and I saw visions of God.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "44b16071b2c9111f"
+ },
+ {
+  "id": "q_e9313331f2",
+  "reference": "Daniel 2:31",
+  "book": "Daniel",
+  "chapter": 2,
+  "verseStart": 31,
+  "verseEnd": 31,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "prophets",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Nebuchadnezzar see in his dream that Daniel interpreted in chapter 2?",
+  "answer": "A great image",
+  "acceptedAnswers": [
+   "A great image"
+  ],
+  "options": [
+   "A great image",
+   "A tall tree",
+   "Four beasts",
+   "A golden ram"
+  ],
+  "evidence": [
+   "behold a great image"
+  ],
+  "verseText": "Thou, O king, sawest, and behold a great image. This great image, whose brightness was excellent, stood before thee; and the form thereof was terrible.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "aff6821dab045f80"
+ },
+ {
+  "id": "q_f2ca8501ec",
+  "reference": "Daniel 6:16",
+  "book": "Daniel",
+  "chapter": 6,
+  "verseStart": 16,
+  "verseEnd": 16,
+  "testament": "OT",
+  "type": "tf",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: King Darius was the one who commanded that Daniel be cast into the den of lions.",
+  "answer": "True",
+  "acceptedAnswers": [
+   "True"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "Then the king commanded, and they brought Daniel, and cast him into the den of lions"
+  ],
+  "verseText": "Then the king commanded, and they brought Daniel, and cast him into the den of lions. Now the king spake and said unto Daniel, Thy God whom thou servest continually, he will deliver thee.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "04256940faabaf4a"
+ },
+ {
+  "id": "q_9e77a976f9",
+  "reference": "Jonah 3:5",
+  "book": "Jonah",
+  "chapter": 3,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "history",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "How did the people of Nineveh respond to Jonah's preaching?",
+  "answer": "They believed God and proclaimed a fast",
+  "acceptedAnswers": [
+   "They believed God and proclaimed a fast"
+  ],
+  "options": [
+   "They believed God and proclaimed a fast",
+   "They cast Jonah out",
+   "They built a tower",
+   "They went to war"
+  ],
+  "evidence": [
+   "the people of Nineveh believed God, and proclaimed a fast"
+  ],
+  "verseText": "So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth, from the greatest of them even to the least of them.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "9b0cddfd7a594b6f"
+ },
+ {
+  "id": "q_d8dc48c668",
+  "reference": "Micah 6:8",
+  "book": "Micah",
+  "chapter": 6,
+  "verseStart": 8,
+  "verseEnd": 8,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Micah 6:8, what doth the LORD require of thee?",
+  "answer": "To do justly, to love mercy, and to walk humbly with thy God",
+  "acceptedAnswers": [
+   "To do justly, to love mercy, and to walk humbly with thy God"
+  ],
+  "options": [
+   "To do justly, to love mercy, and to walk humbly with thy God",
+   "To offer thousands of rams",
+   "To build a great temple",
+   "To keep every feast"
+  ],
+  "evidence": [
+   "to do justly, and to love mercy, and to walk humbly with thy God"
+  ],
+  "verseText": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "64e9b44ff4da4f14"
+ },
+ {
+  "id": "q_2996310d63",
+  "reference": "Malachi 4:5",
+  "book": "Malachi",
+  "chapter": 4,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "OT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "prophets",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which prophet did Malachi say God would send before the great and dreadful day of the LORD?",
+  "answer": "Elijah",
+  "acceptedAnswers": [
+   "Elijah"
+  ],
+  "options": [
+   "Elijah",
+   "Moses",
+   "Isaiah",
+   "Samuel"
+  ],
+  "evidence": [
+   "I will send you Elijah the prophet"
+  ],
+  "verseText": "Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the LORD:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c312017df3cd163a"
+ },
+ {
+  "id": "q_cfa9f1ed2f",
+  "reference": "Matthew 1:20",
+  "book": "Matthew",
+  "chapter": 1,
+  "verseStart": 20,
+  "verseEnd": 20,
+  "testament": "NT",
+  "type": "tf",
+  "difficulty": "easy",
+  "category": "life-of-jesus",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: An angel of the Lord spoke to Joseph in a dream about taking Mary as his wife.",
+  "answer": "True",
+  "acceptedAnswers": [
+   "True"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "the angel of the Lord appeared unto him in a dream"
+  ],
+  "verseText": "But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5ae3bcfcdd9296d9"
+ },
+ {
+  "id": "q_3cac387ff4",
+  "reference": "Matthew 2:16",
+  "book": "Matthew",
+  "chapter": 2,
+  "verseStart": 16,
+  "verseEnd": 16,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "life-of-jesus",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which king slew all the children in Bethlehem two years old and under?",
+  "answer": "Herod",
+  "acceptedAnswers": [
+   "Herod"
+  ],
+  "options": [
+   "Herod",
+   "Pilate",
+   "Archelaus",
+   "Caesar Augustus"
+  ],
+  "evidence": [
+   "Herod, when he saw that he was mocked of the wise men"
+  ],
+  "verseText": "Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b44b51a0a0021bbe"
+ },
+ {
+  "id": "q_03f47b62a7",
+  "reference": "Matthew 4:18",
+  "book": "Matthew",
+  "chapter": 4,
+  "verseStart": 18,
+  "verseEnd": 18,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "life-of-jesus",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What were Peter and Andrew doing when Jesus called them?",
+  "answer": "Casting a net into the sea",
+  "acceptedAnswers": [
+   "Casting a net into the sea"
+  ],
+  "options": [
+   "Casting a net into the sea",
+   "Collecting taxes",
+   "Mending tents",
+   "Sitting under a fig tree"
+  ],
+  "evidence": [
+   "casting a net into the sea: for they were fishers"
+  ],
+  "verseText": "And Jesus, walking by the sea of Galilee, saw two brethren, Simon called Peter, and Andrew his brother, casting a net into the sea: for they were fishers.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "6c20b8a032d47dfd"
+ },
+ {
+  "id": "q_9ba91ebf2f",
+  "reference": "Matthew 5:9",
+  "book": "Matthew",
+  "chapter": 5,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "NT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Blessed are the ____: for they shall be called the children of God.",
+  "answer": "peacemakers",
+  "acceptedAnswers": [
+   "peacemakers"
+  ],
+  "options": [],
+  "evidence": [
+   "Blessed are the peacemakers"
+  ],
+  "verseText": "Blessed are the peacemakers: for they shall be called the children of God.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "7daa79382dc895a2"
+ },
+ {
+  "id": "q_d7b8c154e5",
+  "reference": "Matthew 6:24",
+  "book": "Matthew",
+  "chapter": 6,
+  "verseStart": 24,
+  "verseEnd": 24,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Jesus, no man can serve two masters. Ye cannot serve God and what?",
+  "answer": "Mammon",
+  "acceptedAnswers": [
+   "Mammon"
+  ],
+  "options": [
+   "Mammon",
+   "Caesar",
+   "Man",
+   "The world"
+  ],
+  "evidence": [
+   "Ye cannot serve God and mammon"
+  ],
+  "verseText": "No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "0125eb56ae255b53"
+ },
+ {
+  "id": "q_19091795e8",
+  "reference": "Matthew 7:7",
+  "book": "Matthew",
+  "chapter": 7,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Complete the saying: \"Ask, and it shall be given you; seek, and ye shall find; ...\"",
+  "answer": "Knock, and it shall be opened unto you",
+  "acceptedAnswers": [
+   "Knock, and it shall be opened unto you"
+  ],
+  "options": [
+   "Knock, and it shall be opened unto you",
+   "Wait, and it shall come to you",
+   "Pray, and ye shall receive",
+   "Give, and it shall be given"
+  ],
+  "evidence": [
+   "knock, and it shall be opened unto you"
+  ],
+  "verseText": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "0848c3566b7cbb93"
+ },
+ {
+  "id": "q_454a8c22c8",
+  "reference": "Matthew 8:26",
+  "book": "Matthew",
+  "chapter": 8,
+  "verseStart": 26,
+  "verseEnd": 26,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "miracles",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did Jesus rebuke so that there was a great calm?",
+  "answer": "The winds and the sea",
+  "acceptedAnswers": [
+   "The winds and the sea"
+  ],
+  "options": [
+   "The winds and the sea",
+   "The devils",
+   "The fig tree",
+   "The fever"
+  ],
+  "evidence": [
+   "rebuked the winds and the sea",
+   "and there was a great calm"
+  ],
+  "verseText": "And he saith unto them, Why are ye fearful, O ye of little faith? Then he arose, and rebuked the winds and the sea; and there was a great calm.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "9e93d0853a782afe"
+ },
+ {
+  "id": "q_cce2db4ed8",
+  "reference": "Matthew 10:2",
+  "book": "Matthew",
+  "chapter": 10,
+  "verseStart": 2,
+  "verseEnd": 2,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "early-church",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which apostle is named first in the list of the twelve in Matthew 10?",
+  "answer": "Simon, who is called Peter",
+  "acceptedAnswers": [
+   "Simon, who is called Peter"
+  ],
+  "options": [
+   "Simon, who is called Peter",
+   "John the son of Zebedee",
+   "Andrew",
+   "Matthew the publican"
+  ],
+  "evidence": [
+   "The first, Simon, who is called Peter"
+  ],
+  "verseText": "Now the names of the twelve apostles are these; The first, Simon, who is called Peter, and Andrew his brother; James the son of Zebedee, and John his brother;",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "fb08dd31e55f0f38"
+ },
+ {
+  "id": "q_3208678593",
+  "reference": "Matthew 18:22",
+  "book": "Matthew",
+  "chapter": 18,
+  "verseStart": 22,
+  "verseEnd": 22,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "numbers",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "How many times did Jesus tell Peter to forgive his brother?",
+  "answer": "Seventy times seven",
+  "acceptedAnswers": [
+   "Seventy times seven"
+  ],
+  "options": [
+   "Seventy times seven",
+   "Seven times",
+   "Seventy times",
+   "Twelve times"
+  ],
+  "evidence": [
+   "Until seventy times seven"
+  ],
+  "verseText": "Jesus saith unto him, I say not unto thee, Until seven times: but, Until seventy times seven.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "519f542aff9609ef"
+ },
+ {
+  "id": "q_e9099adbbd",
+  "reference": "Matthew 21:12",
+  "book": "Matthew",
+  "chapter": 21,
+  "verseStart": 12,
+  "verseEnd": 12,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "life-of-jesus",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Whose tables did Jesus overthrow in the temple?",
+  "answer": "The moneychangers",
+  "acceptedAnswers": [
+   "The moneychangers"
+  ],
+  "options": [
+   "The moneychangers",
+   "The priests",
+   "The Pharisees",
+   "The scribes"
+  ],
+  "evidence": [
+   "overthrew the tables of the moneychangers"
+  ],
+  "verseText": "And Jesus went into the temple of God, and cast out all them that sold and bought in the temple, and overthrew the tables of the moneychangers, and the seats of them that sold doves,",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e1899a49500290b2"
+ },
+ {
+  "id": "q_fef5382db5",
+  "reference": "Matthew 25:15",
+  "book": "Matthew",
+  "chapter": 25,
+  "verseStart": 15,
+  "verseEnd": 15,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "parables",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In the parable of the talents, how many talents were given to the first servant?",
+  "answer": "Five",
+  "acceptedAnswers": [
+   "Five"
+  ],
+  "options": [
+   "Five",
+   "Ten",
+   "Two",
+   "One"
+  ],
+  "evidence": [
+   "unto one he gave five talents"
+  ],
+  "verseText": "And unto one he gave five talents, to another two, and to another one; to every man according to his several ability; and straightway took his journey.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "abec5397e255bb5a"
+ },
+ {
+  "id": "q_189efa7174",
+  "reference": "Matthew 26:34",
+  "book": "Matthew",
+  "chapter": 26,
+  "verseStart": 34,
+  "verseEnd": 34,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "death-resurrection",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Jesus told Peter he would deny Him three times before what happened?",
+  "answer": "The cock crowed",
+  "acceptedAnswers": [
+   "The cock crowed"
+  ],
+  "options": [
+   "The cock crowed",
+   "The sun rose",
+   "The trumpet sounded",
+   "The temple veil tore"
+  ],
+  "evidence": [
+   "before the cock crow, thou shalt deny me thrice"
+  ],
+  "verseText": "Jesus said unto him, Verily I say unto thee, That this night, before the cock crow, thou shalt deny me thrice.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "2b9122e914987a72"
+ },
+ {
+  "id": "q_943fff1899",
+  "reference": "Matthew 27:24",
+  "book": "Matthew",
+  "chapter": 27,
+  "verseStart": 24,
+  "verseEnd": 24,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "death-resurrection",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Pilate do before the multitude to show he was innocent of the blood of Jesus?",
+  "answer": "He washed his hands",
+  "acceptedAnswers": [
+   "He washed his hands"
+  ],
+  "options": [
+   "He washed his hands",
+   "He tore his robe",
+   "He sat in sackcloth",
+   "He broke his staff"
+  ],
+  "evidence": [
+   "took water, and washed his hands before the multitude"
+  ],
+  "verseText": "When Pilate saw that he could prevail nothing, but that rather a tumult was made, he took water, and washed his hands before the multitude, saying, I am innocent of the blood of this just person: see ye to it.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f4322ed9876af6db"
+ },
+ {
+  "id": "q_003af44266",
+  "reference": "Matthew 28:2",
+  "book": "Matthew",
+  "chapter": 28,
+  "verseStart": 2,
+  "verseEnd": 2,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "death-resurrection",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Who rolled back the stone from the door of the sepulchre and sat upon it?",
+  "answer": "The angel of the Lord",
+  "acceptedAnswers": [
+   "The angel of the Lord"
+  ],
+  "options": [
+   "The angel of the Lord",
+   "Peter and John",
+   "Joseph of Arimathaea",
+   "The Roman soldiers"
+  ],
+  "evidence": [
+   "the angel of the Lord descended from heaven, and came and rolled back the stone"
+  ],
+  "verseText": "And, behold, there was a great earthquake: for the angel of the Lord descended from heaven, and came and rolled back the stone from the door, and sat upon it.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "76ab7dcb42873b29"
+ },
+ {
+  "id": "q_940516a798",
+  "reference": "Mark 1:6",
+  "book": "Mark",
+  "chapter": 1,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "NT",
+  "type": "tf",
+  "difficulty": "easy",
+  "category": "characters",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: John the Baptist was clothed with camel's hair.",
+  "answer": "True",
+  "acceptedAnswers": [
+   "True"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "John was clothed with camel's hair"
+  ],
+  "verseText": "And John was clothed with camel’s hair, and with a girdle of a skin about his loins; and he did eat locusts and wild honey;",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "211903682b1427ca"
+ },
+ {
+  "id": "q_04f0ccb935",
+  "reference": "Mark 4:39",
+  "book": "Mark",
+  "chapter": 4,
+  "verseStart": 39,
+  "verseEnd": 39,
+  "testament": "NT",
+  "type": "who_said",
+  "difficulty": "easy",
+  "category": "who-said-it",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Who said, \"Peace, be still\"?",
+  "answer": "Jesus",
+  "acceptedAnswers": [
+   "Jesus"
+  ],
+  "options": [
+   "Jesus",
+   "Peter",
+   "John the Baptist",
+   "Paul"
+  ],
+  "evidence": [
+   "Peace, be still"
+  ],
+  "verseText": "And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "be893b8fdb7900d0"
+ },
+ {
+  "id": "q_03d1992ba8",
+  "reference": "Mark 6:3",
+  "book": "Mark",
+  "chapter": 6,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "life-of-jesus",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What trade is Jesus called in Mark 6:3?",
+  "answer": "The carpenter",
+  "acceptedAnswers": [
+   "The carpenter"
+  ],
+  "options": [
+   "The carpenter",
+   "The fisherman",
+   "The shepherd",
+   "The tentmaker"
+  ],
+  "evidence": [
+   "Is not this the carpenter"
+  ],
+  "verseText": "Is not this the carpenter, the son of Mary, the brother of James, and Joses, and of Juda, and Simon? and are not his sisters here with us? And they were offended at him.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "6f917ea6798bfc55"
+ },
+ {
+  "id": "q_5744836c44",
+  "reference": "Mark 10:14",
+  "book": "Mark",
+  "chapter": 10,
+  "verseStart": 14,
+  "verseEnd": 14,
+  "testament": "NT",
+  "type": "who_said",
+  "difficulty": "easy",
+  "category": "who-said-it",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Who said, \"Suffer the little children to come unto me, and forbid them not\"?",
+  "answer": "Jesus",
+  "acceptedAnswers": [
+   "Jesus"
+  ],
+  "options": [
+   "Jesus",
+   "Peter",
+   "Moses",
+   "Paul"
+  ],
+  "evidence": [
+   "Suffer the little children to come unto me"
+  ],
+  "verseText": "But when Jesus saw it, he was much displeased, and said unto them, Suffer the little children to come unto me, and forbid them not: for of such is the kingdom of God.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "086d441c5038b279"
+ },
+ {
+  "id": "q_99cf343066",
+  "reference": "Mark 14:32",
+  "book": "Mark",
+  "chapter": 14,
+  "verseStart": 32,
+  "verseEnd": 32,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "death-resurrection",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "To which place did Jesus go to pray before He was betrayed?",
+  "answer": "Gethsemane",
+  "acceptedAnswers": [
+   "Gethsemane"
+  ],
+  "options": [
+   "Gethsemane",
+   "Bethany",
+   "Golgotha",
+   "The Mount of Olives' summit"
+  ],
+  "evidence": [
+   "a place which was named Gethsemane"
+  ],
+  "verseText": "And they came to a place which was named Gethsemane: and he saith to his disciples, Sit ye here, while I shall pray.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f468e3787b930aef"
+ },
+ {
+  "id": "q_e16f4caf5e",
+  "reference": "Mark 16:9",
+  "book": "Mark",
+  "chapter": 16,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "death-resurrection",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Mark 16:9, to whom did the risen Jesus appear first?",
+  "answer": "Mary Magdalene",
+  "acceptedAnswers": [
+   "Mary Magdalene"
+  ],
+  "options": [
+   "Mary Magdalene",
+   "Peter",
+   "His mother Mary",
+   "Thomas"
+  ],
+  "evidence": [
+   "he appeared first to Mary Magdalene"
+  ],
+  "verseText": "Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene, out of whom he had cast seven devils.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "37ecd4c0ac314fec"
+ },
+ {
+  "id": "q_5139078e51",
+  "reference": "Luke 1:63",
+  "book": "Luke",
+  "chapter": 1,
+  "verseStart": 63,
+  "verseEnd": 63,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "What did Zacharias write on a writing table about his son's name?",
+  "answer": "His name is John",
+  "acceptedAnswers": [
+   "His name is John"
+  ],
+  "options": [
+   "His name is John",
+   "His name is Zacharias",
+   "His name is Elias",
+   "His name is Jesus"
+  ],
+  "evidence": [
+   "wrote, saying, His name is John"
+  ],
+  "verseText": "And he asked for a writing table, and wrote, saying, His name is John. And they marvelled all.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "1716078ca97e4a97"
+ },
+ {
+  "id": "q_678c7244ce",
+  "reference": "Luke 2:8",
+  "book": "Luke",
+  "chapter": 2,
+  "verseStart": 8,
+  "verseEnd": 8,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "life-of-jesus",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Who were keeping watch over their flock by night when the angel announced the birth of Jesus?",
+  "answer": "Shepherds",
+  "acceptedAnswers": [
+   "Shepherds"
+  ],
+  "options": [
+   "Shepherds",
+   "Wise men",
+   "Priests",
+   "Soldiers"
+  ],
+  "evidence": [
+   "shepherds abiding in the field, keeping watch over their flock by night"
+  ],
+  "verseText": "And there were in the same country shepherds abiding in the field, keeping watch over their flock by night.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "859b4dd22c151001"
+ },
+ {
+  "id": "q_5cc9256e99",
+  "reference": "Luke 2:25",
+  "book": "Luke",
+  "chapter": 2,
+  "verseStart": 25,
+  "verseEnd": 25,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "characters",
+  "ages": [
+   "adults"
+  ],
+  "question": "Which just and devout man in Jerusalem took the child Jesus up in his arms in the temple?",
+  "answer": "Simeon",
+  "acceptedAnswers": [
+   "Simeon"
+  ],
+  "options": [
+   "Simeon",
+   "Zacharias",
+   "Joseph of Arimathaea",
+   "Nicodemus"
+  ],
+  "evidence": [
+   "whose name was Simeon"
+  ],
+  "verseText": "And, behold, there was a man in Jerusalem, whose name was Simeon; and the same man was just and devout, waiting for the consolation of Israel: and the Holy Ghost was upon him.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "d88effeb3a4740a4"
+ },
+ {
+  "id": "q_bae9da2b95",
+  "reference": "Luke 5:6",
+  "book": "Luke",
+  "chapter": 5,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "miracles",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What happened when Simon let down the net at Jesus' word after toiling all night?",
+  "answer": "They caught so many fish that the net brake",
+  "acceptedAnswers": [
+   "They caught so many fish that the net brake"
+  ],
+  "options": [
+   "They caught so many fish that the net brake",
+   "They caught nothing again",
+   "They caught one fish with a coin",
+   "The boat sank at once"
+  ],
+  "evidence": [
+   "they inclosed a great multitude of fishes: and their net brake"
+  ],
+  "verseText": "And when they had this done, they inclosed a great multitude of fishes: and their net brake.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c110bc132e98077d"
+ },
+ {
+  "id": "q_28f8d7479d",
+  "reference": "Luke 7:38",
+  "book": "Luke",
+  "chapter": 7,
+  "verseStart": 38,
+  "verseEnd": 38,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "women",
+  "ages": [
+   "adults"
+  ],
+  "question": "With what did the woman who was a sinner wipe Jesus' feet?",
+  "answer": "The hairs of her head",
+  "acceptedAnswers": [
+   "The hairs of her head"
+  ],
+  "options": [
+   "The hairs of her head",
+   "A linen towel",
+   "Her veil",
+   "A cloth of purple"
+  ],
+  "evidence": [
+   "did wipe them with the hairs of her head"
+  ],
+  "verseText": "And stood at his feet behind him weeping, and began to wash his feet with tears, and did wipe them with the hairs of her head, and kissed his feet, and anointed them with the ointment.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "19b00e4bfe31149a"
+ },
+ {
+  "id": "q_dd185ffb19",
+  "reference": "Luke 10:30",
+  "book": "Luke",
+  "chapter": 10,
+  "verseStart": 30,
+  "verseEnd": 30,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "parables",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In the parable of the good Samaritan, the man was going from Jerusalem to which city?",
+  "answer": "Jericho",
+  "acceptedAnswers": [
+   "Jericho"
+  ],
+  "options": [
+   "Jericho",
+   "Samaria",
+   "Bethlehem",
+   "Capernaum"
+  ],
+  "evidence": [
+   "A certain man went down from Jerusalem to Jericho"
+  ],
+  "verseText": "And Jesus answering said, A certain man went down from Jerusalem to Jericho, and fell among thieves, which stripped him of his raiment, and wounded him, and departed, leaving him half dead.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "072d771e2b7cc823"
+ },
+ {
+  "id": "q_934b535588",
+  "reference": "Luke 15:20",
+  "book": "Luke",
+  "chapter": 15,
+  "verseStart": 20,
+  "verseEnd": 20,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "parables",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What did the father do when he saw the prodigal son a great way off?",
+  "answer": "He ran, fell on his neck, and kissed him",
+  "acceptedAnswers": [
+   "He ran, fell on his neck, and kissed him"
+  ],
+  "options": [
+   "He ran, fell on his neck, and kissed him",
+   "He sent a servant to turn him away",
+   "He waited for him to beg",
+   "He closed the door"
+  ],
+  "evidence": [
+   "ran, and fell on his neck, and kissed him"
+  ],
+  "verseText": "And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c227e0d046c89e4f"
+ },
+ {
+  "id": "q_9b0e873086",
+  "reference": "Luke 16:20",
+  "book": "Luke",
+  "chapter": 16,
+  "verseStart": 20,
+  "verseEnd": 20,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "parables",
+  "ages": [
+   "adults"
+  ],
+  "question": "What was the name of the beggar laid at the rich man's gate?",
+  "answer": "Lazarus",
+  "acceptedAnswers": [
+   "Lazarus"
+  ],
+  "options": [
+   "Lazarus",
+   "Bartimaeus",
+   "Zacchaeus",
+   "Malchus"
+  ],
+  "evidence": [
+   "a certain beggar named Lazarus"
+  ],
+  "verseText": "And there was a certain beggar named Lazarus, which was laid at his gate, full of sores,",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "a98fa99caca92288"
+ },
+ {
+  "id": "q_40d798cdee",
+  "reference": "Luke 18:10",
+  "book": "Luke",
+  "chapter": 18,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "parables",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In Jesus' parable, which two men went up into the temple to pray?",
+  "answer": "A Pharisee and a publican",
+  "acceptedAnswers": [
+   "A Pharisee and a publican"
+  ],
+  "options": [
+   "A Pharisee and a publican",
+   "A priest and a Levite",
+   "A king and a servant",
+   "A fisherman and a tax collector's son"
+  ],
+  "evidence": [
+   "the one a Pharisee, and the other a publican"
+  ],
+  "verseText": "Two men went up into the temple to pray; the one a Pharisee, and the other a publican.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5c9e0635b4231c06"
+ },
+ {
+  "id": "q_876cdd22d6",
+  "reference": "Luke 23:43",
+  "book": "Luke",
+  "chapter": 23,
+  "verseStart": 43,
+  "verseEnd": 43,
+  "testament": "NT",
+  "type": "who_said",
+  "difficulty": "medium",
+  "category": "who-said-it",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Who said, \"To day shalt thou be with me in paradise\"?",
+  "answer": "Jesus",
+  "acceptedAnswers": [
+   "Jesus"
+  ],
+  "options": [
+   "Jesus",
+   "Peter",
+   "Paul",
+   "The thief on the cross"
+  ],
+  "evidence": [
+   "To day shalt thou be with me in paradise"
+  ],
+  "verseText": "And Jesus said unto him, Verily I say unto thee, To day shalt thou be with me in paradise.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "97ffcb252ae7c711"
+ },
+ {
+  "id": "q_a5460480ae",
+  "reference": "John 1:41",
+  "book": "John",
+  "chapter": 1,
+  "verseStart": 41,
+  "verseEnd": 41,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "early-church",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Who first found his own brother Simon and told him, \"We have found the Messias\"?",
+  "answer": "Andrew",
+  "acceptedAnswers": [
+   "Andrew"
+  ],
+  "options": [
+   "Andrew",
+   "Philip",
+   "John",
+   "Nathanael"
+  ],
+  "evidence": [
+   "He first findeth his own brother Simon"
+  ],
+  "verseText": "He first findeth his own brother Simon, and saith unto him, We have found the Messias, which is, being interpreted, the Christ.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "8bbfd8c57c158730"
+ },
+ {
+  "id": "q_20ea2ce509",
+  "reference": "John 3:3",
+  "book": "John",
+  "chapter": 3,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "life-of-jesus",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Jesus told Nicodemus that except a man be what, he cannot see the kingdom of God?",
+  "answer": "Born again",
+  "acceptedAnswers": [
+   "Born again"
+  ],
+  "options": [
+   "Born again",
+   "Baptized in Jordan",
+   "Circumcised",
+   "Without sin"
+  ],
+  "evidence": [
+   "Except a man be born again, he cannot see the kingdom of God"
+  ],
+  "verseText": "Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f3720756ec92db64"
+ },
+ {
+  "id": "q_9aaf015f1d",
+  "reference": "John 4:10",
+  "book": "John",
+  "chapter": 4,
+  "verseStart": 10,
+  "verseEnd": 10,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "life-of-jesus",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What did Jesus offer the woman of Samaria at the well?",
+  "answer": "Living water",
+  "acceptedAnswers": [
+   "Living water"
+  ],
+  "options": [
+   "Living water",
+   "Bread from heaven",
+   "New wine",
+   "Golden oil"
+  ],
+  "evidence": [
+   "he would have given thee living water"
+  ],
+  "verseText": "Jesus answered and said unto her, If thou knewest the gift of God, and who it is that saith to thee, Give me to drink; thou wouldest have asked of him, and he would have given thee living water.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "acc1d391a10735e7"
+ },
+ {
+  "id": "q_2a7b6759cf",
+  "reference": "John 6:35",
+  "book": "John",
+  "chapter": 6,
+  "verseStart": 35,
+  "verseEnd": 35,
+  "testament": "NT",
+  "type": "fib",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "And Jesus said unto them, I am the ____ of life.",
+  "answer": "bread",
+  "acceptedAnswers": [
+   "bread"
+  ],
+  "options": [],
+  "evidence": [
+   "I am the bread of life"
+  ],
+  "verseText": "And Jesus said unto them, I am the bread of life: he that cometh to me shall never hunger; and he that believeth on me shall never thirst.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "27d6f55cd83a5d13"
+ },
+ {
+  "id": "q_30ed126664",
+  "reference": "John 9:7",
+  "book": "John",
+  "chapter": 9,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "miracles",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In which pool did Jesus tell the man born blind to wash?",
+  "answer": "The pool of Siloam",
+  "acceptedAnswers": [
+   "The pool of Siloam"
+  ],
+  "options": [
+   "The pool of Siloam",
+   "The pool of Bethesda",
+   "The river Jordan",
+   "The sea of Galilee"
+  ],
+  "evidence": [
+   "Go, wash in the pool of Siloam"
+  ],
+  "verseText": "And said unto him, Go, wash in the pool of Siloam, (which is by interpretation, Sent.) He went his way therefore, and washed, and came seeing.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "a7ca1c216c70c7be"
+ },
+ {
+  "id": "q_ef820d32db",
+  "reference": "John 11:25",
+  "book": "John",
+  "chapter": 11,
+  "verseStart": 25,
+  "verseEnd": 25,
+  "testament": "NT",
+  "type": "who_said",
+  "difficulty": "easy",
+  "category": "who-said-it",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Who said, \"I am the resurrection, and the life\"?",
+  "answer": "Jesus",
+  "acceptedAnswers": [
+   "Jesus"
+  ],
+  "options": [
+   "Jesus",
+   "Lazarus",
+   "Martha",
+   "Paul"
+  ],
+  "evidence": [
+   "I am the resurrection, and the life"
+  ],
+  "verseText": "Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "cb66838d3bc65d7d"
+ },
+ {
+  "id": "q_39e4705896",
+  "reference": "John 12:3",
+  "book": "John",
+  "chapter": 12,
+  "verseStart": 3,
+  "verseEnd": 3,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "women",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "With what did Mary anoint the feet of Jesus at Bethany?",
+  "answer": "A pound of ointment of spikenard",
+  "acceptedAnswers": [
+   "A pound of ointment of spikenard"
+  ],
+  "options": [
+   "A pound of ointment of spikenard",
+   "Olive oil and wine",
+   "Myrrh and aloes",
+   "Water from the well"
+  ],
+  "evidence": [
+   "a pound of ointment of spikenard, very costly"
+  ],
+  "verseText": "Then took Mary a pound of ointment of spikenard, very costly, and anointed the feet of Jesus, and wiped his feet with her hair: and the house was filled with the odour of the ointment.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "bdf9208f712e2d45"
+ },
+ {
+  "id": "q_c242dd612a",
+  "reference": "John 15:5",
+  "book": "John",
+  "chapter": 15,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "In John 15:5, Jesus says, \"I am the vine,\" and calls His disciples what?",
+  "answer": "The branches",
+  "acceptedAnswers": [
+   "The branches"
+  ],
+  "options": [
+   "The branches",
+   "The fruit",
+   "The roots",
+   "The husbandmen"
+  ],
+  "evidence": [
+   "I am the vine, ye are the branches"
+  ],
+  "verseText": "I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e9de7c829685029b"
+ },
+ {
+  "id": "q_5bf5d81145",
+  "reference": "John 19:19",
+  "book": "John",
+  "chapter": 19,
+  "verseStart": 19,
+  "verseEnd": 19,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "death-resurrection",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What title did Pilate write and put on the cross?",
+  "answer": "Jesus of Nazareth the King of the Jews",
+  "acceptedAnswers": [
+   "Jesus of Nazareth the King of the Jews"
+  ],
+  "options": [
+   "Jesus of Nazareth the King of the Jews",
+   "The Son of God",
+   "The Teacher from Galilee",
+   "The Christ of Israel"
+  ],
+  "evidence": [
+   "JESUS OF NAZARETH THE KING OF THE JEWS"
+  ],
+  "verseText": "And Pilate wrote a title, and put it on the cross. And the writing was, JESUS OF NAZARETH THE KING OF THE JEWS.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "6c286ac7be738e41"
+ },
+ {
+  "id": "q_96e2c61866",
+  "reference": "John 20:1",
+  "book": "John",
+  "chapter": 20,
+  "verseStart": 1,
+  "verseEnd": 1,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "death-resurrection",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "On which day did Mary Magdalene come early to the sepulchre and find the stone taken away?",
+  "answer": "The first day of the week",
+  "acceptedAnswers": [
+   "The first day of the week"
+  ],
+  "options": [
+   "The first day of the week",
+   "The sabbath day",
+   "The third day of the week",
+   "The day of Pentecost"
+  ],
+  "evidence": [
+   "The first day of the week cometh Mary Magdalene early"
+  ],
+  "verseText": "The first day of the week cometh Mary Magdalene early, when it was yet dark, unto the sepulchre, and seeth the stone taken away from the sepulchre.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "4243ba80b8f81004"
+ },
+ {
+  "id": "q_786fb3c055",
+  "reference": "John 21:17",
+  "book": "John",
+  "chapter": 21,
+  "verseStart": 17,
+  "verseEnd": 17,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "death-resurrection",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "How many times did Jesus ask Peter, \"Lovest thou me?\" by the sea of Tiberias?",
+  "answer": "Three times",
+  "acceptedAnswers": [
+   "Three times"
+  ],
+  "options": [
+   "Three times",
+   "Once",
+   "Twice",
+   "Seven times"
+  ],
+  "evidence": [
+   "He saith unto him the third time"
+  ],
+  "verseText": "He saith unto him the third time, Simon, son of Jonas, lovest thou me? Peter was grieved because he said unto him the third time, Lovest thou me? And he said unto him, Lord, thou knowest all things; thou knowest that I love thee. Jesus saith unto him, Feed my sheep.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "52c459b80916bb6f"
+ },
+ {
+  "id": "q_1eb43bc58b",
+  "reference": "Acts 1:8",
+  "book": "Acts",
+  "chapter": 1,
+  "verseStart": 8,
+  "verseEnd": 8,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "early-church",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Acts 1:8, where would the disciples be witnesses after Jerusalem and all Judaea?",
+  "answer": "In Samaria, and unto the uttermost part of the earth",
+  "acceptedAnswers": [
+   "In Samaria, and unto the uttermost part of the earth"
+  ],
+  "options": [
+   "In Samaria, and unto the uttermost part of the earth",
+   "In Rome only",
+   "In Egypt and Babylon",
+   "In Galilee only"
+  ],
+  "evidence": [
+   "in Samaria, and unto the uttermost part of the earth"
+  ],
+  "verseText": "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "ea50933fef3097cf"
+ },
+ {
+  "id": "q_12efd0250f",
+  "reference": "Acts 4:36",
+  "book": "Acts",
+  "chapter": 4,
+  "verseStart": 36,
+  "verseEnd": 36,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "hard",
+  "category": "early-church",
+  "ages": [
+   "adults"
+  ],
+  "question": "What does the name Barnabas mean?",
+  "answer": "The son of consolation",
+  "acceptedAnswers": [
+   "The son of consolation"
+  ],
+  "options": [
+   "The son of consolation",
+   "The son of thunder",
+   "The beloved",
+   "The rock"
+  ],
+  "evidence": [
+   "Barnabas, (which is, being interpreted, The son of consolation"
+  ],
+  "verseText": "And Joses, who by the apostles was surnamed Barnabas, (which is, being interpreted, The son of consolation,) a Levite, and of the country of Cyprus,",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "60aec3637cc50c55"
+ },
+ {
+  "id": "q_0917294280",
+  "reference": "Acts 6:5",
+  "book": "Acts",
+  "chapter": 6,
+  "verseStart": 5,
+  "verseEnd": 5,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "early-church",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which man, full of faith and of the Holy Ghost, was chosen first among the seven?",
+  "answer": "Stephen",
+  "acceptedAnswers": [
+   "Stephen"
+  ],
+  "options": [
+   "Stephen",
+   "Philip",
+   "Nicanor",
+   "Timon"
+  ],
+  "evidence": [
+   "they chose Stephen, a man full of faith and of the Holy Ghost"
+  ],
+  "verseText": "And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "8d299c0f53485e36"
+ },
+ {
+  "id": "q_db8ac35581",
+  "reference": "Acts 9:4-5",
+  "book": "Acts",
+  "chapter": 9,
+  "verseStart": 4,
+  "verseEnd": 5,
+  "testament": "NT",
+  "type": "who_said",
+  "difficulty": "easy",
+  "category": "who-said-it",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "Who asked, \"Saul, Saul, why persecutest thou me?\"",
+  "answer": "Jesus",
+  "acceptedAnswers": [
+   "Jesus"
+  ],
+  "options": [
+   "Jesus",
+   "Stephen",
+   "Ananias",
+   "Peter"
+  ],
+  "evidence": [
+   "Saul, Saul, why persecutest thou me",
+   "I am Jesus whom thou persecutest"
+  ],
+  "verseText": "And he fell to the earth, and heard a voice saying unto him, Saul, Saul, why persecutest thou me? And he said, Who art thou, Lord? And the Lord said, I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "12391bee132a3f13"
+ },
+ {
+  "id": "q_b70569900e",
+  "reference": "Acts 10:9",
+  "book": "Acts",
+  "chapter": 10,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "early-church",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Where did Peter go up to pray about the sixth hour in Joppa?",
+  "answer": "Upon the housetop",
+  "acceptedAnswers": [
+   "Upon the housetop"
+  ],
+  "options": [
+   "Upon the housetop",
+   "Into the synagogue",
+   "Into the temple",
+   "To the seashore"
+  ],
+  "evidence": [
+   "Peter went up upon the housetop to pray about the sixth hour"
+  ],
+  "verseText": "On the morrow, as they went on their journey, and drew nigh unto the city, Peter went up upon the housetop to pray about the sixth hour:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "2a310cbf4df514b9"
+ },
+ {
+  "id": "q_a6e7530c5e",
+  "reference": "Acts 12:7",
+  "book": "Acts",
+  "chapter": 12,
+  "verseStart": 7,
+  "verseEnd": 7,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "miracles",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "What fell off Peter's hands when the angel came to him in prison?",
+  "answer": "His chains",
+  "acceptedAnswers": [
+   "His chains"
+  ],
+  "options": [
+   "His chains",
+   "His rings",
+   "His bonds of rope",
+   "His shackles of brass"
+  ],
+  "evidence": [
+   "his chains fell off from his hands"
+  ],
+  "verseText": "And, behold, the angel of the Lord came upon him, and a light shined in the prison: and he smote Peter on the side, and raised him up, saying, Arise up quickly. And his chains fell off from his hands.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "cba34fc52ee97485"
+ },
+ {
+  "id": "q_68bf38918a",
+  "reference": "Acts 15:37-39",
+  "book": "Acts",
+  "chapter": 15,
+  "verseStart": 37,
+  "verseEnd": 39,
+  "testament": "NT",
+  "type": "tf",
+  "difficulty": "hard",
+  "category": "early-church",
+  "ages": [
+   "adults"
+  ],
+  "question": "True or false: Paul and Barnabas parted company after a sharp contention over John Mark.",
+  "answer": "True",
+  "acceptedAnswers": [
+   "True"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "John, whose surname was Mark",
+   "the contention was so sharp between them, that they departed asunder one from the other"
+  ],
+  "verseText": "And Barnabas determined to take with them John, whose surname was Mark. But Paul thought not good to take him with them, who departed from them from Pamphylia, and went not with them to the work. And the contention was so sharp between them, that they departed asunder one from the other: and so Barnabas took Mark, and sailed unto Cyprus;",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "974e479c572bd2f9"
+ },
+ {
+  "id": "q_8d5a994b86",
+  "reference": "Acts 16:29-31",
+  "book": "Acts",
+  "chapter": 16,
+  "verseStart": 29,
+  "verseEnd": 31,
+  "testament": "NT",
+  "type": "who_said",
+  "difficulty": "medium",
+  "category": "who-said-it",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Who said, \"Believe on the Lord Jesus Christ, and thou shalt be saved\"?",
+  "answer": "Paul and Silas",
+  "acceptedAnswers": [
+   "Paul and Silas"
+  ],
+  "options": [
+   "Paul and Silas",
+   "Peter and John",
+   "Philip",
+   "Stephen"
+  ],
+  "evidence": [
+   "fell down before Paul and Silas",
+   "Believe on the Lord Jesus Christ, and thou shalt be saved"
+  ],
+  "verseText": "Then he called for a light, and sprang in, and came trembling, and fell down before Paul and Silas, And brought them out, and said, Sirs, what must I do to be saved? And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b3310019ecaf56e5"
+ },
+ {
+  "id": "q_f7527ff943",
+  "reference": "Acts 17:11",
+  "book": "Acts",
+  "chapter": 17,
+  "verseStart": 11,
+  "verseEnd": 11,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "early-church",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "Which believers were more noble than those in Thessalonica, searching the scriptures daily?",
+  "answer": "The Bereans",
+  "acceptedAnswers": [
+   "The Bereans"
+  ],
+  "options": [
+   "The Bereans",
+   "The Corinthians",
+   "The Ephesians",
+   "The Galatians"
+  ],
+  "evidence": [
+   "These were more noble than those in Thessalonica"
+  ],
+  "verseText": "These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "c76e651a3cfd0336"
+ },
+ {
+  "id": "q_9b41eea46e",
+  "reference": "Romans 1:16",
+  "book": "Romans",
+  "chapter": 1,
+  "verseStart": 16,
+  "verseEnd": 16,
+  "testament": "NT",
+  "type": "which_book",
+  "difficulty": "medium",
+  "category": "books",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In which epistle does Paul write, \"I am not ashamed of the gospel of Christ\"?",
+  "answer": "Romans",
+  "acceptedAnswers": [
+   "Romans"
+  ],
+  "options": [
+   "Romans",
+   "Galatians",
+   "Ephesians",
+   "1 Corinthians"
+  ],
+  "evidence": [
+   "I am not ashamed of the gospel of Christ"
+  ],
+  "verseText": "For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "2ae92cb55cd7e7b8"
+ },
+ {
+  "id": "q_f333a86878",
+  "reference": "Romans 10:9",
+  "book": "Romans",
+  "chapter": 10,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "NT",
+  "type": "tf",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: Romans 10:9 says if thou shalt confess with thy mouth the Lord Jesus and believe in thine heart that God raised him from the dead, thou shalt be saved.",
+  "answer": "True",
+  "acceptedAnswers": [
+   "True"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved"
+  ],
+  "verseText": "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "71c2369c0a8e7cbc"
+ },
+ {
+  "id": "q_3934cf77c6",
+  "reference": "1 Corinthians 13:4",
+  "book": "1 Corinthians",
+  "chapter": 13,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "NT",
+  "type": "which_book",
+  "difficulty": "easy",
+  "category": "books",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "In which book is it written, \"Charity suffereth long, and is kind\"?",
+  "answer": "1 Corinthians",
+  "acceptedAnswers": [
+   "1 Corinthians"
+  ],
+  "options": [
+   "1 Corinthians",
+   "Romans",
+   "1 John",
+   "Galatians"
+  ],
+  "evidence": [
+   "Charity suffereth long, and is kind"
+  ],
+  "verseText": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "a63d6fedea4f7dc8"
+ },
+ {
+  "id": "q_208ea35e96",
+  "reference": "Ephesians 2:8",
+  "book": "Ephesians",
+  "chapter": 2,
+  "verseStart": 8,
+  "verseEnd": 8,
+  "testament": "NT",
+  "type": "fib",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "For by ____ are ye saved through faith.",
+  "answer": "grace",
+  "acceptedAnswers": [
+   "grace"
+  ],
+  "options": [],
+  "evidence": [
+   "For by grace are ye saved through faith"
+  ],
+  "verseText": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "89eb052ba46462ed"
+ },
+ {
+  "id": "q_8603ec2b2a",
+  "reference": "Ephesians 6:11",
+  "book": "Ephesians",
+  "chapter": 6,
+  "verseStart": 11,
+  "verseEnd": 11,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "What are believers told to put on so they can stand against the wiles of the devil?",
+  "answer": "The whole armour of God",
+  "acceptedAnswers": [
+   "The whole armour of God"
+  ],
+  "options": [
+   "The whole armour of God",
+   "The robe of righteousness",
+   "The garment of praise",
+   "Sackcloth and ashes"
+  ],
+  "evidence": [
+   "Put on the whole armour of God"
+  ],
+  "verseText": "Put on the whole armour of God, that ye may be able to stand against the wiles of the devil.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "f68793795dc126e4"
+ },
+ {
+  "id": "q_2512c570df",
+  "reference": "Philippians 4:6",
+  "book": "Philippians",
+  "chapter": 4,
+  "verseStart": 6,
+  "verseEnd": 6,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Philippians 4:6, how should our requests be made known unto God?",
+  "answer": "By prayer and supplication with thanksgiving",
+  "acceptedAnswers": [
+   "By prayer and supplication with thanksgiving"
+  ],
+  "options": [
+   "By prayer and supplication with thanksgiving",
+   "By fasting and weeping",
+   "Through the priests only",
+   "By offerings at the altar"
+  ],
+  "evidence": [
+   "by prayer and supplication with thanksgiving"
+  ],
+  "verseText": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "e7e61fa06b921daa"
+ },
+ {
+  "id": "q_11f748c20c",
+  "reference": "Hebrews 11:4-8",
+  "book": "Hebrews",
+  "chapter": 11,
+  "verseStart": 4,
+  "verseEnd": 8,
+  "testament": "NT",
+  "type": "which_book",
+  "difficulty": "hard",
+  "category": "books",
+  "ages": [
+   "adults"
+  ],
+  "question": "In which book are Abel, Enoch, Noah and Abraham listed as examples of faith in one chapter?",
+  "answer": "Hebrews",
+  "acceptedAnswers": [
+   "Hebrews"
+  ],
+  "options": [
+   "Hebrews",
+   "Romans",
+   "James",
+   "Galatians"
+  ],
+  "evidence": [
+   "By faith Abel",
+   "By faith Enoch",
+   "By faith Noah",
+   "By faith Abraham"
+  ],
+  "verseText": "By faith Abel offered unto God a more excellent sacrifice than Cain, by which he obtained witness that he was righteous, God testifying of his gifts: and by it he being dead yet speaketh. By faith Enoch was translated that he should not see death; and was not found, because God had translated him: for before his translation he had this testimony, that he pleased God. But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him. By faith Noah, being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house; by the which he condemned the world, and became heir of the righteousness which is by faith. By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing whither he went.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "5ae177348579421b"
+ },
+ {
+  "id": "q_f75bfced20",
+  "reference": "James 1:22",
+  "book": "James",
+  "chapter": 1,
+  "verseStart": 22,
+  "verseEnd": 22,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to James, believers should be doers of the word and not what?",
+  "answer": "Hearers only",
+  "acceptedAnswers": [
+   "Hearers only"
+  ],
+  "options": [
+   "Hearers only",
+   "Teachers only",
+   "Readers only",
+   "Speakers only"
+  ],
+  "evidence": [
+   "be ye doers of the word, and not hearers only"
+  ],
+  "verseText": "But be ye doers of the word, and not hearers only, deceiving your own selves.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "2dd45cd0d6476cbd"
+ },
+ {
+  "id": "q_6e5c596f26",
+  "reference": "1 John 1:9",
+  "book": "1 John",
+  "chapter": 1,
+  "verseStart": 9,
+  "verseEnd": 9,
+  "testament": "NT",
+  "type": "tf",
+  "difficulty": "easy",
+  "category": "verses",
+  "ages": [
+   "kids",
+   "teens",
+   "adults"
+  ],
+  "question": "True or false: 1 John 1:9 says if we confess our sins, he is faithful and just to forgive us our sins.",
+  "answer": "True",
+  "acceptedAnswers": [
+   "True"
+  ],
+  "options": [
+   "True",
+   "False"
+  ],
+  "evidence": [
+   "If we confess our sins, he is faithful and just to forgive us our sins"
+  ],
+  "verseText": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "baacca7038c8f78f"
+ },
+ {
+  "id": "q_a83398d2cf",
+  "reference": "Revelation 3:14-20",
+  "book": "Revelation",
+  "chapter": 3,
+  "verseStart": 14,
+  "verseEnd": 20,
+  "testament": "NT",
+  "type": "who_said",
+  "difficulty": "medium",
+  "category": "who-said-it",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "In Revelation, who says, \"Behold, I stand at the door, and knock\"?",
+  "answer": "Jesus",
+  "acceptedAnswers": [
+   "Jesus"
+  ],
+  "options": [
+   "Jesus",
+   "John",
+   "An angel",
+   "Paul"
+  ],
+  "evidence": [
+   "the Amen, the faithful and true witness",
+   "Behold, I stand at the door, and knock"
+  ],
+  "verseText": "And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God; I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot. So then because thou art lukewarm, and neither cold nor hot, I will spue thee out of my mouth. Because thou sayest, I am rich, and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind, and naked: I counsel thee to buy of me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see. As many as I love, I rebuke and chasten: be zealous therefore, and repent. Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "69fec332f399a1d8"
+ },
+ {
+  "id": "q_d53778a482",
+  "reference": "Revelation 21:4",
+  "book": "Revelation",
+  "chapter": 21,
+  "verseStart": 4,
+  "verseEnd": 4,
+  "testament": "NT",
+  "type": "mc",
+  "difficulty": "medium",
+  "category": "verses",
+  "ages": [
+   "teens",
+   "adults"
+  ],
+  "question": "According to Revelation 21:4, what shall God wipe away?",
+  "answer": "All tears from their eyes",
+  "acceptedAnswers": [
+   "All tears from their eyes"
+  ],
+  "options": [
+   "All tears from their eyes",
+   "All the seas",
+   "Every mountain",
+   "The sun and moon"
+  ],
+  "evidence": [
+   "God shall wipe away all tears from their eyes"
+  ],
+  "verseText": "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.",
+  "translation": "KJV",
+  "status": "auto_checked",
+  "contentHash": "b14be3b6deea44c5"
  }
 ]
