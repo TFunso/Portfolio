@@ -26,16 +26,26 @@ export async function POST(req: NextRequest) {
   }
 
   if (event.type !== "checkout.session.completed" && event.type !== "checkout.session.async_payment_succeeded") {
+    // Includes checkout.session.async_payment_failed: nothing was granted, so nothing to undo.
     return NextResponse.json({ received: true });
   }
-  const session = event.data.object as Stripe.Checkout.Session;
+  // Read the session fresh from Stripe rather than trusting the event's copy, so a late or
+  // repeated event can't act on stale data. A failure here returns 500 so Stripe retries.
+  const eventSession = event.data.object as Stripe.Checkout.Session;
+  let session: Stripe.Checkout.Session;
+  try {
+    session = await s.checkout.sessions.retrieve(eventSession.id);
+  } catch {
+    return NextResponse.json({ error: "could not load session" }, { status: 500 });
+  }
   if (session.payment_status !== "paid") return NextResponse.json({ received: true, pending: true });
 
   const product = session.metadata?.product;
   if (!isProduct(product)) return NextResponse.json({ received: true, ignored: "unknown product" });
   // Double-check what was actually bought matches the product's configured price.
   const items = await s.checkout.sessions.listLineItems(session.id, { limit: 5 }).catch(() => null);
-  if (items && !items.data.some((li) => li.price?.id === priceId(product))) {
+  if (!items) return NextResponse.json({ error: "could not load line items" }, { status: 500 });
+  if (!items.data.some((li) => li.price?.id === priceId(product))) {
     return NextResponse.json({ received: true, ignored: "price mismatch" });
   }
   const userId = session.client_reference_id || session.metadata?.user_id || null;

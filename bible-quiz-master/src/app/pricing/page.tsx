@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { FREE_LIMITS, PREMIUM_LIMITS, CHURCH_LIMITS } from "@/lib/access";
 import { LEVELS } from "@/lib/adventure";
 import { bankStats } from "@/lib/server-bank";
-import { livePrices, paymentsEnabled } from "@/lib/stripe";
+import { livePrices, managedPayments, paymentsEnabled } from "@/lib/stripe";
 import { adminEnabled } from "@/lib/supabase/server";
 import { BuyButton } from "./BuyButton";
 
@@ -95,7 +95,7 @@ export default async function Pricing() {
       <section className="mx-auto max-w-2xl space-y-4">
         <h2 className="text-2xl font-bold">Questions</h2>
         <details className="card"><summary className="cursor-pointer font-semibold">Is it a subscription?</summary><p className="mt-2 muted">No. You pay once and get a year. Nothing renews automatically; we&apos;ll never charge you again unless you choose to buy again.</p></details>
-        <details className="card"><summary className="cursor-pointer font-semibold">How do I pay?</summary><p className="mt-2 muted">Checkout is handled by Stripe. Your card details go to Stripe, not to us. You&apos;ll need a free account first, so your purchase works on every device you sign in on.</p></details>
+        <details className="card"><summary className="cursor-pointer font-semibold">How do I pay?</summary><p className="mt-2 muted">Checkout is handled by Stripe. Your card details go to Stripe, not to us. You&apos;ll need a free account first, so your purchase works on every device you sign in on.{managedPayments() && " Any sales tax or VAT for your country is added at checkout, and Stripe is the seller of record, so your receipt comes from Stripe."}</p></details>
         <details className="card"><summary className="cursor-pointer font-semibold">Where do the questions come from?</summary><p className="mt-2 muted">Every question cites a verse, and every answer is checked automatically against the King James text. Questions are also reviewed by people before they&apos;re marked verified.</p></details>
       </section>
     </div>

@@ -70,7 +70,7 @@ Do this after Supabase: purchases are saved to accounts.
 3. **Developers → API keys**: copy the **Secret key** (`sk_test_...`).
 4. **Developers → Webhooks → Add endpoint**:
    - URL: `https://bible-quiz-master.vercel.app/api/stripe/webhook`
-   - Events: `checkout.session.completed` and `checkout.session.async_payment_succeeded`
+   - Events: `checkout.session.completed`, `checkout.session.async_payment_succeeded` and `checkout.session.async_payment_failed`
    - Copy the **Signing secret** (`whsec_...`).
 5. In Vercel:
 
@@ -83,6 +83,13 @@ Do this after Supabase: purchases are saved to accounts.
 | `STRIPE_PRICE_CHURCH` | price ID of Church |
 
 6. Redeploy. `/pricing` now shows your prices (read from Stripe) and buy buttons.
+
+### Managed Payments (recommended for selling worldwide)
+With Managed Payments, Stripe is the merchant of record: it works out, collects and pays sales tax, VAT and GST in 80+ countries, and handles fraud, disputes and buyer support, for an extra fee per sale (3.5% at the time of writing; check Stripe's pricing page). Without it, you are the seller and you're responsible for sales tax and VAT yourself. EU and UK VAT applies to digital downloads from the first sale to a consumer there.
+1. **Settings → Managed Payments**: apply and turn it on. Stripe reviews the account first.
+2. For each of the three products: **⋯ → Edit product → Product category**, and pick a category labelled **Eligible for Managed Payments** (for example, digital books or online learning; choose the one that describes the product).
+3. In Vercel set `STRIPE_MANAGED_PAYMENTS=true` and redeploy.
+Leave the variable unset until Stripe approves the account: Stripe refuses Managed Payments checkouts on accounts that aren't approved. Prices on `/pricing` are before tax; tax is added on Stripe's checkout page.
 7. Test with card `4242 4242 4242 4242`, any future date, any CVC. After paying you land on `/account`, which shows "Your purchase is active" within a few seconds.
 
 **Going live:** switch Stripe to Live mode, create the same three products there, add the webhook again (live mode has its own), and replace all five Stripe variables with the live values.
@@ -90,6 +97,7 @@ Do this after Supabase: purchases are saved to accounts.
 How purchases are protected:
 - Buyers pay on Stripe's own page; card details never touch this site.
 - Access is granted only when Stripe's **signed** webhook arrives. Coming back from the checkout page grants nothing on its own.
+- The webhook reads the checkout back from Stripe before acting, so a late, repeated or altered event can't grant access Stripe doesn't confirm.
 - The webhook checks that the price paid matches the product, and records each checkout once, so a repeated webhook can't add a second year.
 
 ---
@@ -140,3 +148,4 @@ When enough questions are verified, set `QUIZ_MIN_STATUS=verified` so only revie
 | `STRIPE_SECRET_KEY` | Payments | |
 | `STRIPE_WEBHOOK_SECRET` | Payments | |
 | `STRIPE_PRICE_PREMIUM`, `STRIPE_PRICE_BUNDLE`, `STRIPE_PRICE_CHURCH` | Payments | One-off price IDs |
+| `STRIPE_MANAGED_PAYMENTS` | Payments | `true` once Stripe approves Managed Payments |

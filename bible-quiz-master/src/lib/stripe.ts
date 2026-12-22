@@ -17,6 +17,14 @@ export const priceId = (p: ProductId) => process.env[PRODUCTS[p].env] ?? "";
 
 export const paymentsEnabled = () => Boolean(process.env.STRIPE_SECRET_KEY);
 
+/**
+ * Managed Payments: Stripe is the merchant of record and handles sales tax/VAT, fraud,
+ * disputes and buyer support. Turn on only after Stripe approves the account for it
+ * (Dashboard → Settings → Managed Payments) and every product has an eligible tax category;
+ * otherwise Stripe refuses the checkout.
+ */
+export const managedPayments = () => process.env.STRIPE_MANAGED_PAYMENTS === "true";
+
 let client: Stripe | null = null;
 export function stripe(): Stripe | null {
   if (!paymentsEnabled()) return null;

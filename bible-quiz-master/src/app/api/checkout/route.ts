@@ -1,6 +1,6 @@
 import type { NextRequest } from "next/server";
 import { fail, json, readJson, sameOrigin } from "@/lib/http";
-import { PRODUCTS, isProduct, priceId, stripe } from "@/lib/stripe";
+import { PRODUCTS, isProduct, managedPayments, priceId, stripe } from "@/lib/stripe";
 import { currentUser } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
@@ -33,6 +33,7 @@ export async function POST(req: NextRequest) {
       success_url: `${origin}/account?paid=1`,
       cancel_url: `${origin}/pricing?cancelled=1`,
       allow_promotion_codes: true,
+      ...(managedPayments() ? { managed_payments: { enabled: true } } : {}),
     });
     if (!session.url) return fail("Could not start checkout.", 502);
     return json({ url: session.url });
