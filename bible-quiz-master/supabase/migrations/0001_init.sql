@@ -302,6 +302,14 @@ returns uuid language sql stable security definer set search_path = public, auth
   select id from auth.users where lower(email) = lower(p_email) limit 1;
 $$;
 
+-- The site's server key (service_role) reads and writes every table. Newer Supabase
+-- projects don't grant this automatically. The public keys still get nothing.
+grant usage on schema public to service_role;
+grant select, insert, update, delete on all tables in schema public to service_role;
+grant usage, select on all sequences in schema public to service_role;
+alter default privileges in schema public grant select, insert, update, delete on tables to service_role;
+alter default privileges in schema public grant usage, select on sequences to service_role;
+
 revoke all on function public.user_id_by_email(text) from public, anon, authenticated;
 grant execute on function public.user_id_by_email(text) to service_role;
 revoke all on function public.redeem_code(text, uuid, int, int) from public, anon, authenticated;

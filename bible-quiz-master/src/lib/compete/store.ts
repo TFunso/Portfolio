@@ -66,25 +66,30 @@ function supabaseStore(db: SupabaseClient): Store {
       return toComp(data);
     },
     async competition(code) {
-      const { data } = await db.from("competitions").select().eq("code", code).gt("expires_at", new Date().toISOString()).maybeSingle();
+      const { data, error } = await db.from("competitions").select().eq("code", code).gt("expires_at", new Date().toISOString()).maybeSingle();
+      if (error) throw error;
       return data ? toComp(data) : null;
     },
     async transition(c, n) {
-      const { data } = await db.from("competitions")
+      const { data, error } = await db.from("competitions")
         .update({ state: n.state, current_index: n.currentIndex, question_started_at: n.questionStartedAt, version: c.version + 1 })
         .eq("id", c.id).eq("version", c.version).select("id");
+      if (error) throw error;
       return (data?.length ?? 0) > 0;
     },
     async players(id) {
-      const { data } = await db.from("competition_players").select("id, name, team, token_hash, score").eq("competition_id", id).order("joined_at");
+      const { data, error } = await db.from("competition_players").select("id, name, team, token_hash, score").eq("competition_id", id).order("joined_at");
+      if (error) throw error;
       return (data ?? []).map((p) => ({ id: p.id, name: p.name, team: p.team, tokenHash: p.token_hash, score: p.score }));
     },
     async player(id, tokenHash) {
-      const { data: p } = await db.from("competition_players").select("id, name, team, token_hash, score").eq("competition_id", id).eq("token_hash", tokenHash).maybeSingle();
+      const { data: p, error } = await db.from("competition_players").select("id, name, team, token_hash, score").eq("competition_id", id).eq("token_hash", tokenHash).maybeSingle();
+      if (error) throw error;
       return p ? { id: p.id, name: p.name, team: p.team, tokenHash: p.token_hash, score: p.score } : null;
     },
     async addPlayer(c, name, team, tokenHash) {
-      const { count } = await db.from("competition_players").select("*", { count: "exact", head: true }).eq("competition_id", c.id);
+      const { count, error: countError } = await db.from("competition_players").select("*", { count: "exact", head: true }).eq("competition_id", c.id);
+      if (countError) throw countError;
       if ((count ?? 0) >= c.maxPlayers) return "full";
       const { data, error } = await db.from("competition_players").insert({ competition_id: c.id, name, team, token_hash: tokenHash }).select("id, name, team, token_hash, score").single();
       if (error?.code === "23505") return "name_taken";
@@ -102,7 +107,8 @@ function supabaseStore(db: SupabaseClient): Store {
       return Boolean(data);
     },
     async answers(id, index) {
-      const { data } = await db.from("competition_answers").select("player_id, question_index, answer, correct, points, answered_ms").eq("competition_id", id).eq("question_index", index);
+      const { data, error } = await db.from("competition_answers").select("player_id, question_index, answer, correct, points, answered_ms").eq("competition_id", id).eq("question_index", index);
+      if (error) throw error;
       return (data ?? []).map((r) => ({ playerId: r.player_id, questionIndex: r.question_index, answer: r.answer, correct: r.correct, points: r.points, answeredMs: r.answered_ms }));
     },
     async createAssignment(a) {
@@ -115,15 +121,18 @@ function supabaseStore(db: SupabaseClient): Store {
       return toAssign(data);
     },
     async assignment(code) {
-      const { data } = await db.from("assignments").select().eq("code", code).gt("expires_at", new Date().toISOString()).maybeSingle();
+      const { data, error } = await db.from("assignments").select().eq("code", code).gt("expires_at", new Date().toISOString()).maybeSingle();
+      if (error) throw error;
       return data ? toAssign(data) : null;
     },
     async submissions(id) {
-      const { data } = await db.from("assignment_submissions").select().eq("assignment_id", id).order("submitted_at");
+      const { data, error } = await db.from("assignment_submissions").select().eq("assignment_id", id).order("submitted_at");
+      if (error) throw error;
       return (data ?? []).map((s) => ({ id: s.id, studentName: s.student_name, answers: s.answers, correct: s.correct, total: s.total, submittedAt: s.submitted_at }));
     },
     async submit(a, s) {
-      const { count } = await db.from("assignment_submissions").select("*", { count: "exact", head: true }).eq("assignment_id", a.id);
+      const { count, error: countError } = await db.from("assignment_submissions").select("*", { count: "exact", head: true }).eq("assignment_id", a.id);
+      if (countError) throw countError;
       if ((count ?? 0) >= a.maxSubmissions) return "full";
       const { data, error } = await db.from("assignment_submissions").insert({ assignment_id: a.id, student_name: s.studentName, answers: s.answers, correct: s.correct, total: s.total }).select().single();
       if (error) throw error;

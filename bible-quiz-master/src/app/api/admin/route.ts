@@ -19,7 +19,9 @@ export async function GET() {
   const count = async (table: string, f?: (q: any) => any) => { // eslint-disable-line @typescript-eslint/no-explicit-any
     let q = db.from(table).select("*", { count: "exact", head: true });
     if (f) q = f(q);
-    return (await q).count ?? 0;
+    const { count: n, error } = await q;
+    if (error) throw new Error(`Can't read ${table}: ${error.message}`);
+    return n ?? 0;
   };
   const [players, saved, paid, purchases, openReports, reviews] = await Promise.all([
     count("profiles"),
