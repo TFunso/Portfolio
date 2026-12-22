@@ -1,0 +1,44 @@
+name: Bible Quiz Master CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "bible-quiz-master/**"
+      - ".github/workflows/bible-quiz-master-ci.yml"
+  pull_request:
+    paths:
+      - "bible-quiz-master/**"
+      - ".github/workflows/bible-quiz-master-ci.yml"
+
+defaults:
+  run:
+    working-directory: bible-quiz-master
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: bible-quiz-master/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      # Fails if any question no longer passes the KJV check
+      - name: Build and check question bank
+        run: npm run bank:build
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Build
+        run: npm run build

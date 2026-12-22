@@ -1,0 +1,50 @@
+# Bible Quiz Master question source: Genesis (second set, for Bible Adventure levels 1 and 2)
+# reference | type | difficulty | category | question | answer | options | evidence
+
+Genesis 1:3 | fib | easy | verses | And God said, Let there be ____: and there was ____. | light | | And God said, Let there be light: and there was light
+Genesis 1:5 | mc | easy | creation | What did God call the darkness? | Night | Evening; Shadow; Deep | the darkness he called Night
+Genesis 1:16-19 | tf | medium | creation | True or false: God made the sun, moon and stars on the fourth day. | True | | he made the stars also; the evening and the morning were the fourth day
+Genesis 1:31 | mc | easy | creation | When God saw every thing that He had made, how did He describe it? | Very good | Finished; Holy; Perfect | behold, it was very good
+Genesis 2:2 | mc | easy | creation | On which day did God rest from all His work? | The seventh day | The sixth day; The first day; The eighth day | he rested on the seventh day
+Genesis 2:10 | mc | hard | geography | Into how many heads did the river that went out of Eden part? | Four | Two; Three; Seven | became into four heads
+Genesis 2:17 | mc | easy | creation | Of which tree did God command Adam not to eat? | The tree of the knowledge of good and evil | The tree of life; The fig tree; The olive tree | of the tree of the knowledge of good and evil, thou shalt not eat of it
+Genesis 2:19 | mc | easy | creation | Who gave names to every living creature? | Adam | God; Eve; Noah | whatsoever Adam called every living creature, that was the name thereof
+Genesis 3:1 | mc | easy | creation | Which creature was "more subtil than any beast of the field"? | The serpent | The fox; The lion; The raven | the serpent was more subtil than any beast of the field
+Genesis 3:7 | mc | easy | creation | What did Adam and Eve sew together to make aprons? | Fig leaves | Olive leaves; Animal skins; Palm branches | they sewed fig leaves together, and made themselves aprons
+Genesis 3:21 | mc | medium | creation | What did the LORD God make to clothe Adam and his wife? | Coats of skins | Robes of linen; Garments of wool; Aprons of leaves | Unto Adam also and to his wife did the LORD God make coats of skins
+Genesis 3:24 | mc | medium | creation | What did God place east of the garden of Eden to keep the way of the tree of life? | Cherubims and a flaming sword | A great wall; A river of fire; A pillar of cloud | Cherubims, and a flaming sword which turned every way
+Genesis 4:2 | mc | easy | characters | What was Abel's work? | A keeper of sheep | A tiller of the ground; A hunter; A builder of cities | Abel was a keeper of sheep, but Cain was a tiller of the ground
+Genesis 4:17 | mc | hard | characters | Cain named the city he built after which son? | Enoch | Irad; Lamech; Seth | called the name of the city, after the name of his son, Enoch
+Genesis 4:21 | mc | hard | characters | Who was the father of all such as handle the harp and organ? | Jubal | Jabal; Tubalcain; Lamech | Jubal: he was the father of all such as handle the harp and organ
+Genesis 5:32 | mc | easy | characters | What were the names of Noah's three sons? | Shem, Ham and Japheth | Cain, Abel and Seth; Abraham, Nahor and Haran; Esau, Jacob and Ishmael | Noah begat Shem, Ham, and Japheth
+Genesis 6:15 | mc | hard | numbers | How long was the ark to be? | 300 cubits | 100 cubits; 150 cubits; 500 cubits | The length of the ark shall be three hundred cubits
+Genesis 7:2 | tf | medium | history | True or false: Noah was told to take every clean beast into the ark by sevens. | True | | Of every clean beast thou shalt take to thee by sevens
+Genesis 8:7 | mc | medium | history | Which bird did Noah send out first? | A raven | A dove; An eagle; A sparrow | he sent forth a raven
+Genesis 9:20 | mc | medium | characters | What did Noah plant after the flood? | A vineyard | A fig tree; An olive grove; A garden of herbs | he planted a vineyard
+Genesis 11:4 | mc | easy | history | At Babel, how high did the people want their tower to reach? | Unto heaven | To the clouds; Above the mountains; As high as the sun | a tower, whose top may reach unto heaven
+Genesis 11:26 | mc | hard | characters | Who were the three sons of Terah? | Abram, Nahor and Haran | Abram, Lot and Isaac; Shem, Ham and Japheth; Nahor, Bethuel and Laban | Terah lived seventy years, and begat Abram, Nahor, and Haran
+Genesis 12:4 | mc | medium | numbers | How old was Abram when he departed out of Haran? | 75 years old | 50 years old; 90 years old; 100 years old | Abram was seventy and five years old when he departed out of Haran
+Genesis 12:10 | mc | medium | history | Why did Abram go down into Egypt? | There was a famine in the land | He was sent by Pharaoh; He was fleeing from Lot; To buy cattle | there was a famine in the land: and Abram went down into Egypt
+Genesis 13:11 | mc | medium | characters | Which land did Lot choose when he parted from Abram? | All the plain of Jordan | The land of Canaan; The hill country of Bethel; The land of Egypt | Lot chose him all the plain of Jordan
+Genesis 15:5 | mc | easy | history | God told Abram to count what, saying "So shall thy seed be"? | The stars | The sand; The dust; The trees | tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be
+Genesis 16:15 | mc | easy | women | What was the name of the son Hagar bare to Abram? | Ishmael | Isaac; Esau; Midian | Abram called his son's name, which Hagar bare, Ishmael
+Genesis 18:12 | mc | easy | women | How did Sarah react when she heard she would have a son in her old age? | She laughed | She wept; She sang; She fainted | Sarah laughed within herself
+Genesis 23:19 | mc | hard | geography | In which cave did Abraham bury Sarah? | The cave of Machpelah | The cave of Adullam; The cave of Makkedah; The cave at Bethel | Abraham buried Sarah his wife in the cave of the field of Machpelah
+Genesis 24:67 | mc | easy | women | Whom did Isaac take to be his wife? | Rebekah | Rachel; Leah; Keturah | took Rebekah, and she became his wife
+Genesis 25:25 | mc | medium | characters | Which twin came out red, all over like an hairy garment? | Esau | Jacob; Ishmael; Reuben | the first came out red, all over like an hairy garment; and they called his name Esau
+Genesis 27:16 | mc | medium | women | What did Rebekah put on Jacob's hands so that Isaac would think he was Esau? | The skins of the kids of the goats | Leather gloves; Esau's ring; Sheep's wool | she put the skins of the kids of the goats upon his hands
+Genesis 28:19 | mc | medium | geography | What did Jacob call the place where he dreamed of the ladder? | Bethel | Peniel; Mahanaim; Shechem | he called the name of that place Beth-el
+Genesis 29:25 | mc | easy | women | Whom did Laban give to Jacob in place of Rachel? | Leah | Bilhah; Zilpah; Dinah | behold, it was Leah
+Genesis 35:18 | mc | hard | characters | What name did Rachel give her last son before she died, which Jacob changed to Benjamin? | Benoni | Benammi; Benaiah; Ben-hadad | she called his name Ben-oni: but his father called him Benjamin
+Genesis 37:9 | mc | medium | history | In Joseph's second dream, what made obeisance to him? | The sun, the moon and the eleven stars | Eleven sheaves of wheat; Seven fat kine; Twelve lions | the sun and the moon and the eleven stars made obeisance to me
+Genesis 37:24 | tf | easy | characters | True or false: When Joseph's brothers cast him into the pit, it was full of water. | False | | the pit was empty, there was no water in it
+Genesis 39:1 | mc | medium | characters | Who bought Joseph in Egypt? | Potiphar, captain of the guard | Pharaoh's butler; Pharaoh himself; The chief baker | Potiphar, an officer of Pharaoh, captain of the guard
+Genesis 40:2 | mc | medium | characters | Which two officers of Pharaoh were in prison with Joseph? | The chief butler and the chief baker | The captain and the scribe; Two magicians; The steward and the porter | the chief of the butlers, and against the chief of the bakers
+Genesis 41:26 | mc | easy | history | In Pharaoh's dream, what did the seven good kine stand for? | Seven years | Seven kings; Seven cities; Seven rivers | The seven good kine are seven years
+Genesis 42:3 | mc | medium | numbers | How many of Joseph's brethren went down to buy corn in Egypt? | Ten | Eleven; Twelve; Nine | Joseph's ten brethren went down to buy corn in Egypt
+Genesis 44:2 | mc | medium | history | What did Joseph have hidden in Benjamin's sack? | His silver cup | A golden ring; A bag of gold; A royal seal | put my cup, the silver cup, in the sack's mouth of the youngest
+Genesis 45:4 | who_said | easy | who-said-it | Who said, "I am Joseph your brother, whom ye sold into Egypt"? | Joseph | Judah; Reuben; Benjamin | I am Joseph your brother, whom ye sold into Egypt
+Genesis 47:6 | mc | medium | geography | In which land of Egypt did Pharaoh let Jacob's family dwell? | Goshen | Rameses; On; Zoan | in the land of Goshen let them dwell
+Genesis 49:10 | mc | hard | prophets | From which tribe did Jacob say "the sceptre shall not depart"? | Judah | Joseph; Levi; Benjamin | The sceptre shall not depart from Judah
+Genesis 50:20 | who_said | medium | who-said-it | Who said, "Ye thought evil against me; but God meant it unto good"? | Joseph | Jacob; Moses; David | ye thought evil against me; but God meant it unto good
+Genesis 50:26 | mc | hard | numbers | How old was Joseph when he died? | 110 years old | 120 years old; 100 years old; 147 years old | Joseph died, being an hundred and ten years old

@@ -1,0 +1,48 @@
+import type { Metadata, Viewport } from "next";
+import Link from "next/link";
+import { BottomTabs, Header } from "@/components/Nav";
+import { ProgressProvider } from "@/components/ProgressProvider";
+import { ServiceWorker } from "@/components/ServiceWorker";
+import { PREPAINT_SCRIPT } from "@/lib/settings";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: { default: "Bible Quiz Master", template: "%s | Bible Quiz Master" },
+  description: "Learn, play and compete with Bible quizzes from Genesis to Revelation. Every question is tied to a verse and checked against the King James text.",
+  manifest: "/manifest.webmanifest",
+  icons: { icon: "/icon.svg", apple: "/icon.svg" },
+};
+
+export const viewport: Viewport = { themeColor: "#14213D", width: "device-width", initialScale: 1 };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: PREPAINT_SCRIPT }} />
+      </head>
+      <body className="flex min-h-screen flex-col">
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-3 focus:py-2">
+          Skip to content
+        </a>
+        <ProgressProvider>
+          <Header />
+          <main id="main" className="mx-auto w-full max-w-5xl flex-1 px-4 pb-24 pt-6 md:pb-10">
+            {children}
+          </main>
+          <footer className="no-print mb-16 border-t border-ink/10 py-6 text-center text-sm text-ink/60 md:mb-0">
+            <p>Scripture quotations are from the King James Version (public domain in the United States).</p>
+            <p className="mt-2 space-x-4">
+              <Link href="/pricing" className="underline">Plans</Link>
+              <Link href="/privacy" className="underline">Privacy</Link>
+              <Link href="/terms" className="underline">Terms</Link>
+              <Link href="/unlock" className="underline">Enter a code</Link>
+            </p>
+          </footer>
+          <BottomTabs />
+        </ProgressProvider>
+        <ServiceWorker />
+      </body>
+    </html>
+  );
+}

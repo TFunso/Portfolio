@@ -1,0 +1,109 @@
+# Memory verses for Verse Master. One per line: reference | theme
+# The text comes from data/kjv.json at build time; the build fails if a reference does not exist.
+# The first 30 lines are the free starter set.
+
+John 3:16 | Salvation
+Genesis 1:1 | Creation
+Psalms 23:1 | Trust
+Proverbs 3:5 | Trust
+Philippians 4:13 | Strength
+Romans 3:23 | Salvation
+Romans 6:23 | Salvation
+Matthew 22:37 | Love
+John 14:6 | Jesus
+Psalms 119:105 | God's Word
+Joshua 1:9 | Courage
+Isaiah 40:31 | Strength
+Jeremiah 29:11 | Hope
+Romans 8:28 | Hope
+Ephesians 2:8 | Grace
+Psalms 46:1 | Trust
+Matthew 6:33 | Priorities
+2 Timothy 3:16 | God's Word
+Hebrews 11:1 | Faith
+1 John 1:9 | Forgiveness
+Psalms 118:24 | Joy
+John 1:1 | Jesus
+Matthew 5:16 | Witness
+Galatians 5:22 | Character
+Proverbs 22:6 | Family
+1 Thessalonians 5:17 | Prayer
+Psalms 56:3 | Courage
+John 11:35 | Jesus
+Exodus 20:12 | Family
+Psalms 150:6 | Praise
+Proverbs 3:6 | Trust
+Isaiah 41:10 | Courage
+Isaiah 53:5 | Salvation
+Isaiah 9:6 | Jesus
+Micah 6:8 | Character
+Lamentations 3:22 | Hope
+Lamentations 3:23 | Hope
+Deuteronomy 6:5 | Love
+Deuteronomy 31:6 | Courage
+Psalms 1:1 | Wisdom
+Psalms 19:14 | Prayer
+Psalms 27:1 | Courage
+Psalms 37:4 | Joy
+Psalms 51:10 | Forgiveness
+Psalms 91:1 | Trust
+Psalms 103:12 | Forgiveness
+Psalms 121:1 | Trust
+Psalms 121:2 | Trust
+Psalms 139:14 | Identity
+Proverbs 1:7 | Wisdom
+Proverbs 15:1 | Character
+Proverbs 16:3 | Work
+Proverbs 17:17 | Friendship
+Ecclesiastes 3:1 | Wisdom
+Matthew 4:4 | God's Word
+Matthew 5:9 | Character
+Matthew 6:34 | Trust
+Matthew 7:7 | Prayer
+Matthew 11:28 | Rest
+Matthew 19:26 | Faith
+Matthew 28:19 | Witness
+Matthew 28:20 | Witness
+Mark 10:27 | Faith
+Mark 16:15 | Witness
+Luke 1:37 | Faith
+Luke 6:31 | Love
+John 8:12 | Jesus
+John 10:10 | Jesus
+John 10:11 | Jesus
+John 13:34 | Love
+John 14:27 | Peace
+John 15:13 | Love
+John 16:33 | Peace
+Acts 1:8 | Witness
+Acts 16:31 | Salvation
+Romans 5:8 | Love
+Romans 8:38 | Love
+Romans 10:9 | Salvation
+Romans 12:2 | Character
+Romans 12:12 | Prayer
+1 Corinthians 10:13 | Strength
+1 Corinthians 13:4 | Love
+1 Corinthians 13:13 | Love
+1 Corinthians 16:14 | Love
+2 Corinthians 5:7 | Faith
+2 Corinthians 5:17 | Identity
+2 Corinthians 12:9 | Grace
+Galatians 2:20 | Identity
+Galatians 6:9 | Work
+Ephesians 4:32 | Forgiveness
+Ephesians 6:1 | Family
+Philippians 4:6 | Prayer
+Philippians 4:7 | Peace
+Colossians 3:23 | Work
+1 Timothy 4:12 | Witness
+2 Timothy 1:7 | Courage
+Hebrews 4:12 | God's Word
+Hebrews 13:8 | Jesus
+James 1:5 | Wisdom
+James 1:22 | Character
+1 Peter 5:7 | Trust
+1 John 4:8 | Love
+1 John 4:19 | Love
+Revelation 3:20 | Jesus
+Revelation 21:4 | Hope

@@ -1,0 +1,36 @@
+import type { Metadata } from "next";
+import { CONTACT_EMAIL } from "@/lib/contact";
+
+export const metadata: Metadata = { title: "Privacy" };
+
+export default function Privacy() {
+  return (
+    <article className="mx-auto max-w-2xl space-y-5">
+      <h1 className="text-3xl font-bold">Privacy</h1>
+      <p className="muted">Plain-language summary of what Bible Quiz Master keeps, and why. Last updated December 2026.</p>
+
+      <h2 className="text-xl font-bold">Without an account</h2>
+      <p>Your progress, streak, badges and settings are stored in your browser on this device. We don&apos;t receive them. If you unlock Premium with a code, a cookie on this device remembers it.</p>
+      <p>To find questions that may be wrong, the site counts how often each question is answered correctly. Only the question and right or wrong are sent: no name, no account and no device id. If you report a problem with a question, we keep what you write.</p>
+
+      <h2 className="text-xl font-bold">With an account</h2>
+      <p>We keep your email address (to sign you in), your progress (so it works on every device), and any purchases or codes linked to you. Team members who review questions also have their name saved with each decision.</p>
+      <p>You can delete your account at any time from the Account page. That erases your saved progress. Purchase records stay for accounting but are no longer linked to you.</p>
+
+      <h2 className="text-xl font-bold">Competitions and class quizzes</h2>
+      <p>Players type a name to join. Names and answers in live competitions are deleted about a week after the game. Class quiz results are deleted 90 days after the quiz is created. Use first names or nicknames.</p>
+
+      <h2 className="text-xl font-bold">Children</h2>
+      <p>Children can play without an account; nothing about them is sent to us. Accounts are for people aged 13 and over. A parent or teacher can create one and supervise. If you believe a child under 13 has made an account, contact us and we&apos;ll delete it.</p>
+
+      <h2 className="text-xl font-bold">Payments</h2>
+      <p>Payments are handled by Stripe. Your card details go to Stripe, never to us. We receive the email used, what was bought and the amount.</p>
+
+      <h2 className="text-xl font-bold">Who else processes data</h2>
+      <p>Vercel hosts the website (and keeps standard server logs, such as IP addresses, for security). Supabase hosts the database and sends sign-in emails. Stripe processes payments. There are no ads, no advertising trackers and no analytics cookies.</p>
+
+      <h2 className="text-xl font-bold">Contact</h2>
+      <p>{CONTACT_EMAIL ? <>Questions or requests: <a className="underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</> : "Use the contact details on the site or your receipt."}</p>
+    </article>
+  );
+}

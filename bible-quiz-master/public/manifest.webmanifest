@@ -1,0 +1,10 @@
+{
+  "name": "Bible Quiz Master",
+  "short_name": "Bible Quiz",
+  "description": "Learn the Bible. Test your knowledge.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF7EE",
+  "theme_color": "#14213D",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

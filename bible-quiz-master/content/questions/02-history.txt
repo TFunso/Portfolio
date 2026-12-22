@@ -1,0 +1,63 @@
+# Bible Quiz Master question source: Joshua to Job
+# reference | type | difficulty | category | question | answer | options | evidence
+
+Joshua 2:1 | mc | easy | women | In whose house did the two spies lodge at Jericho? | Rahab's | Deborah's; Jael's; Delilah's | came into an harlot's house, named Rahab
+Joshua 2:18 | mc | medium | history | What was Rahab told to bind in her window? | A line of scarlet thread | A white cloth; A rope of gold; A branch of olive | thou shalt bind this line of scarlet thread in the window
+Joshua 6:15 | mc | easy | numbers | How many times did Israel compass Jericho on the seventh day? | Seven times | Once; Three times; Twelve times | compassed the city after the same manner seven times
+Joshua 6:20 | mc | easy | miracles | What happened to the wall of Jericho when the people shouted? | It fell down flat | It caught fire; It split in two; It sank into the ground | the wall fell down flat
+Joshua 10:13 | tf | medium | miracles | True or false: In Joshua's battle the sun stood still in the midst of heaven. | True | | So the sun stood still in the midst of heaven
+Joshua 24:15 | who_said | easy | who-said-it | Who said, "As for me and my house, we will serve the LORD"? | Joshua | Moses; Caleb; Samuel | as for me and my house, we will serve the LORD
+Judges 4:4 | mc | easy | women | Which prophetess judged Israel at that time? | Deborah | Miriam; Huldah; Hannah | Deborah, a prophetess, the wife of Lapidoth, she judged Israel
+Judges 4:21 | mc | medium | women | Who killed Sisera with a nail of the tent? | Jael | Deborah; Rahab; Delilah | Jael Heber's wife took a nail of the tent
+Judges 6:37 | mc | easy | characters | What did Gideon put on the floor as a sign from God? | A fleece of wool | A bowl of water; His sword; A lamb | I will put a fleece of wool in the floor
+Judges 7:7 | mc | medium | numbers | By how many men that lapped the water did the LORD say He would save Israel through Gideon? | 300 | 3,000; 10,000; 32,000 | By the three hundred men that lapped will I save you
+Judges 14:6 | mc | easy | characters | Which judge tore apart a young lion with his bare hands? | Samson | Gideon; Ehud; Jephthah | he rent him as he would have rent a kid
+Judges 15:15 | mc | medium | characters | With what did Samson slay a thousand men? | A new jawbone of an ass | A sword of iron; A tent peg; An ox goad | found a new jawbone of an ass; slew a thousand men therewith
+Judges 16:19 | mc | medium | numbers | How many locks of Samson's head were shaved off? | Seven | Three; Five; Twelve | shave off the seven locks of his head
+Ruth 1:4 | mc | medium | women | Who were the two Moabite women that married the sons of Naomi? | Orpah and Ruth | Leah and Rachel; Mary and Martha; Peninnah and Hannah | the name of the one was Orpah, and the name of the other Ruth
+Ruth 1:16 | who_said | easy | who-said-it | Who said, "Whither thou goest, I will go... thy people shall be my people, and thy God my God"? | Ruth | Naomi; Orpah; Esther | whither thou goest, I will go; thy people shall be my people, and thy God my God
+Ruth 4:13 | mc | easy | characters | Whom did Ruth marry? | Boaz | Obed; Elimelech; Jesse | So Boaz took Ruth, and she was his wife
+Ruth 4:17 | mc | hard | characters | According to Ruth 4, Obed was the father of whom? | Jesse | David; Boaz; Samuel | he is the father of Jesse, the father of David
+1 Samuel 1:20 | mc | easy | women | Who was the mother of the prophet Samuel? | Hannah | Peninnah; Naomi; Deborah | she bare a son, and called his name Samuel
+1 Samuel 3:10 | who_said | medium | who-said-it | Who said, "Speak; for thy servant heareth"? | Samuel | Eli; David; Isaiah | Speak; for thy servant heareth
+1 Samuel 9:2 | mc | medium | kings | Which future king was "higher than any of the people" from his shoulders and upward? | Saul | David; Absalom; Solomon | from his shoulders and upward he was higher than any of the people
+1 Samuel 10:1 | mc | easy | kings | Who anointed Saul to be captain over the LORD's inheritance? | Samuel | Nathan; Eli; Gad | Samuel took a vial of oil, and poured it upon his head
+1 Samuel 16:13 | mc | easy | kings | Who anointed David in the midst of his brethren? | Samuel | Nathan; Saul; Jonathan | Samuel took the horn of oil, and anointed him in the midst of his brethren
+1 Samuel 17:4 | mc | easy | characters | Goliath, the Philistine champion, was from which city? | Gath | Gaza; Ashdod; Ekron | Goliath, of Gath
+1 Samuel 17:40 | mc | easy | numbers | How many smooth stones did David choose out of the brook? | Five | One; Three; Seven | chose him five smooth stones out of the brook
+1 Samuel 17:49 | mc | easy | history | Where did David's stone strike Goliath? | In his forehead | In his heart; In his eye; In his throat | the stone sunk into his forehead
+1 Samuel 18:1 | mc | easy | characters | Whose soul was "knit with the soul of David"? | Jonathan's | Saul's; Michal's; Samuel's | the soul of Jonathan was knit with the soul of David
+1 Samuel 28:7 | mc | hard | geography | Where did Saul go to consult a woman that had a familiar spirit? | Endor | Ramah; Gilgal; Bethel | there is a woman that hath a familiar spirit at Endor
+1 Samuel 31:4 | tf | medium | kings | True or false: King Saul died when he took a sword and fell upon it. | True | | Saul took a sword, and fell upon it
+2 Samuel 5:4 | mc | medium | kings | How many years did David reign? | Forty years | Twenty years; Thirty years; Fifty years | David was thirty years old when he began to reign, and he reigned forty years
+2 Samuel 11:3 | mc | easy | women | Bathsheba was the wife of which man? | Uriah the Hittite | Joab; Nathan; Ahithophel | the daughter of Eliam, the wife of Uriah the Hittite
+2 Samuel 12:7 | who_said | medium | who-said-it | Which prophet said to David, "Thou art the man"? | Nathan | Gad; Samuel; Elijah | Nathan said to David, Thou art the man
+2 Samuel 18:9 | mc | medium | characters | Which son of David was caught by his head in an oak? | Absalom | Amnon; Adonijah; Solomon | his head caught hold of the oak
+1 Kings 3:9 | mc | easy | kings | What did Solomon ask God to give him? | An understanding heart | Long life; Riches; Victory over his enemies | Give therefore thy servant an understanding heart
+1 Kings 3:25 | who_said | medium | who-said-it | Who said, "Divide the living child in two, and give half to the one, and half to the other"? | King Solomon | King David; Nathan; King Saul | Divide the living child in two
+1 Kings 6:38 | mc | hard | numbers | How many years did Solomon take to build the house of the LORD? | Seven years | Three years; Twelve years; Twenty years | So was he seven years in building it
+1 Kings 10:1 | mc | easy | women | Which queen came to prove Solomon with hard questions? | The queen of Sheba | Queen Jezebel; Queen Esther; Queen Vashti | when the queen of Sheba heard of the fame of Solomon
+1 Kings 11:3 | mc | hard | numbers | How many wives, princesses, did Solomon have? | 700 | 300; 1,000; 70 | he had seven hundred wives, princesses, and three hundred concubines
+1 Kings 12:28 | mc | medium | kings | What did King Jeroboam make so the people would not go up to Jerusalem? | Two calves of gold | A brasen serpent; A temple of cedar; Two pillars of brass | made two calves of gold
+1 Kings 16:31 | mc | medium | women | Which woman, daughter of Ethbaal king of the Zidonians, did Ahab marry? | Jezebel | Athaliah; Michal; Maachah | he took to wife Jezebel the daughter of Ethbaal king of the Zidonians
+1 Kings 17:6 | mc | easy | miracles | What birds brought Elijah bread and flesh by the brook Cherith? | Ravens | Doves; Eagles; Sparrows | the ravens brought him bread and flesh in the morning
+1 Kings 17:9 | mc | hard | geography | In which town did a widow woman sustain Elijah? | Zarephath | Shiloh; Shunem; Jericho | get thee to Zarephath
+1 Kings 18:19 | mc | hard | numbers | How many prophets of Baal did Elijah call to mount Carmel? | 450 | 400; 300; 850 | the prophets of Baal four hundred and fifty
+1 Kings 18:38 | mc | easy | miracles | What consumed Elijah's sacrifice on mount Carmel? | The fire of the LORD | A bolt of lightning from the prophets of Baal; The heat of the sun; An angel's sword | Then the fire of the LORD fell, and consumed the burnt sacrifice
+1 Kings 19:12 | mc | medium | prophets | After the wind, the earthquake and the fire, how did the LORD come to Elijah? | A still small voice | A great trumpet; A whirlwind; A bright cloud | after the fire a still small voice
+1 Kings 21:1 | mc | medium | kings | Whose vineyard did King Ahab desire? | Naboth's | Obadiah's; Micaiah's; Elisha's | Naboth the Jezreelite had a vineyard
+2 Kings 2:9 | mc | easy | prophets | What did Elisha ask of Elijah before Elijah was taken up? | A double portion of his spirit | His mantle and his staff; A long life; The house of his master | let a double portion of thy spirit be upon me
+2 Kings 2:11 | mc | easy | prophets | How did Elijah go up into heaven? | By a whirlwind | On a cloud; Up a ladder; On a white horse | Elijah went up by a whirlwind into heaven
+2 Kings 5:14 | mc | easy | miracles | How many times did Naaman dip himself in the Jordan to be healed? | Seven times | Three times; Once; Ten times | dipped himself seven times in Jordan
+2 Kings 6:6 | mc | medium | miracles | Which prophet made a lost axe head swim? | Elisha | Elijah; Isaiah; Samuel | the iron did swim
+2 Kings 20:6 | mc | medium | kings | How many years did God add to King Hezekiah's life? | Fifteen years | Ten years; Seven years; Twenty years | I will add unto thy days fifteen years
+2 Kings 22:1 | mc | hard | kings | How old was Josiah when he began to reign? | Eight years old | Twelve years old; Seven years old; Sixteen years old | Josiah was eight years old when he began to reign
+Ezra 1:1 | mc | medium | kings | Which king of Persia made a proclamation for the house of the LORD to be built in Jerusalem? | Cyrus | Darius; Artaxerxes; Nebuchadnezzar | the LORD stirred up the spirit of Cyrus king of Persia
+Nehemiah 1:11 | mc | medium | characters | What was Nehemiah's job in the king's palace? | Cupbearer | Baker; Scribe; Captain of the guard | For I was the king's cupbearer
+Nehemiah 6:15 | mc | hard | numbers | In how many days was the wall of Jerusalem finished under Nehemiah? | 52 days | 40 days; 70 days; 100 days | So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days
+Esther 2:7 | mc | medium | women | What was Esther's other name? | Hadassah | Vashti; Zeresh; Abigail | Hadassah, that is, Esther
+Esther 4:14 | who_said | medium | who-said-it | Who said, "Who knoweth whether thou art come to the kingdom for such a time as this?" | Mordecai | Esther; King Ahasuerus; Haman | who knoweth whether thou art come to the kingdom for such a time as this
+Esther 7:10 | mc | medium | characters | Who was hanged on the gallows that he had prepared for Mordecai? | Haman | Hegai; Bigthan; Memucan | So they hanged Haman on the gallows that he had prepared for Mordecai
+Job 1:1 | mc | medium | geography | In which land did Job live? | The land of Uz | The land of Moab; The land of Goshen; The land of Edom | There was a man in the land of Uz, whose name was Job
+Job 1:21 | who_said | medium | who-said-it | Who said, "The LORD gave, and the LORD hath taken away; blessed be the name of the LORD"? | Job | David; Eli; Naomi | the LORD gave, and the LORD hath taken away; blessed be the name of the LORD
+Job 42:10 | mc | medium | history | At the end of his trials, how much did the LORD give Job compared with what he had before? | Twice as much | The same as before; Three times as much; Ten times as much | the LORD gave Job twice as much as he had before

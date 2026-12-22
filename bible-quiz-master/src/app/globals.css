@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens as RGB triplets. Light is the default; .dark swaps them; print always uses light. */
+:root {
+  color-scheme: light;
+  --canvas: 250 248 242;
+  --surface: 255 255 255;
+  --ink: 20 33 61;
+  --brand: 20 33 61;
+  --on-brand: 250 248 242;
+  --primary: 20 33 61;
+  --on-primary: 250 248 242;
+  --gold: 212 166 71;
+  --gold-ink: 138 102 20;
+  --gold-soft: 251 244 220;
+  --royal: 96 70 184;
+  --royal-ink: 96 70 184;
+  --royal-soft: 238 234 251;
+  --ok: 36 122 87;
+  --ok-soft: 228 243 236;
+  --bad: 185 71 71;
+  --bad-soft: 250 232 232;
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: 11 18 34;
+  --surface: 21 31 54;
+  --ink: 236 231 218;
+  --brand: 24 38 74;
+  --on-brand: 250 248 242;
+  --primary: 212 166 71;
+  --on-primary: 20 33 61;
+  --gold: 212 166 71;
+  --gold-ink: 227 189 106;
+  --gold-soft: 52 43 20;
+  --royal: 110 88 214;
+  --royal-ink: 184 170 247;
+  --royal-soft: 38 32 72;
+  --ok: 92 193 149;
+  --ok-soft: 18 52 40;
+  --bad: 240 138 138;
+  --bad-soft: 64 26 26;
+}
+
+/* Large text: everything is sized in rem, so this scales the whole interface. */
+html[data-text="large"] { font-size: 118.75%; }
+
+html[data-motion="reduce"] *,
+html[data-motion="reduce"] *::before,
+html[data-motion="reduce"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-motion="full"]) *,
+  html:not([data-motion="full"]) *::before,
+  html:not([data-motion="full"]) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body { @apply bg-canvas text-ink antialiased; }
+h1, h2, h3 { @apply font-serif; }
+
+@layer components {
+  .btn { @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-canvas disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-primary text-on-primary hover:brightness-110; }
+  .btn-gold { @apply btn bg-gold text-[#14213D] hover:brightness-105; }
+  .btn-royal { @apply btn bg-royal text-white hover:brightness-110; }
+  .btn-ghost { @apply btn border border-ink/20 bg-surface text-ink hover:border-ink/50; }
+  .btn-sm { @apply min-h-[36px] px-3 py-1.5 text-sm; }
+  .card { @apply rounded-2xl border border-ink/10 bg-surface p-6 shadow-sm; }
+  .chip { @apply min-h-[36px] rounded-full border px-3 py-1.5 text-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-gold; }
+  .chip-on { @apply chip border-primary bg-primary text-on-primary; }
+  .chip-off { @apply chip border-ink/20 bg-surface text-ink hover:border-ink/50; }
+  .label { @apply mb-2 block text-sm font-semibold uppercase tracking-wide text-ink/70; }
+  .field { @apply w-full rounded-xl border border-ink/20 bg-surface px-3 py-2.5 text-ink placeholder:text-ink/40; }
+  .verse { @apply rounded-lg border-l-4 border-gold bg-gold-soft p-4 font-serif italic; }
+  .muted { @apply text-ink/70; }
+  .notice { @apply rounded-xl bg-gold-soft px-4 py-3 text-sm; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.18em]; }
+}
+
+@media print {
+  :root, .dark {
+    color-scheme: light;
+    --canvas: 255 255 255; --surface: 255 255 255; --ink: 20 33 61; --brand: 20 33 61; --on-brand: 250 248 242;
+    --primary: 20 33 61; --on-primary: 250 248 242; --gold-ink: 138 102 20; --gold-soft: 251 244 220;
+    --royal: 96 70 184; --royal-ink: 96 70 184; --royal-soft: 238 234 251;
+    --ok: 36 122 87; --ok-soft: 228 243 236; --bad: 185 71 71; --bad-soft: 250 232 232;
+  }
+  .no-print { display: none !important; }
+  body { background: white; }
+  .page-break { break-before: page; }
+  .card { box-shadow: none; }
+}

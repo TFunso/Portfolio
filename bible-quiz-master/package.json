@@ -1,0 +1,43 @@
+{
+  "name": "bible-quiz-master",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bible Quiz Master - one verified Bible question bank powering a quiz app, a quiz generator and a PDF ebook.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run bank:build && next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "bank:build": "tsx scripts/build-bank.ts && tsx scripts/build-verses.ts",
+    "bank:review": "tsx scripts/review.ts",
+    "bank:pull-reviews": "tsx scripts/pull-reviews.ts",
+    "bank:export-csv": "tsx scripts/export-csv.ts",
+    "bank:import-csv": "tsx scripts/import-csv.ts",
+    "pdf": "tsx scripts/build-pdf.ts",
+    "codes": "tsx scripts/generate-codes.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.121.0",
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "server-only": "^0.0.1",
+    "stripe": "^23.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "autoprefixer": "^10.7.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "playwright": "^1.63.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

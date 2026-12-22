@@ -1,0 +1,112 @@
+# Bible Quiz Master question source: mixed set (more true/false, who said it, which book, and hard Gospel questions)
+# reference | type | difficulty | category | question | answer | options | evidence
+
+# Kings and kingdoms
+1 Samuel 3:4 | tf | easy | characters | True or false: When the LORD first called Samuel, Samuel answered, "Here am I." | True | | That the LORD called Samuel: and he answered, Here am I
+1 Samuel 8:4-5 | who_said | medium | who-said-it | Who said to Samuel, "Now make us a king to judge us like all the nations"? | The elders of Israel | Saul; The Philistines; Eli's sons | all the elders of Israel gathered themselves together; make us a king to judge us like all the nations
+1 Samuel 15:22 | mc | medium | verses | According to Samuel, what is better than sacrifice? | To obey | To fast; To give alms; To sing praise | to obey is better than sacrifice
+1 Samuel 16:7 | mc | easy | verses | When choosing David, what did the LORD say He looks on? | The heart | The outward appearance; The height of a man; The strength of the arm | the LORD looketh on the heart
+1 Samuel 16:23 | mc | easy | characters | What did David play to refresh Saul when the evil spirit troubled him? | An harp | A trumpet; A flute; A cymbal | David took an harp, and played with his hand
+1 Samuel 17:45 | who_said | easy | who-said-it | Who said, "I come to thee in the name of the LORD of hosts"? | David | Saul; Jonathan; Samuel | I come to thee in the name of the LORD of hosts
+1 Samuel 24:4 | mc | medium | kings | What did David secretly cut from Saul in the cave? | The skirt of Saul's robe | A lock of his hair; His spear; His crown | cut off the skirt of Saul's robe privily
+2 Samuel 6:14 | mc | easy | kings | What did David do before the LORD with all his might as the ark was brought up? | He danced | He wept; He fasted; He slept | David danced before the LORD with all his might
+2 Samuel 7:13 | mc | medium | kings | What did God say David's son would build for His name? | An house | A city; A wall; An altar of gold | He shall build an house for my name
+1 Kings 1:39 | mc | medium | kings | Which priest anointed Solomon king? | Zadok | Abiathar; Nathan; Eli | Zadok the priest took an horn of oil out of the tabernacle, and anointed Solomon
+1 Kings 4:32 | mc | hard | numbers | How many proverbs did Solomon speak? | Three thousand | One thousand; Five hundred; Ten thousand | he spake three thousand proverbs
+1 Kings 12:16 | tf | hard | kings | True or false: After Rehoboam's harsh answer, all the tribes of Israel stayed loyal to the house of David. | False | | What portion have we in David
+1 Kings 17:16 | mc | easy | miracles | What did not fail for the widow of Zarephath while Elijah stayed with her? | The barrel of meal and the cruse of oil | The well of water and the fig tree; The bread and the wine; The flock and the herd | the barrel of meal wasted not, neither did the cruse of oil fail
+1 Kings 18:21 | who_said | medium | who-said-it | Who said, "How long halt ye between two opinions?" | Elijah | Elisha; Ahab; Obadiah | How long halt ye between two opinions
+1 Kings 19:4 | mc | medium | prophets | Under what kind of tree did Elijah sit and request that he might die? | A juniper tree | An oak; A sycomore tree; A palm tree | came and sat down under a juniper tree
+2 Kings 2:23 | mc | medium | prophets | What did the little children call out to mock Elisha? | Go up, thou bald head | Go home, old man; Where is thy master; Prophet of Baal | Go up, thou bald head
+2 Kings 5:1 | mc | easy | characters | Naaman, captain of the host of the king of Syria, had which disease? | Leprosy | Blindness; The palsy; A fever | he was a leper
+2 Kings 11:21 | mc | hard | kings | How old was Jehoash when he began to reign? | Seven years old | Twelve years old; Eight years old; Sixteen years old | Seven years old was Jehoash when he began to reign
+2 Kings 25:9 | mc | medium | history | What did Nebuzaradan burn in Jerusalem? | The house of the LORD and the king's house | Only the city gates; The ships of Tarshish; The tents of the Levites | he burnt the house of the LORD, and the king's house
+Nehemiah 8:1 | mc | medium | characters | Which scribe brought the book of the law of Moses before the people at the water gate? | Ezra | Nehemiah; Baruch; Shaphan | they spake unto Ezra the scribe to bring the book of the law of Moses
+Esther 3:6 | mc | medium | history | Whom did Haman seek to destroy throughout the kingdom of Ahasuerus? | All the Jews | All the Persians; The king's servants; The priests of Babylon | Haman sought to destroy all the Jews
+Esther 5:2 | mc | easy | women | What did King Ahasuerus hold out to Esther when she came to him uncalled? | The golden sceptre | His signet ring; A silver cup; A royal crown | the king held out to Esther the golden sceptre
+
+# Poetry and prophets
+Job 2:7 | mc | medium | characters | With what did Satan smite Job from the sole of his foot unto his crown? | Sore boils | Blindness; Leprosy; Fever | smote Job with sore boils from the sole of his foot unto his crown
+Job 38:1-4 | who_said | hard | who-said-it | Who asked, "Where wast thou when I laid the foundations of the earth?" | The LORD | Elihu; Eliphaz; Job | Then the LORD answered Job; Where wast thou when I laid the foundations of the earth
+Psalms 19:1 | which_book | easy | books | In which book is it written, "The heavens declare the glory of God"? | Psalms | Job; Isaiah; Genesis | The heavens declare the glory of God
+Psalms 51:10 | fib | medium | verses | Create in me a clean ____, O God; and renew a right spirit within me. | heart | | Create in me a clean heart, O God
+Psalms 90:10 | mc | hard | numbers | According to Psalm 90, what are the days of our years? | Threescore years and ten | An hundred years; Forty years; Fifty years and five | The days of our years are threescore years and ten
+Psalms 118:24 | fib | easy | verses | This is the ____ which the LORD hath made; we will rejoice and be glad in it. | day | | This is the day which the LORD hath made
+Proverbs 16:18 | mc | medium | verses | According to Proverbs, what goeth before destruction? | Pride | Anger; Sloth; Folly | Pride goeth before destruction
+Proverbs 31:10 | which_book | medium | books | In which book is it asked, "Who can find a virtuous woman? for her price is far above rubies"? | Proverbs | Ruth; Song of Solomon; Ecclesiastes | Who can find a virtuous woman
+Ecclesiastes 12:1 | fib | hard | verses | Remember now thy ____ in the days of thy youth. | Creator | | Remember now thy Creator in the days of thy youth
+Isaiah 1:18 | mc | medium | prophets | In Isaiah 1:18, though your sins be as scarlet, they shall be as white as what? | Snow | Wool; Milk; Linen | they shall be as white as snow
+Isaiah 6:6 | mc | hard | prophets | What did the seraphim lay upon Isaiah's mouth? | A live coal from off the altar | A drop of oil; A scroll; A golden key | having a live coal in his hand, which he had taken with the tongs from off the altar
+Isaiah 11:6 | mc | medium | prophets | In Isaiah's vision of peace, with whom shall the wolf dwell? | The lamb | The lion; The kid; The bear | The wolf also shall dwell with the lamb
+Jeremiah 29:11 | which_book | medium | books | In which book is it written, "For I know the thoughts that I think toward you, saith the LORD"? | Jeremiah | Isaiah; Ezekiel; Psalms | I know the thoughts that I think toward you
+Ezekiel 1:1 | mc | hard | geography | By which river was Ezekiel among the captives when the heavens were opened? | The river of Chebar | The river Euphrates; The river Jordan; The river Nile | by the river of Chebar
+Daniel 2:31 | mc | medium | prophets | What did Nebuchadnezzar see in his dream that Daniel interpreted in chapter 2? | A great image | A tall tree; Four beasts; A golden ram | behold a great image
+Daniel 6:16 | tf | easy | characters | True or false: King Darius was the one who commanded that Daniel be cast into the den of lions. | True | | Then the king commanded, and they brought Daniel, and cast him into the den of lions
+Jonah 3:5 | mc | medium | history | How did the people of Nineveh respond to Jonah's preaching? | They believed God and proclaimed a fast | They cast Jonah out; They built a tower; They went to war | the people of Nineveh believed God, and proclaimed a fast
+Micah 6:8 | mc | medium | verses | According to Micah 6:8, what doth the LORD require of thee? | To do justly, to love mercy, and to walk humbly with thy God | To offer thousands of rams; To build a great temple; To keep every feast | to do justly, and to love mercy, and to walk humbly with thy God
+Malachi 4:5 | mc | hard | prophets | Which prophet did Malachi say God would send before the great and dreadful day of the LORD? | Elijah | Moses; Isaiah; Samuel | I will send you Elijah the prophet
+
+# Gospels
+Matthew 1:20 | tf | easy | life-of-jesus | True or false: An angel of the Lord spoke to Joseph in a dream about taking Mary as his wife. | True | | the angel of the Lord appeared unto him in a dream
+Matthew 2:16 | mc | medium | life-of-jesus | Which king slew all the children in Bethlehem two years old and under? | Herod | Pilate; Archelaus; Caesar Augustus | Herod, when he saw that he was mocked of the wise men
+Matthew 4:18 | mc | easy | life-of-jesus | What were Peter and Andrew doing when Jesus called them? | Casting a net into the sea | Collecting taxes; Mending tents; Sitting under a fig tree | casting a net into the sea: for they were fishers
+Matthew 5:9 | fib | easy | verses | Blessed are the ____: for they shall be called the children of God. | peacemakers | | Blessed are the peacemakers
+Matthew 6:24 | mc | medium | verses | According to Jesus, no man can serve two masters. Ye cannot serve God and what? | Mammon | Caesar; Man; The world | Ye cannot serve God and mammon
+Matthew 7:7 | mc | easy | verses | Complete the saying: "Ask, and it shall be given you; seek, and ye shall find; ..." | Knock, and it shall be opened unto you | Wait, and it shall come to you; Pray, and ye shall receive; Give, and it shall be given | knock, and it shall be opened unto you
+Matthew 8:26 | mc | easy | miracles | What did Jesus rebuke so that there was a great calm? | The winds and the sea | The devils; The fig tree; The fever | rebuked the winds and the sea; and there was a great calm
+Matthew 10:2 | mc | hard | early-church | Which apostle is named first in the list of the twelve in Matthew 10? | Simon, who is called Peter | John the son of Zebedee; Andrew; Matthew the publican | The first, Simon, who is called Peter
+Matthew 18:22 | mc | medium | numbers | How many times did Jesus tell Peter to forgive his brother? | Seventy times seven | Seven times; Seventy times; Twelve times | Until seventy times seven
+Matthew 21:12 | mc | medium | life-of-jesus | Whose tables did Jesus overthrow in the temple? | The moneychangers | The priests; The Pharisees; The scribes | overthrew the tables of the moneychangers
+Matthew 25:15 | mc | medium | parables | In the parable of the talents, how many talents were given to the first servant? | Five | Ten; Two; One | unto one he gave five talents
+Matthew 26:34 | mc | easy | death-resurrection | Jesus told Peter he would deny Him three times before what happened? | The cock crowed | The sun rose; The trumpet sounded; The temple veil tore | before the cock crow, thou shalt deny me thrice
+Matthew 27:24 | mc | medium | death-resurrection | What did Pilate do before the multitude to show he was innocent of the blood of Jesus? | He washed his hands | He tore his robe; He sat in sackcloth; He broke his staff | took water, and washed his hands before the multitude
+Matthew 28:2 | mc | medium | death-resurrection | Who rolled back the stone from the door of the sepulchre and sat upon it? | The angel of the Lord | Peter and John; Joseph of Arimathaea; The Roman soldiers | the angel of the Lord descended from heaven, and came and rolled back the stone
+Mark 1:6 | tf | easy | characters | True or false: John the Baptist was clothed with camel's hair. | True | | John was clothed with camel's hair
+Mark 4:39 | who_said | easy | who-said-it | Who said, "Peace, be still"? | Jesus | Peter; John the Baptist; Paul | Peace, be still
+Mark 6:3 | mc | medium | life-of-jesus | What trade is Jesus called in Mark 6:3? | The carpenter | The fisherman; The shepherd; The tentmaker | Is not this the carpenter
+Mark 10:14 | who_said | easy | who-said-it | Who said, "Suffer the little children to come unto me, and forbid them not"? | Jesus | Peter; Moses; Paul | Suffer the little children to come unto me
+Mark 14:32 | mc | easy | death-resurrection | To which place did Jesus go to pray before He was betrayed? | Gethsemane | Bethany; Golgotha; The Mount of Olives' summit | a place which was named Gethsemane
+Mark 16:9 | mc | medium | death-resurrection | According to Mark 16:9, to whom did the risen Jesus appear first? | Mary Magdalene | Peter; His mother Mary; Thomas | he appeared first to Mary Magdalene
+Luke 1:63 | mc | hard | characters | What did Zacharias write on a writing table about his son's name? | His name is John | His name is Zacharias; His name is Elias; His name is Jesus | wrote, saying, His name is John
+Luke 2:8 | mc | easy | life-of-jesus | Who were keeping watch over their flock by night when the angel announced the birth of Jesus? | Shepherds | Wise men; Priests; Soldiers | shepherds abiding in the field, keeping watch over their flock by night
+Luke 2:25 | mc | hard | characters | Which just and devout man in Jerusalem took the child Jesus up in his arms in the temple? | Simeon | Zacharias; Joseph of Arimathaea; Nicodemus | whose name was Simeon
+Luke 5:6 | mc | medium | miracles | What happened when Simon let down the net at Jesus' word after toiling all night? | They caught so many fish that the net brake | They caught nothing again; They caught one fish with a coin; The boat sank at once | they inclosed a great multitude of fishes: and their net brake
+Luke 7:38 | mc | hard | women | With what did the woman who was a sinner wipe Jesus' feet? | The hairs of her head | A linen towel; Her veil; A cloth of purple | did wipe them with the hairs of her head
+Luke 10:30 | mc | medium | parables | In the parable of the good Samaritan, the man was going from Jerusalem to which city? | Jericho | Samaria; Bethlehem; Capernaum | A certain man went down from Jerusalem to Jericho
+Luke 15:20 | mc | easy | parables | What did the father do when he saw the prodigal son a great way off? | He ran, fell on his neck, and kissed him | He sent a servant to turn him away; He waited for him to beg; He closed the door | ran, and fell on his neck, and kissed him
+Luke 16:20 | mc | hard | parables | What was the name of the beggar laid at the rich man's gate? | Lazarus | Bartimaeus; Zacchaeus; Malchus | a certain beggar named Lazarus
+Luke 18:10 | mc | medium | parables | In Jesus' parable, which two men went up into the temple to pray? | A Pharisee and a publican | A priest and a Levite; A king and a servant; A fisherman and a tax collector's son | the one a Pharisee, and the other a publican
+Luke 23:43 | who_said | medium | who-said-it | Who said, "To day shalt thou be with me in paradise"? | Jesus | Peter; Paul; The thief on the cross | To day shalt thou be with me in paradise
+John 1:41 | mc | medium | early-church | Who first found his own brother Simon and told him, "We have found the Messias"? | Andrew | Philip; John; Nathanael | He first findeth his own brother Simon
+John 3:3 | mc | medium | life-of-jesus | Jesus told Nicodemus that except a man be what, he cannot see the kingdom of God? | Born again | Baptized in Jordan; Circumcised; Without sin | Except a man be born again, he cannot see the kingdom of God
+John 4:10 | mc | medium | life-of-jesus | What did Jesus offer the woman of Samaria at the well? | Living water | Bread from heaven; New wine; Golden oil | he would have given thee living water
+John 6:35 | fib | easy | verses | And Jesus said unto them, I am the ____ of life. | bread | | I am the bread of life
+John 9:7 | mc | medium | miracles | In which pool did Jesus tell the man born blind to wash? | The pool of Siloam | The pool of Bethesda; The river Jordan; The sea of Galilee | Go, wash in the pool of Siloam
+John 11:25 | who_said | easy | who-said-it | Who said, "I am the resurrection, and the life"? | Jesus | Lazarus; Martha; Paul | I am the resurrection, and the life
+John 12:3 | mc | medium | women | With what did Mary anoint the feet of Jesus at Bethany? | A pound of ointment of spikenard | Olive oil and wine; Myrrh and aloes; Water from the well | a pound of ointment of spikenard, very costly
+John 15:5 | mc | easy | verses | In John 15:5, Jesus says, "I am the vine," and calls His disciples what? | The branches | The fruit; The roots; The husbandmen | I am the vine, ye are the branches
+John 19:19 | mc | medium | death-resurrection | What title did Pilate write and put on the cross? | Jesus of Nazareth the King of the Jews | The Son of God; The Teacher from Galilee; The Christ of Israel | JESUS OF NAZARETH THE KING OF THE JEWS
+John 20:1 | mc | easy | death-resurrection | On which day did Mary Magdalene come early to the sepulchre and find the stone taken away? | The first day of the week | The sabbath day; The third day of the week; The day of Pentecost | The first day of the week cometh Mary Magdalene early
+John 21:17 | mc | medium | death-resurrection | How many times did Jesus ask Peter, "Lovest thou me?" by the sea of Tiberias? | Three times | Once; Twice; Seven times | He saith unto him the third time
+
+# Early church and letters
+Acts 1:8 | mc | medium | early-church | According to Acts 1:8, where would the disciples be witnesses after Jerusalem and all Judaea? | In Samaria, and unto the uttermost part of the earth | In Rome only; In Egypt and Babylon; In Galilee only | in Samaria, and unto the uttermost part of the earth
+Acts 4:36 | mc | hard | early-church | What does the name Barnabas mean? | The son of consolation | The son of thunder; The beloved; The rock | Barnabas, (which is, being interpreted, The son of consolation
+Acts 6:5 | mc | medium | early-church | Which man, full of faith and of the Holy Ghost, was chosen first among the seven? | Stephen | Philip; Nicanor; Timon | they chose Stephen, a man full of faith and of the Holy Ghost
+Acts 9:4-5 | who_said | easy | who-said-it | Who asked, "Saul, Saul, why persecutest thou me?" | Jesus | Stephen; Ananias; Peter | Saul, Saul, why persecutest thou me; I am Jesus whom thou persecutest
+Acts 10:9 | mc | medium | early-church | Where did Peter go up to pray about the sixth hour in Joppa? | Upon the housetop | Into the synagogue; Into the temple; To the seashore | Peter went up upon the housetop to pray about the sixth hour
+Acts 12:7 | mc | medium | miracles | What fell off Peter's hands when the angel came to him in prison? | His chains | His rings; His bonds of rope; His shackles of brass | his chains fell off from his hands
+Acts 15:37-39 | tf | hard | early-church | True or false: Paul and Barnabas parted company after a sharp contention over John Mark. | True | | John, whose surname was Mark; the contention was so sharp between them, that they departed asunder one from the other
+Acts 16:29-31 | who_said | medium | who-said-it | Who said, "Believe on the Lord Jesus Christ, and thou shalt be saved"? | Paul and Silas | Peter and John; Philip; Stephen | fell down before Paul and Silas; Believe on the Lord Jesus Christ, and thou shalt be saved
+Acts 17:11 | mc | medium | early-church | Which believers were more noble than those in Thessalonica, searching the scriptures daily? | The Bereans | The Corinthians; The Ephesians; The Galatians | These were more noble than those in Thessalonica
+Romans 1:16 | which_book | medium | books | In which epistle does Paul write, "I am not ashamed of the gospel of Christ"? | Romans | Galatians; Ephesians; 1 Corinthians | I am not ashamed of the gospel of Christ
+Romans 10:9 | tf | medium | verses | True or false: Romans 10:9 says if thou shalt confess with thy mouth the Lord Jesus and believe in thine heart that God raised him from the dead, thou shalt be saved. | True | | if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved
+1 Corinthians 13:4 | which_book | easy | books | In which book is it written, "Charity suffereth long, and is kind"? | 1 Corinthians | Romans; 1 John; Galatians | Charity suffereth long, and is kind
+Ephesians 2:8 | fib | medium | verses | For by ____ are ye saved through faith. | grace | | For by grace are ye saved through faith
+Ephesians 6:11 | mc | easy | verses | What are believers told to put on so they can stand against the wiles of the devil? | The whole armour of God | The robe of righteousness; The garment of praise; Sackcloth and ashes | Put on the whole armour of God
+Philippians 4:6 | mc | medium | verses | According to Philippians 4:6, how should our requests be made known unto God? | By prayer and supplication with thanksgiving | By fasting and weeping; Through the priests only; By offerings at the altar | by prayer and supplication with thanksgiving
+Hebrews 11:4-8 | which_book | hard | books | In which book are Abel, Enoch, Noah and Abraham listed as examples of faith in one chapter? | Hebrews | Romans; James; Galatians | By faith Abel; By faith Enoch; By faith Noah; By faith Abraham
+James 1:22 | mc | medium | verses | According to James, believers should be doers of the word and not what? | Hearers only | Teachers only; Readers only; Speakers only | be ye doers of the word, and not hearers only
+1 John 1:9 | tf | easy | verses | True or false: 1 John 1:9 says if we confess our sins, he is faithful and just to forgive us our sins. | True | | If we confess our sins, he is faithful and just to forgive us our sins
+Revelation 3:14-20 | who_said | medium | who-said-it | In Revelation, who says, "Behold, I stand at the door, and knock"? | Jesus | John; An angel; Paul | the Amen, the faithful and true witness; Behold, I stand at the door, and knock
+Revelation 21:4 | mc | medium | verses | According to Revelation 21:4, what shall God wipe away? | All tears from their eyes | All the seas; Every mountain; The sun and moon | God shall wipe away all tears from their eyes
