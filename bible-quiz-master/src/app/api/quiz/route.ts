@@ -4,8 +4,8 @@ import { bankFor, currentEntitlement, limitsFor, minStatus } from "@/lib/server-
 
 export const dynamic = "force-dynamic";
 
-export function GET(req: NextRequest) {
-  const entitlement = currentEntitlement();
+export async function GET(req: NextRequest) {
+  const entitlement = await currentEntitlement();
   const limits = limitsFor(entitlement);
   const settings = settingsFromQuery(req.nextUrl.searchParams);
   const capped = settings.count > limits.maxQuestions;

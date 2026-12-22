@@ -1,10 +1,11 @@
 "use client";
 import { useEffect, useState } from "react";
+import type { Plan } from "@/lib/access";
 import type { Quiz } from "@/lib/types";
 
 export interface QuizResponse {
   quiz: Quiz;
-  plan: "free" | "premium";
+  plan: Plan;
   capped: boolean;
   maxQuestions: number;
 }

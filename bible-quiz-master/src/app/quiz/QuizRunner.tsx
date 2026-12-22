@@ -1,43 +1,21 @@
 "use client";
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { CATEGORIES, DIFFICULTIES, TYPES } from "@/lib/catalog";
-import { isCorrect, score, settingsFromQuery, settingsToQuery } from "@/lib/quiz";
-import type { QuizQuestion } from "@/lib/types";
+import { ChallengeFriend, Recommendation } from "@/components/AfterGame";
+import { useProgress } from "@/components/ProgressProvider";
+import { ProgressBar, QuestionView, Verse } from "@/components/QuestionView";
+import { ReportProblem } from "@/components/ReportProblem";
+import { Rewards } from "@/components/Rewards";
 import { useQuiz } from "@/components/useQuiz";
-
-const LETTERS = "ABCDEFGH";
+import { CATEGORIES } from "@/lib/catalog";
+import { challengeOutcome, decodeChallenge } from "@/lib/challenge";
+import type { Gains } from "@/lib/progress";
+import { isCorrect, score, settingsFromQuery, settingsToQuery } from "@/lib/quiz";
+import { play } from "@/lib/sound";
 
 function formatTime(s: number) {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-}
-
-function Verse({ q }: { q: QuizQuestion }) {
-  return (
-    <blockquote className="verse mt-4 text-sm not-italic">
-      <p className="italic">{q.verseText}</p>
-      <footer className="mt-2 text-xs font-semibold not-italic text-navy/70">{q.reference} (KJV)</footer>
-    </blockquote>
-  );
-}
-
-/** Own component, keyed by question, so each question starts with its own input state. */
-function TypedAnswer({ initial, locked, submitLabel, onSubmit }: { initial: string; locked: boolean; submitLabel: string; onSubmit: (v: string) => void }) {
-  const [draft, setDraft] = useState(initial);
-  return (
-    <form
-      className="mt-5 flex flex-col gap-3 sm:flex-row"
-      onSubmit={(e) => {
-        e.preventDefault();
-        if (draft.trim()) onSubmit(draft.trim());
-      }}
-    >
-      <label className="sr-only" htmlFor="answer">Your answer</label>
-      <input id="answer" autoFocus value={draft} onChange={(e) => setDraft(e.target.value)} disabled={locked} autoComplete="off" className="flex-1 rounded-lg border border-navy/20 px-4 py-3 text-lg" placeholder="Type the missing word" />
-      {!locked && <button className="btn-primary" type="submit">{submitLabel}</button>}
-    </form>
-  );
 }
 
 export function QuizRunner() {
@@ -45,7 +23,9 @@ export function QuizRunner() {
   const router = useRouter();
   const query = params.toString();
   const isDaily = params.get("daily") === "1";
+  const challenge = useMemo(() => decodeChallenge(params.get("ch")), [params]);
   const { data, error } = useQuiz(query);
+  const { record, progress } = useProgress();
 
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -53,20 +33,26 @@ export function QuizRunner() {
   const [finished, setFinished] = useState(false);
   const [secondsLeft, setSecondsLeft] = useState<number | null>(null);
   const [copied, setCopied] = useState(false);
+  const [gains, setGains] = useState<Gains | null>(null);
+  const recordedFor = useRef<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
 
   const quiz = data?.quiz;
   const questions = useMemo(() => quiz?.questions ?? [], [quiz]);
   const q = questions[index];
   const immediate = quiz?.settings.feedback !== "end";
 
-  // reset when the quiz changes
-  useEffect(() => {
+  const reset = useCallback(() => {
     setIndex(0);
     setAnswers({});
     setChecked({});
     setFinished(false);
+    setGains(null);
     setSecondsLeft(quiz?.settings.timeLimitMinutes ? quiz.settings.timeLimitMinutes * 60 : null);
+    setAttempt((a) => a + 1);
   }, [quiz]);
+
+  useEffect(() => reset(), [reset]);
 
   useEffect(() => {
     if (secondsLeft === null || finished) return;
@@ -78,12 +64,33 @@ export function QuizRunner() {
     return () => clearTimeout(t);
   }, [secondsLeft, finished]);
 
+  // Record the result once per attempt.
+  useEffect(() => {
+    if (!finished || !quiz || !questions.length) return;
+    const key = `${query}#${attempt}`;
+    if (recordedFor.current === key) return;
+    recordedFor.current = key;
+    const result = score(questions, answers);
+    const outcome = challenge ? challengeOutcome(challenge, result.correct, result.total) : null;
+    setGains(
+      record({
+        mode: isDaily ? "daily" : "quiz",
+        title: isDaily ? "Daily Challenge" : challenge ? `Challenge from ${challenge.name}` : "Quiz",
+        day: isDaily ? String(quiz.settings.seed) : undefined,
+        beatChallenge: outcome === "won",
+        answers: questions.map((x) => ({ id: x.id, category: x.category, difficulty: x.difficulty, correct: isCorrect(x, answers[x.id] ?? "") })),
+      }),
+    );
+  }, [finished, quiz, questions, answers, isDaily, challenge, record, query, attempt]);
 
   const choose = useCallback(
     (value: string) => {
       if (!q || (immediate && checked[q.id])) return;
       setAnswers((a) => ({ ...a, [q.id]: value }));
-      if (immediate) setChecked((c) => ({ ...c, [q.id]: true }));
+      if (immediate) {
+        setChecked((c) => ({ ...c, [q.id]: true }));
+        play(isCorrect(q, value) ? "correct" : "wrong");
+      }
     },
     [q, immediate, checked],
   );
@@ -100,17 +107,16 @@ export function QuizRunner() {
     return (
       <div className="card space-y-4 text-center">
         <h1 className="text-2xl font-bold">No questions match those choices yet</h1>
-        <p className="text-navy/75">Try fewer filters, another book, or a different difficulty.</p>
+        <p className="muted">Try fewer filters, another book, or a different difficulty.</p>
         <Link href="/generate" className="btn-primary">Change choices</Link>
       </div>
     );
   }
 
   const newSeed = () => `/quiz?${settingsToQuery({ ...settingsFromQuery(params), seed: Math.floor(Math.random() * 1e9) + 1 })}`;
-  const shareUrl = typeof window !== "undefined" ? window.location.href : "";
   const copyLink = async () => {
     try {
-      await navigator.clipboard.writeText(shareUrl);
+      await navigator.clipboard.writeText(window.location.href);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -121,28 +127,38 @@ export function QuizRunner() {
   if (finished) {
     const result = score(questions, answers);
     const answeredCount = questions.filter((x) => answers[x.id]).length;
+    const outcome = challenge ? challengeOutcome(challenge, result.correct, result.total) : null;
     return (
       <div className="space-y-6">
         <section className="card text-center">
-          <p className="label">{isDaily ? "Daily quiz result" : "Your result"}</p>
+          <p className="label">{isDaily ? "Daily Challenge result" : "Your result"}</p>
           <p className="font-serif text-6xl font-bold">{result.percent}%</p>
-          <p className="mt-2 text-navy/75">
+          <p className="mt-2 muted">
             {result.correct} of {result.total} correct{answeredCount < result.total ? ` (${result.total - answeredCount} unanswered)` : ""}
           </p>
-          <div className="no-print mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-            <button className="btn-primary" onClick={() => { setIndex(0); setAnswers({}); setChecked({}); setFinished(false); setSecondsLeft(quiz.settings.timeLimitMinutes ? quiz.settings.timeLimitMinutes * 60 : null); }}>
-              Retake this quiz
-            </button>
-            {!isDaily && <button className="btn-ghost" onClick={() => router.push(newSeed())}>New questions, same choices</button>}
-            <Link href="/generate" className="btn-ghost">Build another quiz</Link>
+          {challenge && outcome && (
+            <p className={`mx-auto mt-4 max-w-md rounded-xl px-4 py-3 font-semibold ${outcome === "won" ? "bg-ok-soft text-ok" : outcome === "lost" ? "bg-bad-soft text-bad" : "bg-ink/5"}`} role="status">
+              {outcome === "won" && `You beat ${challenge.name}'s ${challenge.correct}/${challenge.total}!`}
+              {outcome === "tied" && `You tied with ${challenge.name} at ${challenge.correct}/${challenge.total}.`}
+              {outcome === "lost" && `${challenge.name} scored ${challenge.correct}/${challenge.total}. Retake it to try again.`}
+              {outcome === "different" && `${challenge.name} played ${challenge.total} questions and you played ${result.total}, so the scores can't be compared.`}
+            </p>
+          )}
+          <div className="no-print mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row sm:items-start">
+            <ChallengeFriend query={query} correct={result.correct} total={result.total} />
+            <button className="btn-primary" onClick={reset}>Retake this quiz</button>
+            {!isDaily && <button className="btn-ghost" onClick={() => router.push(newSeed())}>New questions</button>}
           </div>
         </section>
+
+        {gains && <Rewards gains={gains} xpTotal={progress.xp} />}
+        <Recommendation percent={result.percent} answers={questions.map((x) => ({ category: x.category, difficulty: x.difficulty, correct: isCorrect(x, answers[x.id] ?? "") }))} />
 
         <section className="card">
           <h2 className="text-xl font-bold">By topic</h2>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
             {Object.entries(result.byCategory).map(([cat, c]) => (
-              <li key={cat} className="flex justify-between rounded-lg bg-navy-50 px-3 py-2 text-sm">
+              <li key={cat} className="flex justify-between rounded-lg bg-ink/5 px-3 py-2 text-sm">
                 <span>{CATEGORIES[cat] ?? cat}</span>
                 <span className="font-semibold">{c.correct}/{c.total}</span>
               </li>
@@ -155,12 +171,13 @@ export function QuizRunner() {
           {questions.map((x, i) => {
             const ok = isCorrect(x, answers[x.id] ?? "");
             return (
-              <article key={x.id} className={`card border-l-4 ${ok ? "border-l-green-600" : "border-l-red-600"}`}>
-                <p className="text-sm text-navy/60">Question {i + 1} · {ok ? "Correct" : "Missed"}</p>
+              <article key={x.id} className={`card border-l-4 ${ok ? "border-l-ok" : "border-l-bad"}`}>
+                <p className="text-sm text-ink/60">Question {i + 1} · {ok ? "Correct" : "Missed"}</p>
                 <h3 className="mt-1 font-sans text-lg font-semibold">{x.question}</h3>
                 <p className="mt-2 text-sm">Your answer: <strong>{answers[x.id] || "no answer"}</strong></p>
                 {!ok && <p className="text-sm">Correct answer: <strong>{x.answer}</strong></p>}
                 <Verse q={x} />
+                <ReportProblem questionId={x.id} />
               </article>
             );
           })}
@@ -170,99 +187,58 @@ export function QuizRunner() {
   }
 
   const given = answers[q.id];
-  const isChecked = immediate && checked[q.id];
-  const right = isChecked && isCorrect(q, given ?? "");
-  const progress = Math.round((index / questions.length) * 100);
+  const isChecked = !!(immediate && checked[q.id]);
 
   return (
     <div className="mx-auto max-w-2xl space-y-5">
+      {challenge && index === 0 && !given && (
+        <p className="rounded-xl bg-royal-soft px-4 py-3 text-sm font-semibold text-royal-ink" role="status">
+          ⚔️ {challenge.name} scored {challenge.correct}/{challenge.total} on this quiz. Can you beat it?
+        </p>
+      )}
       {(quiz.shortfall > 0 || data.capped) && (
-        <p className="rounded-lg bg-gold-50 px-4 py-3 text-sm" role="status">
-          {data.capped && <>The free plan allows {data.maxQuestions} questions per quiz. <Link href="/unlock" className="font-semibold underline">Unlock more</Link>. </>}
+        <p className="notice" role="status">
+          {data.capped && <>The free plan allows {data.maxQuestions} questions per quiz. <Link href="/pricing" className="font-semibold underline">Upgrade for up to 100</Link>. </>}
           {quiz.shortfall > 0 && <>Only {questions.length} checked question{questions.length === 1 ? "" : "s"} match your choices, so this quiz is shorter than requested.</>}
         </p>
       )}
 
       <div className="flex items-center justify-between text-sm">
-        <span className="font-semibold">{isDaily ? "Daily quiz · " : ""}Question {index + 1} of {questions.length}</span>
+        <span className="font-semibold">{isDaily ? "Daily Challenge · " : ""}Question {index + 1} of {questions.length}</span>
         {secondsLeft !== null && (
-          <span className={`rounded-full px-3 py-1 font-mono ${secondsLeft < 60 ? "bg-red-100 text-red-800" : "bg-navy-50"}`} role="timer" aria-label="Time left">
+          <span className={`rounded-full px-3 py-1 font-mono ${secondsLeft < 60 ? "bg-bad-soft text-bad" : "bg-ink/5"}`} role="timer" aria-label="Time left">
             {formatTime(secondsLeft)}
           </span>
         )}
       </div>
-      <div className="h-2 overflow-hidden rounded-full bg-navy/10" aria-hidden>
-        <div className="h-full bg-gold transition-all" style={{ width: `${progress}%` }} />
-      </div>
+      <ProgressBar value={index} max={questions.length} />
 
-      <article className="card">
-        <p className="text-xs font-semibold uppercase tracking-wide text-gold">
-          {TYPES[q.type]} · {DIFFICULTIES[q.difficulty]} · {CATEGORIES[q.category] ?? q.category}
-        </p>
-        <h1 className="mt-2 font-sans text-xl font-semibold leading-snug sm:text-2xl">{q.question}</h1>
-        {q.status !== "verified" && <p className="mt-1 text-xs text-navy/50">Passed the automatic KJV check; awaiting human review.</p>}
-
-        {q.type === "fib" ? (
-          <TypedAnswer
-            key={q.id}
-            initial={given ?? ""}
-            locked={!!isChecked}
-            submitLabel={immediate ? "Check" : "Save answer"}
-            onSubmit={(value) => {
-              choose(value);
-              if (!immediate) next();
-            }}
-          />
-        ) : (
-          <div className="mt-5 grid gap-3" role="group" aria-label="Answer choices">
-            {q.options.map((opt, i) => {
-              const selected = given === opt;
-              let style = selected ? "border-navy bg-navy-50" : "border-navy/15 bg-white hover:border-navy/50";
-              if (isChecked && opt === q.answer) style = "border-green-600 bg-green-50";
-              else if (isChecked && selected) style = "border-red-600 bg-red-50";
-              return (
-                <button
-                  key={opt}
-                  type="button"
-                  disabled={isChecked}
-                  aria-pressed={selected}
-                  onClick={() => {
-                    choose(opt);
-                    if (!immediate) setTimeout(next, 150);
-                  }}
-                  className={`flex items-center gap-3 rounded-xl border-2 px-4 py-3 text-left transition ${style}`}
-                >
-                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-navy/10 text-sm font-bold">{LETTERS[i]}</span>
-                  <span>{opt}</span>
-                </button>
-              );
-            })}
-          </div>
-        )}
-
-        {isChecked && (
-          <div className="mt-5" aria-live="polite">
-            <p className={`font-semibold ${right ? "text-green-700" : "text-red-700"}`}>
-              {right ? "Correct!" : <>Not quite. The answer is <strong>{q.answer}</strong>.</>}
-            </p>
-            <Verse q={q} />
-          </div>
-        )}
-      </article>
+      <QuestionView
+        q={q}
+        given={given}
+        reveal={isChecked}
+        large={progress.profile.audience === "kids"}
+        submitLabel={immediate ? "Check" : "Save answer"}
+        onAnswer={(value) => {
+          choose(value);
+          if (!immediate) setTimeout(next, q.type === "fib" ? 0 : 150);
+        }}
+      />
+      {isChecked && <ReportProblem questionId={q.id} />}
 
       <div className="flex items-center justify-between gap-3">
-        {!immediate ? (
-          <button className="btn-ghost" disabled={index === 0} onClick={() => setIndex(index - 1)}>Back</button>
-        ) : <span />}
+        {!immediate ? <button className="btn-ghost" disabled={index === 0} onClick={() => setIndex(index - 1)}>Back</button> : <span />}
         <div className="flex gap-3">
           {!immediate && <button className="btn-ghost" onClick={() => setFinished(true)}>Finish</button>}
           {(isChecked || !immediate) && (
-            <button className="btn-primary" onClick={next}>{index + 1 >= questions.length ? "See results" : immediate ? "Next question" : given ? "Next" : "Skip"}</button>
+            <button className="btn-primary" onClick={next} autoFocus={isChecked}>
+              {index + 1 >= questions.length ? "See results" : immediate ? "Next question" : given ? "Next" : "Skip"}
+            </button>
           )}
         </div>
       </div>
 
-      <div className="no-print flex flex-wrap justify-center gap-4 pt-4 text-sm text-navy/60">
+      <div className="no-print flex flex-wrap justify-center gap-4 pt-4 text-sm text-ink/60">
         <button className="underline" onClick={copyLink}>{copied ? "Link copied" : "Copy link to this quiz"}</button>
         <Link className="underline" href={`/print?${query}`}>Print this quiz</Link>
       </div>

@@ -52,16 +52,9 @@ export function matches(q: Question, s: QuizSettings, minStatus: Status = "auto_
   );
 }
 
-/**
- * Builds a quiz from the bank. Never invents questions: if fewer match than requested,
- * the quiz is shorter and `shortfall` says by how many.
- */
-export function generateQuiz(bank: Question[], settings: QuizSettings, minStatus: Status = "auto_checked"): Quiz {
-  const count = Math.max(1, Math.min(MAX_QUESTIONS, Math.floor(settings.count)));
-  const rand = mulberry32(settings.seed);
-  const pool = bank.filter((q) => matches(q, settings, minStatus));
-  const picked = shuffle(pool, rand).slice(0, count);
-  const questions: QuizQuestion[] = picked.map((q) => ({
+/** The client-facing form of a question; choice order is shuffled with the quiz's seed. */
+export function toQuizQuestion(q: Question, rand: () => number): QuizQuestion {
+  return {
     id: q.id,
     reference: q.reference,
     type: q.type,
@@ -73,7 +66,21 @@ export function generateQuiz(bank: Question[], settings: QuizSettings, minStatus
     acceptedAnswers: q.acceptedAnswers,
     verseText: q.verseText,
     status: q.status,
-  }));
+  };
+}
+
+export const STATUS_OK = (q: Question, minStatus: Status) => STATUS_RANK[q.status] >= STATUS_RANK[minStatus];
+
+/**
+ * Builds a quiz from the bank. Never invents questions: if fewer match than requested,
+ * the quiz is shorter and `shortfall` says by how many.
+ */
+export function generateQuiz(bank: Question[], settings: QuizSettings, minStatus: Status = "auto_checked"): Quiz {
+  const count = Math.max(1, Math.min(MAX_QUESTIONS, Math.floor(settings.count)));
+  const rand = mulberry32(settings.seed);
+  const pool = bank.filter((q) => matches(q, settings, minStatus));
+  const picked = shuffle(pool, rand).slice(0, count);
+  const questions = picked.map((q) => toQuizQuestion(q, rand));
   return { settings: { ...settings, count }, questions, available: pool.length, shortfall: count - questions.length };
 }
 

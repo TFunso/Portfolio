@@ -1,6 +1,8 @@
 "use client";
-import { useEffect, useState } from "react";
+import Link from "next/link";
+import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { useProgress } from "@/components/ProgressProvider";
 import { AGES, BOOKS, CATEGORIES, DIFFICULTIES, TYPES } from "@/lib/catalog";
 import { DEFAULT_SETTINGS, QUIZ_LENGTHS, settingsToQuery } from "@/lib/quiz";
 import type { QuizSettings } from "@/lib/types";
@@ -33,14 +35,9 @@ function Chips<T extends string>({ items, selected, onChange, label }: { items: 
 export default function GeneratePage() {
   const router = useRouter();
   const [s, setS] = useState<QuizSettings>(DEFAULT_SETTINGS);
-  const [plan, setPlan] = useState<"free" | "premium">("free");
+  const { me } = useProgress();
   const set = (patch: Partial<QuizSettings>) => setS((prev) => ({ ...prev, ...patch }));
-
-  useEffect(() => {
-    fetch("/api/me").then((r) => r.json()).then((e) => setPlan(e.plan)).catch(() => {});
-  }, []);
-
-  const maxQ = plan === "premium" ? 100 : 10;
+  const maxQ = me?.limits.maxQuestions ?? 10;
   const books = BOOKS.filter((b) => s.testament === "all" || b.testament === s.testament);
   const go = (path: "/quiz" | "/print") => {
     const seed = Math.floor(Math.random() * 1_000_000_000) + 1;
@@ -51,10 +48,10 @@ export default function GeneratePage() {
     <div className="space-y-8">
       <div>
         <h1 className="text-3xl font-bold">Quiz generator</h1>
-        <p className="mt-2 text-navy/75">Choose what to ask. Questions come only from the checked question bank, never made up on the spot.</p>
-        {plan === "free" && (
-          <p className="mt-3 rounded-lg bg-gold-50 px-4 py-3 text-sm">
-            Free plan: quizzes of up to 10 questions from the free sample. <a href="/unlock" className="font-semibold underline">Unlock the full bank</a> for up to 100 questions.
+        <p className="mt-2 muted">Choose what to ask. Questions come only from the checked question bank, never made up on the spot.</p>
+        {me && !me.paid && (
+          <p className="notice mt-3">
+            Free plan: quizzes of up to 10 questions from the free sample. <Link href="/pricing" className="font-semibold underline">Upgrade</Link> for the full bank and up to 100 questions.
           </p>
         )}
       </div>
@@ -85,26 +82,26 @@ export default function GeneratePage() {
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           <label>
             <span className="label">Audience</span>
-            <select className="w-full rounded-lg border border-navy/20 bg-white p-2.5" value={s.age} onChange={(e) => set({ age: e.target.value as QuizSettings["age"] })}>
+            <select className="field" value={s.age} onChange={(e) => set({ age: e.target.value as QuizSettings["age"] })}>
               <option value="all">Everyone</option>
               {Object.entries(AGES).map(([v, t]) => <option key={v} value={v}>{t}</option>)}
             </select>
           </label>
           <label>
             <span className="label">Questions</span>
-            <select className="w-full rounded-lg border border-navy/20 bg-white p-2.5" value={Math.min(s.count, maxQ)} onChange={(e) => set({ count: Number(e.target.value) })}>
+            <select className="field" value={Math.min(s.count, maxQ)} onChange={(e) => set({ count: Number(e.target.value) })}>
               {QUIZ_LENGTHS.filter((n) => n <= maxQ).map((n) => <option key={n} value={n}>{n}</option>)}
             </select>
           </label>
           <label>
             <span className="label">Time limit</span>
-            <select className="w-full rounded-lg border border-navy/20 bg-white p-2.5" value={s.timeLimitMinutes} onChange={(e) => set({ timeLimitMinutes: Number(e.target.value) })}>
+            <select className="field" value={s.timeLimitMinutes} onChange={(e) => set({ timeLimitMinutes: Number(e.target.value) })}>
               {TIME_LIMITS.map((m) => <option key={m} value={m}>{m ? `${m} minutes` : "No limit"}</option>)}
             </select>
           </label>
           <label>
             <span className="label">Show answers</span>
-            <select className="w-full rounded-lg border border-navy/20 bg-white p-2.5" value={s.feedback} onChange={(e) => set({ feedback: e.target.value as QuizSettings["feedback"] })}>
+            <select className="field" value={s.feedback} onChange={(e) => set({ feedback: e.target.value as QuizSettings["feedback"] })}>
               <option value="immediate">After each question</option>
               <option value="end">At the end</option>
             </select>
@@ -115,6 +112,7 @@ export default function GeneratePage() {
       <div className="flex flex-col gap-3 sm:flex-row">
         <button type="button" className="btn-primary" onClick={() => go("/quiz")}>Start quiz</button>
         <button type="button" className="btn-ghost" onClick={() => go("/print")}>Print quiz + answer sheet</button>
+        <Link href="/class" className="btn-ghost">Set as a class quiz</Link>
       </div>
     </div>
   );

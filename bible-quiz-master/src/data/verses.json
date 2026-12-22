@@ -1,0 +1,737 @@
+[
+ {
+  "ref": "John 3:16",
+  "book": "John",
+  "theme": "Salvation",
+  "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+  "free": true
+ },
+ {
+  "ref": "Genesis 1:1",
+  "book": "Genesis",
+  "theme": "Creation",
+  "text": "In the beginning God created the heaven and the earth.",
+  "free": true
+ },
+ {
+  "ref": "Psalms 23:1",
+  "book": "Psalms",
+  "theme": "Trust",
+  "text": "The LORD is my shepherd; I shall not want.",
+  "free": true
+ },
+ {
+  "ref": "Proverbs 3:5",
+  "book": "Proverbs",
+  "theme": "Trust",
+  "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding.",
+  "free": true
+ },
+ {
+  "ref": "Philippians 4:13",
+  "book": "Philippians",
+  "theme": "Strength",
+  "text": "I can do all things through Christ which strengtheneth me.",
+  "free": true
+ },
+ {
+  "ref": "Romans 3:23",
+  "book": "Romans",
+  "theme": "Salvation",
+  "text": "For all have sinned, and come short of the glory of God;",
+  "free": true
+ },
+ {
+  "ref": "Romans 6:23",
+  "book": "Romans",
+  "theme": "Salvation",
+  "text": "For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.",
+  "free": true
+ },
+ {
+  "ref": "Matthew 22:37",
+  "book": "Matthew",
+  "theme": "Love",
+  "text": "Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.",
+  "free": true
+ },
+ {
+  "ref": "John 14:6",
+  "book": "John",
+  "theme": "Jesus",
+  "text": "Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.",
+  "free": true
+ },
+ {
+  "ref": "Psalms 119:105",
+  "book": "Psalms",
+  "theme": "God's Word",
+  "text": "Thy word is a lamp unto my feet, and a light unto my path.",
+  "free": true
+ },
+ {
+  "ref": "Joshua 1:9",
+  "book": "Joshua",
+  "theme": "Courage",
+  "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+  "free": true
+ },
+ {
+  "ref": "Isaiah 40:31",
+  "book": "Isaiah",
+  "theme": "Strength",
+  "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
+  "free": true
+ },
+ {
+  "ref": "Jeremiah 29:11",
+  "book": "Jeremiah",
+  "theme": "Hope",
+  "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
+  "free": true
+ },
+ {
+  "ref": "Romans 8:28",
+  "book": "Romans",
+  "theme": "Hope",
+  "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
+  "free": true
+ },
+ {
+  "ref": "Ephesians 2:8",
+  "book": "Ephesians",
+  "theme": "Grace",
+  "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:",
+  "free": true
+ },
+ {
+  "ref": "Psalms 46:1",
+  "book": "Psalms",
+  "theme": "Trust",
+  "text": "God is our refuge and strength, a very present help in trouble.",
+  "free": true
+ },
+ {
+  "ref": "Matthew 6:33",
+  "book": "Matthew",
+  "theme": "Priorities",
+  "text": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.",
+  "free": true
+ },
+ {
+  "ref": "2 Timothy 3:16",
+  "book": "2 Timothy",
+  "theme": "God's Word",
+  "text": "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:",
+  "free": true
+ },
+ {
+  "ref": "Hebrews 11:1",
+  "book": "Hebrews",
+  "theme": "Faith",
+  "text": "Now faith is the substance of things hoped for, the evidence of things not seen.",
+  "free": true
+ },
+ {
+  "ref": "1 John 1:9",
+  "book": "1 John",
+  "theme": "Forgiveness",
+  "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
+  "free": true
+ },
+ {
+  "ref": "Psalms 118:24",
+  "book": "Psalms",
+  "theme": "Joy",
+  "text": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+  "free": true
+ },
+ {
+  "ref": "John 1:1",
+  "book": "John",
+  "theme": "Jesus",
+  "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+  "free": true
+ },
+ {
+  "ref": "Matthew 5:16",
+  "book": "Matthew",
+  "theme": "Witness",
+  "text": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.",
+  "free": true
+ },
+ {
+  "ref": "Galatians 5:22",
+  "book": "Galatians",
+  "theme": "Character",
+  "text": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,",
+  "free": true
+ },
+ {
+  "ref": "Proverbs 22:6",
+  "book": "Proverbs",
+  "theme": "Family",
+  "text": "Train up a child in the way he should go: and when he is old, he will not depart from it.",
+  "free": true
+ },
+ {
+  "ref": "1 Thessalonians 5:17",
+  "book": "1 Thessalonians",
+  "theme": "Prayer",
+  "text": "Pray without ceasing.",
+  "free": true
+ },
+ {
+  "ref": "Psalms 56:3",
+  "book": "Psalms",
+  "theme": "Courage",
+  "text": "What time I am afraid, I will trust in thee.",
+  "free": true
+ },
+ {
+  "ref": "John 11:35",
+  "book": "John",
+  "theme": "Jesus",
+  "text": "Jesus wept.",
+  "free": true
+ },
+ {
+  "ref": "Exodus 20:12",
+  "book": "Exodus",
+  "theme": "Family",
+  "text": "Honour thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee.",
+  "free": true
+ },
+ {
+  "ref": "Psalms 150:6",
+  "book": "Psalms",
+  "theme": "Praise",
+  "text": "Let every thing that hath breath praise the LORD. Praise ye the LORD.",
+  "free": true
+ },
+ {
+  "ref": "Proverbs 3:6",
+  "book": "Proverbs",
+  "theme": "Trust",
+  "text": "In all thy ways acknowledge him, and he shall direct thy paths.",
+  "free": false
+ },
+ {
+  "ref": "Isaiah 41:10",
+  "book": "Isaiah",
+  "theme": "Courage",
+  "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.",
+  "free": false
+ },
+ {
+  "ref": "Isaiah 53:5",
+  "book": "Isaiah",
+  "theme": "Salvation",
+  "text": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.",
+  "free": false
+ },
+ {
+  "ref": "Isaiah 9:6",
+  "book": "Isaiah",
+  "theme": "Jesus",
+  "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+  "free": false
+ },
+ {
+  "ref": "Micah 6:8",
+  "book": "Micah",
+  "theme": "Character",
+  "text": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?",
+  "free": false
+ },
+ {
+  "ref": "Lamentations 3:22",
+  "book": "Lamentations",
+  "theme": "Hope",
+  "text": "It is of the LORD’s mercies that we are not consumed, because his compassions fail not.",
+  "free": false
+ },
+ {
+  "ref": "Lamentations 3:23",
+  "book": "Lamentations",
+  "theme": "Hope",
+  "text": "They are new every morning: great is thy faithfulness.",
+  "free": false
+ },
+ {
+  "ref": "Deuteronomy 6:5",
+  "book": "Deuteronomy",
+  "theme": "Love",
+  "text": "And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might.",
+  "free": false
+ },
+ {
+  "ref": "Deuteronomy 31:6",
+  "book": "Deuteronomy",
+  "theme": "Courage",
+  "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
+  "free": false
+ },
+ {
+  "ref": "Psalms 1:1",
+  "book": "Psalms",
+  "theme": "Wisdom",
+  "text": "Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.",
+  "free": false
+ },
+ {
+  "ref": "Psalms 19:14",
+  "book": "Psalms",
+  "theme": "Prayer",
+  "text": "Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer.",
+  "free": false
+ },
+ {
+  "ref": "Psalms 27:1",
+  "book": "Psalms",
+  "theme": "Courage",
+  "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+  "free": false
+ },
+ {
+  "ref": "Psalms 37:4",
+  "book": "Psalms",
+  "theme": "Joy",
+  "text": "Delight thyself also in the LORD; and he shall give thee the desires of thine heart.",
+  "free": false
+ },
+ {
+  "ref": "Psalms 51:10",
+  "book": "Psalms",
+  "theme": "Forgiveness",
+  "text": "Create in me a clean heart, O God; and renew a right spirit within me.",
+  "free": false
+ },
+ {
+  "ref": "Psalms 91:1",
+  "book": "Psalms",
+  "theme": "Trust",
+  "text": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.",
+  "free": false
+ },
+ {
+  "ref": "Psalms 103:12",
+  "book": "Psalms",
+  "theme": "Forgiveness",
+  "text": "As far as the east is from the west, so far hath he removed our transgressions from us.",
+  "free": false
+ },
+ {
+  "ref": "Psalms 121:1",
+  "book": "Psalms",
+  "theme": "Trust",
+  "text": "I will lift up mine eyes unto the hills, from whence cometh my help.",
+  "free": false
+ },
+ {
+  "ref": "Psalms 121:2",
+  "book": "Psalms",
+  "theme": "Trust",
+  "text": "My help cometh from the LORD, which made heaven and earth.",
+  "free": false
+ },
+ {
+  "ref": "Psalms 139:14",
+  "book": "Psalms",
+  "theme": "Identity",
+  "text": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well.",
+  "free": false
+ },
+ {
+  "ref": "Proverbs 1:7",
+  "book": "Proverbs",
+  "theme": "Wisdom",
+  "text": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.",
+  "free": false
+ },
+ {
+  "ref": "Proverbs 15:1",
+  "book": "Proverbs",
+  "theme": "Character",
+  "text": "A soft answer turneth away wrath: but grievous words stir up anger.",
+  "free": false
+ },
+ {
+  "ref": "Proverbs 16:3",
+  "book": "Proverbs",
+  "theme": "Work",
+  "text": "Commit thy works unto the LORD, and thy thoughts shall be established.",
+  "free": false
+ },
+ {
+  "ref": "Proverbs 17:17",
+  "book": "Proverbs",
+  "theme": "Friendship",
+  "text": "A friend loveth at all times, and a brother is born for adversity.",
+  "free": false
+ },
+ {
+  "ref": "Ecclesiastes 3:1",
+  "book": "Ecclesiastes",
+  "theme": "Wisdom",
+  "text": "To every thing there is a season, and a time to every purpose under the heaven:",
+  "free": false
+ },
+ {
+  "ref": "Matthew 4:4",
+  "book": "Matthew",
+  "theme": "God's Word",
+  "text": "But he answered and said, It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.",
+  "free": false
+ },
+ {
+  "ref": "Matthew 5:9",
+  "book": "Matthew",
+  "theme": "Character",
+  "text": "Blessed are the peacemakers: for they shall be called the children of God.",
+  "free": false
+ },
+ {
+  "ref": "Matthew 6:34",
+  "book": "Matthew",
+  "theme": "Trust",
+  "text": "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.",
+  "free": false
+ },
+ {
+  "ref": "Matthew 7:7",
+  "book": "Matthew",
+  "theme": "Prayer",
+  "text": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:",
+  "free": false
+ },
+ {
+  "ref": "Matthew 11:28",
+  "book": "Matthew",
+  "theme": "Rest",
+  "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+  "free": false
+ },
+ {
+  "ref": "Matthew 19:26",
+  "book": "Matthew",
+  "theme": "Faith",
+  "text": "But Jesus beheld them, and said unto them, With men this is impossible; but with God all things are possible.",
+  "free": false
+ },
+ {
+  "ref": "Matthew 28:19",
+  "book": "Matthew",
+  "theme": "Witness",
+  "text": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:",
+  "free": false
+ },
+ {
+  "ref": "Matthew 28:20",
+  "book": "Matthew",
+  "theme": "Witness",
+  "text": "Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.",
+  "free": false
+ },
+ {
+  "ref": "Mark 10:27",
+  "book": "Mark",
+  "theme": "Faith",
+  "text": "And Jesus looking upon them saith, With men it is impossible, but not with God: for with God all things are possible.",
+  "free": false
+ },
+ {
+  "ref": "Mark 16:15",
+  "book": "Mark",
+  "theme": "Witness",
+  "text": "And he said unto them, Go ye into all the world, and preach the gospel to every creature.",
+  "free": false
+ },
+ {
+  "ref": "Luke 1:37",
+  "book": "Luke",
+  "theme": "Faith",
+  "text": "For with God nothing shall be impossible.",
+  "free": false
+ },
+ {
+  "ref": "Luke 6:31",
+  "book": "Luke",
+  "theme": "Love",
+  "text": "And as ye would that men should do to you, do ye also to them likewise.",
+  "free": false
+ },
+ {
+  "ref": "John 8:12",
+  "book": "John",
+  "theme": "Jesus",
+  "text": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+  "free": false
+ },
+ {
+  "ref": "John 10:10",
+  "book": "John",
+  "theme": "Jesus",
+  "text": "The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.",
+  "free": false
+ },
+ {
+  "ref": "John 10:11",
+  "book": "John",
+  "theme": "Jesus",
+  "text": "I am the good shepherd: the good shepherd giveth his life for the sheep.",
+  "free": false
+ },
+ {
+  "ref": "John 13:34",
+  "book": "John",
+  "theme": "Love",
+  "text": "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another.",
+  "free": false
+ },
+ {
+  "ref": "John 14:27",
+  "book": "John",
+  "theme": "Peace",
+  "text": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+  "free": false
+ },
+ {
+  "ref": "John 15:13",
+  "book": "John",
+  "theme": "Love",
+  "text": "Greater love hath no man than this, that a man lay down his life for his friends.",
+  "free": false
+ },
+ {
+  "ref": "John 16:33",
+  "book": "John",
+  "theme": "Peace",
+  "text": "These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.",
+  "free": false
+ },
+ {
+  "ref": "Acts 1:8",
+  "book": "Acts",
+  "theme": "Witness",
+  "text": "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth.",
+  "free": false
+ },
+ {
+  "ref": "Acts 16:31",
+  "book": "Acts",
+  "theme": "Salvation",
+  "text": "And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.",
+  "free": false
+ },
+ {
+  "ref": "Romans 5:8",
+  "book": "Romans",
+  "theme": "Love",
+  "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.",
+  "free": false
+ },
+ {
+  "ref": "Romans 8:38",
+  "book": "Romans",
+  "theme": "Love",
+  "text": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come,",
+  "free": false
+ },
+ {
+  "ref": "Romans 10:9",
+  "book": "Romans",
+  "theme": "Salvation",
+  "text": "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.",
+  "free": false
+ },
+ {
+  "ref": "Romans 12:2",
+  "book": "Romans",
+  "theme": "Character",
+  "text": "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.",
+  "free": false
+ },
+ {
+  "ref": "Romans 12:12",
+  "book": "Romans",
+  "theme": "Prayer",
+  "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;",
+  "free": false
+ },
+ {
+  "ref": "1 Corinthians 10:13",
+  "book": "1 Corinthians",
+  "theme": "Strength",
+  "text": "There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.",
+  "free": false
+ },
+ {
+  "ref": "1 Corinthians 13:4",
+  "book": "1 Corinthians",
+  "theme": "Love",
+  "text": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,",
+  "free": false
+ },
+ {
+  "ref": "1 Corinthians 13:13",
+  "book": "1 Corinthians",
+  "theme": "Love",
+  "text": "And now abideth faith, hope, charity, these three; but the greatest of these is charity.",
+  "free": false
+ },
+ {
+  "ref": "1 Corinthians 16:14",
+  "book": "1 Corinthians",
+  "theme": "Love",
+  "text": "Let all your things be done with charity.",
+  "free": false
+ },
+ {
+  "ref": "2 Corinthians 5:7",
+  "book": "2 Corinthians",
+  "theme": "Faith",
+  "text": "(For we walk by faith, not by sight:)",
+  "free": false
+ },
+ {
+  "ref": "2 Corinthians 5:17",
+  "book": "2 Corinthians",
+  "theme": "Identity",
+  "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+  "free": false
+ },
+ {
+  "ref": "2 Corinthians 12:9",
+  "book": "2 Corinthians",
+  "theme": "Grace",
+  "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.",
+  "free": false
+ },
+ {
+  "ref": "Galatians 2:20",
+  "book": "Galatians",
+  "theme": "Identity",
+  "text": "I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.",
+  "free": false
+ },
+ {
+  "ref": "Galatians 6:9",
+  "book": "Galatians",
+  "theme": "Work",
+  "text": "And let us not be weary in well doing: for in due season we shall reap, if we faint not.",
+  "free": false
+ },
+ {
+  "ref": "Ephesians 4:32",
+  "book": "Ephesians",
+  "theme": "Forgiveness",
+  "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you.",
+  "free": false
+ },
+ {
+  "ref": "Ephesians 6:1",
+  "book": "Ephesians",
+  "theme": "Family",
+  "text": "Children, obey your parents in the Lord: for this is right.",
+  "free": false
+ },
+ {
+  "ref": "Philippians 4:6",
+  "book": "Philippians",
+  "theme": "Prayer",
+  "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
+  "free": false
+ },
+ {
+  "ref": "Philippians 4:7",
+  "book": "Philippians",
+  "theme": "Peace",
+  "text": "And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
+  "free": false
+ },
+ {
+  "ref": "Colossians 3:23",
+  "book": "Colossians",
+  "theme": "Work",
+  "text": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;",
+  "free": false
+ },
+ {
+  "ref": "1 Timothy 4:12",
+  "book": "1 Timothy",
+  "theme": "Witness",
+  "text": "Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.",
+  "free": false
+ },
+ {
+  "ref": "2 Timothy 1:7",
+  "book": "2 Timothy",
+  "theme": "Courage",
+  "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+  "free": false
+ },
+ {
+  "ref": "Hebrews 4:12",
+  "book": "Hebrews",
+  "theme": "God's Word",
+  "text": "For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.",
+  "free": false
+ },
+ {
+  "ref": "Hebrews 13:8",
+  "book": "Hebrews",
+  "theme": "Jesus",
+  "text": "Jesus Christ the same yesterday, and to day, and for ever.",
+  "free": false
+ },
+ {
+  "ref": "James 1:5",
+  "book": "James",
+  "theme": "Wisdom",
+  "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+  "free": false
+ },
+ {
+  "ref": "James 1:22",
+  "book": "James",
+  "theme": "Character",
+  "text": "But be ye doers of the word, and not hearers only, deceiving your own selves.",
+  "free": false
+ },
+ {
+  "ref": "1 Peter 5:7",
+  "book": "1 Peter",
+  "theme": "Trust",
+  "text": "Casting all your care upon him; for he careth for you.",
+  "free": false
+ },
+ {
+  "ref": "1 John 4:8",
+  "book": "1 John",
+  "theme": "Love",
+  "text": "He that loveth not knoweth not God; for God is love.",
+  "free": false
+ },
+ {
+  "ref": "1 John 4:19",
+  "book": "1 John",
+  "theme": "Love",
+  "text": "We love him, because he first loved us.",
+  "free": false
+ },
+ {
+  "ref": "Revelation 3:20",
+  "book": "Revelation",
+  "theme": "Jesus",
+  "text": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.",
+  "free": false
+ },
+ {
+  "ref": "Revelation 21:4",
+  "book": "Revelation",
+  "theme": "Hope",
+  "text": "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.",
+  "free": false
+ }
+]

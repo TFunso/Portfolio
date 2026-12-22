@@ -9,7 +9,7 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "bank:build": "tsx scripts/build-bank.ts",
+    "bank:build": "tsx scripts/build-bank.ts && tsx scripts/build-verses.ts",
     "bank:review": "tsx scripts/review.ts",
     "bank:export-csv": "tsx scripts/export-csv.ts",
     "bank:import-csv": "tsx scripts/import-csv.ts",
@@ -17,10 +17,13 @@
     "codes": "tsx scripts/generate-codes.ts"
   },
   "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.121.0",
     "next": "^14.2.35",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "server-only": "^0.0.1"
+    "server-only": "^0.0.1",
+    "stripe": "^23.4.0"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",

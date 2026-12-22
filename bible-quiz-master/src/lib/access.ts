@@ -14,14 +14,24 @@ import type { Question } from "./types";
 export const COOKIE = "bqm_access";
 const ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // no 0/O/1/I
 
-export type Plan = "free" | "premium";
+export type Plan = "free" | "premium" | "church";
 export interface Entitlement {
   plan: Plan;
   expiresAt?: string;
+  source?: "code" | "account";
 }
 
-export const FREE_LIMITS = { maxQuestions: 10 };
-export const PREMIUM_LIMITS = { maxQuestions: 100 };
+export const isPaid = (e: Pick<Entitlement, "plan">) => e.plan === "premium" || e.plan === "church";
+
+export interface Limits {
+  maxQuestions: number;
+  /** Players allowed in a live competition this person hosts. */
+  maxPlayers: number;
+}
+export const FREE_LIMITS: Limits = { maxQuestions: 10, maxPlayers: 6 };
+export const PREMIUM_LIMITS: Limits = { maxQuestions: 100, maxPlayers: 12 };
+export const CHURCH_LIMITS: Limits = { maxQuestions: 100, maxPlayers: 200 };
+export const limitsForPlan = (plan: Plan): Limits => (plan === "church" ? CHURCH_LIMITS : plan === "premium" ? PREMIUM_LIMITS : FREE_LIMITS);
 export const ACCESS_DAYS = Number(process.env.ACCESS_DAYS ?? 365);
 
 function secret(): string {
@@ -50,10 +60,15 @@ export function createCode(): string {
   return `BQM-${id}-${encode(mac(`code:${id}`), 8)}`;
 }
 
-export function verifyCode(input: string): boolean {
+/** Returns the code's id part when the code is genuine, otherwise null. */
+export function codeId(input: string): string | null {
   const m = input.trim().toUpperCase().replace(/\s+/g, "").match(/^BQM-([A-Z2-9]{6})-([A-Z2-9]{8})$/);
-  if (!m) return false;
-  return safeEqual(encode(mac(`code:${m[1]}`), 8), m[2]);
+  if (!m) return null;
+  return safeEqual(encode(mac(`code:${m[1]}`), 8), m[2]) ? m[1] : null;
+}
+
+export function verifyCode(input: string): boolean {
+  return codeId(input) !== null;
 }
 
 export function createToken(e: Entitlement): string {
@@ -68,7 +83,7 @@ export function readToken(token: string | undefined, now = new Date()): Entitlem
   try {
     const e = JSON.parse(Buffer.from(body, "base64url").toString()) as Entitlement;
     if (e.expiresAt && new Date(e.expiresAt) < now) return { plan: "free" };
-    return e.plan === "premium" ? e : { plan: "free" };
+    return isPaid(e) ? { ...e, source: "code" } : { plan: "free" };
   } catch {
     return { plan: "free" };
   }

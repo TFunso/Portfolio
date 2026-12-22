@@ -1,0 +1,101 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { levelInfo, type Badge, type Gains } from "@/lib/progress";
+import { prefersReducedMotion } from "@/lib/settings";
+import { play } from "@/lib/sound";
+
+const COLORS = ["#D4A647", "#6046B8", "#247A57", "#E9D48A", "#A898F0"];
+
+/** A short burst of falling confetti. Renders nothing when reduced motion is on. */
+export function Confetti({ fire }: { fire: boolean }) {
+  const [pieces, setPieces] = useState<{ left: number; delay: number; color: string; size: number }[]>([]);
+  useEffect(() => {
+    if (!fire || prefersReducedMotion()) return;
+    setPieces(Array.from({ length: 60 }, (_, i) => ({ left: Math.random() * 100, delay: Math.random() * 0.8, color: COLORS[i % COLORS.length], size: 6 + Math.random() * 6 })));
+    const t = setTimeout(() => setPieces([]), 3600);
+    return () => clearTimeout(t);
+  }, [fire]);
+  if (!pieces.length) return null;
+  return (
+    <div aria-hidden className="pointer-events-none fixed inset-0 z-50 overflow-hidden">
+      {pieces.map((p, i) => (
+        <span key={i} className="absolute top-0 animate-fall rounded-sm" style={{ left: `${p.left}%`, width: p.size, height: p.size * 0.6, background: p.color, animationDelay: `${p.delay}s` }} />
+      ))}
+    </div>
+  );
+}
+
+export function BadgeIcon({ badge, earned = true, size = "md" }: { badge: Badge; earned?: boolean; size?: "sm" | "md" | "lg" }) {
+  const dims = size === "lg" ? "h-20 w-20 text-4xl" : size === "sm" ? "h-10 w-10 text-xl" : "h-14 w-14 text-2xl";
+  const ring = badge.tier === "royal" ? "from-royal to-[#8f7ae0]" : "from-gold to-[#f0d58c]";
+  return (
+    <span className={`grid shrink-0 place-items-center rounded-full bg-gradient-to-br p-[3px] ${earned ? ring : "from-ink/15 to-ink/15"} ${dims}`} aria-hidden>
+      <span className={`grid h-full w-full place-items-center rounded-full bg-surface ${earned ? "" : "opacity-40 grayscale"}`}>{badge.icon}</span>
+    </span>
+  );
+}
+
+/** What the player earned from a game: XP, level-up, streak, new badges, personal best. */
+export function Rewards({ gains, xpTotal }: { gains: Gains; xpTotal: number }) {
+  const levelUp = gains.levelAfter > gains.levelBefore;
+  const celebrate = levelUp || gains.newBadges.length > 0 || !!gains.personalBest || gains.stars === 3;
+  const info = levelInfo(xpTotal);
+  useEffect(() => {
+    if (celebrate) play("win");
+  }, [celebrate]);
+  return (
+    <section className="card space-y-4 animate-slide-up" aria-labelledby="rewards">
+      <Confetti fire={celebrate} />
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <h2 id="rewards" className="text-xl font-bold">
+          +{gains.xp} XP
+        </h2>
+        <p className="text-sm muted">
+          🔥 {gains.streak}-day streak{gains.usedFreeze ? " (your weekly free pass covered a missed day)" : ""}
+        </p>
+      </div>
+      {gains.breakdown.length > 0 && (
+        <ul className="space-y-1 text-sm">
+          {gains.breakdown.map((b) => (
+            <li key={b.label} className="flex justify-between">
+              <span className="muted">{b.label}</span>
+              <span className="font-semibold">+{b.xp}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      <div>
+        <div className="mb-1 flex justify-between text-xs font-semibold">
+          <span className={levelUp ? "text-royal-ink" : ""}>{levelUp ? `Level up! Level ${info.level}: ${info.title}` : `Level ${info.level}: ${info.title}`}</span>
+          <span className="muted">
+            {info.xpIntoLevel}/{info.xpForNext} XP
+          </span>
+        </div>
+        <div className="h-2.5 overflow-hidden rounded-full bg-ink/10" role="progressbar" aria-valuenow={info.percent} aria-valuemin={0} aria-valuemax={100} aria-label="Progress to next level">
+          <div className="h-full rounded-full bg-gradient-to-r from-gold to-royal transition-all duration-700" style={{ width: `${info.percent}%` }} />
+        </div>
+      </div>
+      {gains.personalBest && <p className="rounded-xl bg-royal-soft px-4 py-2 text-sm font-semibold text-royal-ink">🏅 {gains.personalBest}</p>}
+      {gains.newBadges.length > 0 && (
+        <div>
+          <p className="label">New badge{gains.newBadges.length > 1 ? "s" : ""}</p>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {gains.newBadges.map((b) => (
+              <li key={b.id} className="flex items-center gap-3 rounded-xl bg-ink/5 p-3 animate-pop-in">
+                <BadgeIcon badge={b} />
+                <span>
+                  <span className="block font-semibold">{b.name}</span>
+                  <span className="text-sm muted">{b.description}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <Link href="/progress" className="mt-3 inline-block text-sm font-semibold underline">
+            See all your badges
+          </Link>
+        </div>
+      )}
+    </section>
+  );
+}

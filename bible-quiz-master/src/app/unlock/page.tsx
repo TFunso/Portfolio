@@ -44,13 +44,13 @@ export default function UnlockPage() {
     <div className="mx-auto max-w-lg space-y-6">
       <div>
         <h1 className="text-3xl font-bold">Unlock the full question bank</h1>
-        <p className="mt-2 text-navy/75">Your access code is on the last page of the ebook, or in your purchase email. It looks like BQM-XXXXXX-XXXXXXXX.</p>
+        <p className="mt-2 text-ink/75">Your access code is on the last page of the ebook, or in your purchase email. It looks like BQM-XXXXXX-XXXXXXXX.</p>
       </div>
 
       {me?.plan === "premium" ? (
         <div className="card space-y-3">
-          <p className="font-semibold text-green-700">Full access is active on this device.</p>
-          {me.expiresAt && <p className="text-sm text-navy/70">Access until {new Date(me.expiresAt).toLocaleDateString()}.</p>}
+          <p className="font-semibold text-ok">Full access is active on this device.</p>
+          {me.expiresAt && <p className="text-sm text-ink/70">Access until {new Date(me.expiresAt).toLocaleDateString()}.</p>}
           <div className="flex gap-3">
             <Link href="/generate" className="btn-primary">Build a quiz</Link>
             <button className="btn-ghost" onClick={signOut}>Remove from this device</button>
@@ -60,15 +60,15 @@ export default function UnlockPage() {
         <form onSubmit={submit} className="card space-y-4">
           <label className="block">
             <span className="label">Access code</span>
-            <input value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} required autoComplete="off" spellCheck={false} placeholder="BQM-XXXXXX-XXXXXXXX" className="w-full rounded-lg border border-navy/20 px-4 py-3 font-mono text-lg tracking-wider" />
+            <input value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} required autoComplete="off" spellCheck={false} placeholder="BQM-XXXXXX-XXXXXXXX" className="field px-4 py-3 font-mono text-lg tracking-wider" />
           </label>
           <button className="btn-gold w-full" disabled={busy || !code.trim()}>{busy ? "Checking…" : "Unlock"}</button>
-          {msg && <p role="status" className={msg.ok ? "text-green-700" : "text-red-700"}>{msg.text}</p>}
+          {msg && <p role="status" className={msg.ok ? "text-ok" : "text-bad"}>{msg.text}</p>}
         </form>
       )}
 
-      <div className="card text-sm text-navy/75">
-        <h2 className="font-sans text-base font-semibold text-navy">What you get</h2>
+      <div className="card text-sm text-ink/75">
+        <h2 className="font-sans text-base font-semibold text-ink">What you get</h2>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>Every question in the bank, not just the free sample</li>
           <li>Quizzes of up to 100 questions</li>
