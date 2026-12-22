@@ -1,5 +1,7 @@
 /**
- * npm run pdf -- [--paper letter|a4|both] [--verified-only] [--code BQM-...] [--url https://...] [--publisher "Name"]
+ * npm run pdf -- [--paper letter|a4|both] [--verified-only] [--code BQM-...] [--online] [--url https://...] [--publisher "Name"]
+ *
+ * --online: the edition downloaded from the website, whose buyers already have Premium on their account.
  *
  * Builds the ebook "The Ultimate Bible Quiz Collection" and a separate answer key from
  * src/data/questions.json (run "npm run bank:build" first). Output: dist/ebook/.
@@ -24,6 +26,7 @@ const arg = (name: string) => {
 const verifiedOnly = process.argv.includes("--verified-only");
 const papers = (arg("paper") ?? "both") === "both" ? (["letter", "a4"] as const) : ([arg("paper")] as ("letter" | "a4")[]);
 const accessCode = arg("code");
+const online = process.argv.includes("--online");
 const appUrl = arg("url");
 const publisher = arg("publisher") ?? "Bible Quiz Master";
 const year = new Date().getFullYear();
@@ -183,7 +186,9 @@ function ebookHtml(paper: "letter" | "a4", pages: Sections | null) {
     <h1>Keep quizzing on your phone</h1>
     <p>Generate new quizzes from the full question bank, take them timed or untimed, and read the verse behind every answer.</p>
     ${appUrl ? `<p><b>${esc(appUrl)}</b></p>` : ""}
-    ${accessCode ? `<p>Your access code:</p><div class="code">${esc(accessCode)}</div><p class="small">Enter it on the Unlock page. Please do not share it.</p>` : `<p class="small">Your personal access code was sent with your purchase receipt.</p>`}
+    ${accessCode ? `<p>Your access code:</p><div class="code">${esc(accessCode)}</div><p class="small">Enter it on the Unlock page. Please do not share it.</p>` : online
+      ? `<p class="small">Your Premium year is already on your account: sign in with the email you bought with.</p>`
+      : `<p class="small">Your personal access code was sent with your purchase receipt.</p>`}
   </section>
   </body></html>`;
 }

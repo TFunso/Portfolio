@@ -51,9 +51,9 @@ Redeploy, open `/account`, sign in with an email listed in `ADMIN_EMAILS`, then 
 ### Ebook downloads (optional)
 To deliver the PDF to buyers of **Ebook + Premium** or **Church**:
 1. **Storage → New bucket** named `ebooks`, **private** (leave "Public bucket" off).
-2. Upload the PDF made by `npm run pdf`, e.g. `bible-quiz-collection.pdf`.
+2. Build the edition you sell with `npm run pdf -- --verified-only --online --paper letter --url bible-quiz-master.vercel.app --publisher "The Abiding Year"` (only human-verified questions; without `--verified-only` every page says REVIEW COPY), then upload `dist/ebook/ultimate-bible-quiz-collection-letter.pdf`.
 3. In Vercel set `EBOOK_FILE=bible-quiz-collection.pdf` (and `EBOOK_BUCKET` if you named the bucket differently).
-Buyers then see **Download the PDF** on their Account page. Each download link works for 5 minutes.
+Buyers then see **Download the PDF** on their Account page. Each download link works for 5 minutes. Until `EBOOK_FILE` is set, the site doesn't sell Ebook + Premium and doesn't list the ebook in Church; refunded purchases can't download it.
 
 ---
 

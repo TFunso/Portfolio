@@ -8,7 +8,7 @@ import { adminEnabled, adminSupabase, currentUser, roleOf, type SessionUser } fr
 async function ownsEbook(user: SessionUser | null): Promise<boolean> {
   const db = adminSupabase();
   if (!user || !db || !process.env.EBOOK_FILE) return false;
-  const { data } = await db.from("purchases").select("product").eq("user_id", user.id);
+  const { data } = await db.from("purchases").select("product").eq("user_id", user.id).is("refunded_at", null);
   return (data ?? []).some((p) => isProduct(p.product) && PRODUCTS[p.product].ebook);
 }
 

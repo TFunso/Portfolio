@@ -17,6 +17,9 @@ export const priceId = (p: ProductId) => process.env[PRODUCTS[p].env] ?? "";
 
 export const paymentsEnabled = () => Boolean(process.env.STRIPE_SECRET_KEY);
 
+/** The ebook is sold only once its PDF is uploaded and EBOOK_FILE names it (docs/SETUP.md). */
+export const ebookReady = () => Boolean(process.env.EBOOK_FILE);
+
 /**
  * Managed Payments: Stripe is the merchant of record and handles sales tax/VAT, fraud,
  * disputes and buyer support. Turn on only after Stripe approves the account for it

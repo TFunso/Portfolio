@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { FREE_LIMITS, PREMIUM_LIMITS, CHURCH_LIMITS } from "@/lib/access";
 import { LEVELS } from "@/lib/adventure";
 import { bankStats } from "@/lib/server-bank";
-import { livePrices, managedPayments, paymentsEnabled } from "@/lib/stripe";
+import { ebookReady, livePrices, managedPayments, paymentsEnabled } from "@/lib/stripe";
 import { adminEnabled } from "@/lib/supabase/server";
 import { BuyButton } from "./BuyButton";
 
@@ -45,7 +45,7 @@ export default async function Pricing() {
         "Everything in Premium",
         `Live competitions for up to ${CHURCH_LIMITS.maxPlayers} players, with teams`,
         "Class quizzes with a results sheet",
-        "The printable ebook for your teachers",
+        ...(ebookReady() ? ["The printable ebook for your teachers"] : []),
       ],
     },
   ];
@@ -84,10 +84,11 @@ export default async function Pricing() {
       <section className="card grid items-center gap-6 md:grid-cols-[1fr_auto]">
         <div>
           <h2 className="text-2xl font-bold">The ebook</h2>
-          <p className="mt-1 muted">A printable book of quizzes with answer keys and Bible references, for Sunday school, small groups and family devotions. Every copy includes a code that unlocks Premium for a year.</p>
+          <p className="mt-1 muted">A printable book of quizzes with answer keys and Bible references, for Sunday school, small groups and family devotions. Buy it here and it comes with a year of Premium on your account; printed copies include a code that unlocks Premium.</p>
+          {!ebookReady() && <p className="mt-2 text-sm font-semibold">Coming soon.</p>}
         </div>
         <div className="flex min-w-56 flex-col gap-2">
-          {prices.bundle && <><p className="text-center"><span className="font-serif text-3xl font-bold">{prices.bundle.display}</span> <span className="text-sm muted">ebook + Premium</span></p><BuyButton product="bundle" label="Get the ebook" /></>}
+          {prices.bundle && ebookReady() && <><p className="text-center"><span className="font-serif text-3xl font-bold">{prices.bundle.display}</span> <span className="text-sm muted">ebook + Premium</span></p><BuyButton product="bundle" label="Get the ebook" /></>}
           <Link href="/unlock" className="btn-ghost">I have a code</Link>
         </div>
       </section>

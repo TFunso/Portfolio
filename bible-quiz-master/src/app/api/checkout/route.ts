@@ -1,6 +1,6 @@
 import type { NextRequest } from "next/server";
 import { fail, json, readJson, sameOrigin } from "@/lib/http";
-import { PRODUCTS, isProduct, managedPayments, priceId, stripe } from "@/lib/stripe";
+import { PRODUCTS, ebookReady, isProduct, managedPayments, priceId, stripe } from "@/lib/stripe";
 import { currentUser } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
@@ -21,6 +21,7 @@ export async function POST(req: NextRequest) {
   const product = body.product;
   const price = priceId(product);
   if (!price) return fail("This option isn't available yet.", 503);
+  if (product === "bundle" && !ebookReady()) return fail("The ebook isn't available yet.", 503);
 
   const origin = req.nextUrl.origin;
   try {
