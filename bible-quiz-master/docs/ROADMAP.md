@@ -7,7 +7,7 @@ Status of the Bible Quiz Master master prompt, stage by stage. The first release
 - [x] Application structure (Next.js 14, TypeScript, Tailwind, mobile-first, installable PWA with offline fallback)
 - [x] Question schema: reference, book, chapter, verses, testament, type, difficulty, category, age groups, answer, accepted answers, options, evidence, KJV text, status, reviewer, review date, content fingerprint
 - [x] Verification workflow: automatic KJV check → human review → verified; edits after approval send a question back for review
-- [x] Question bank: 314 questions covering all 66 books, 16 categories, 5 formats, 3 difficulty levels (68 advanced)
+- [x] Question bank: 519 questions covering all 66 books, 16 categories, 5 formats, 3 difficulty levels (106 advanced)
 - [x] Quiz generator: books, testament, topics, difficulty, format, audience, length (5 to 100), time limit, feedback timing, seeded randomization; reports shortfalls instead of inventing questions
 - [x] Quiz experience: progress, timer, immediate or end-of-quiz feedback, verse after each answer, score, breakdown by topic, review of every answer, retake, new questions with the same choices, shareable link, keyboard and screen-reader labels
 - [x] Daily quiz (same 10 questions for everyone each day)
@@ -21,36 +21,45 @@ Status of the Bible Quiz Master master prompt, stage by stage. The first release
 - [ ] Topic workbooks (Women of the Bible, Life of Jesus, ...) and competition packs: same generator with filters; add `--category` / `--difficulty` options to `scripts/build-pdf.ts`
 - [ ] Children's edition with larger type
 
-## Stage 3: Learning features (next)
+## Stage 3: Learning and games (done)
 
-Needs a database and accounts. Recommended: Supabase (Postgres, Auth, Row Level Security; free tier).
-- [ ] Accounts with roles: guest, free, premium, teacher, church organizer, admin
-- [ ] One-time redemption of access codes (fixes code sharing)
-- [ ] Saved quizzes and results, progress by book and topic, weak-area practice
-- [ ] Flashcards, verse memorization, saved questions
+- [x] Theme: purple and gold palette, dark mode, large text, reduced motion, optional sounds
+- [x] Player profile: audience (children, teens, adults, mixed) separate from knowledge level (5 levels)
+- [x] Progress on the device: XP and levels, streaks with a weekly free pass, 25 badges, topic strengths, history, personal bests, printable certificates
+- [x] Adaptive suggestion after each quiz (under 50% step down, 50–69 stay, 70–84 mix in harder, 85+ level up)
+- [x] Bible Adventure (8 levels, 80% to pass, stars), Jacob's Ladder (15 rungs, 4 lifelines), Speed Challenge, Smart Practice, Family Bible Night, challenge-a-friend links
+- [x] Verse Master: 105 KJV memory verses, fill the gap, put in order, match the reference
+- [ ] Flashcards and saved questions
+- [ ] Reading plans tied to Adventure levels
 
-## Stage 4: Church competition mode
+## Stage 4: Accounts and church tools (done; switches on with Supabase)
 
-- [ ] Host creates a competition and gets a join code; players answer on their phones
-- [ ] Server-controlled question order and timing, answers hidden until revealed
-- [ ] Individual and team scoring, rounds (timed, rapid-fire, elimination, tie-breakers), projector view, leaderboard, export results
-- Needs realtime messaging (Supabase Realtime or similar).
+- [x] Email sign-in links and codes (no passwords), progress synced and merged across devices, account deletion
+- [x] One-time ebook codes: linked to one account, limited devices without one, can be revoked
+- [x] Roles: player, reviewer, admin. Admin dashboard (totals, problem reports, most-missed questions, team roles). Web review queue
+- [x] Live competitions: join code, phones as buzzers, projector view, server-timed questions, answers hidden until reveal, speed scoring, teams, removing players, player caps by plan
+- [x] Class quizzes: one link for students, scored on the server, results table, CSV, question-by-question percentages
+- [ ] Competition rounds (rapid-fire, elimination, tie-breakers) and exporting competition results
+- [ ] Realtime updates instead of polling (Supabase Realtime) for very large events
 
 ## Stage 5: Commercial
 
-- [x] Access codes for the ebook + app bundle (signed codes, httpOnly cookie, server-side checks)
-- [ ] Stripe Checkout with webhooks (unlock only after a verified webhook, never from the browser)
-- [ ] Store pages for the ebook range, pricing page
-- Simplest start: sell the PDF on Gumroad, Payhip or Shopify and deliver an access code from `npm run codes` with each sale.
+- [x] Access codes for the ebook + app bundle
+- [x] Pricing page with live prices from Stripe; Stripe Checkout; signed webhook grants access; replay-safe; price check
+- [x] Ebook download for buyers (private storage, 5-minute links)
+- [x] Privacy and terms pages
+- [ ] Your refund policy (add it to the Terms page)
+- [ ] Topic workbooks and a children's edition as separate products
 
 ## Stage 6: Production readiness
 
-- [x] Unit tests (bank checks, generator, answer checking, codes), CI on every push, security headers
-- [ ] Admin web dashboard for questions (today: text files + review tool)
-- [ ] Rate limiting with a shared store, error monitoring, privacy policy and terms pages
+- [x] Unit tests, CI, security headers; row level security with no public access; same-origin checks on writes; rate limits
+- [x] End-to-end tests run locally against Supabase's own auth server, PostgREST and stripe-mock
+- [ ] Shared rate limiting (e.g. Upstash) and error monitoring (e.g. Sentry)
 
 ## Content
 
-- [ ] Grow to 500 verified questions (first paid release), then 3,000
+- [x] Grow the bank past 500 questions
+- [ ] Human-review 500 questions (first paid release), then grow to 3,000
 - [x] Cover all 66 books
-- [ ] More `hard` questions for competitions (68 so far)
+- [ ] More `hard` questions for competitions (106 so far)

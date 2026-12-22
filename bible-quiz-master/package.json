@@ -11,6 +11,7 @@
     "test": "vitest run",
     "bank:build": "tsx scripts/build-bank.ts && tsx scripts/build-verses.ts",
     "bank:review": "tsx scripts/review.ts",
+    "bank:pull-reviews": "tsx scripts/pull-reviews.ts",
     "bank:export-csv": "tsx scripts/export-csv.ts",
     "bank:import-csv": "tsx scripts/import-csv.ts",
     "pdf": "tsx scripts/build-pdf.ts",

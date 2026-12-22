@@ -11,7 +11,7 @@ export interface Me {
   expiresAt?: string;
   source?: "code" | "account";
   limits: Limits;
-  user: { email: string; role: "player" | "reviewer" | "admin" } | null;
+  user: { email: string; role: "player" | "reviewer" | "admin"; ebook: boolean } | null;
   features: { accounts: boolean; payments: boolean };
 }
 

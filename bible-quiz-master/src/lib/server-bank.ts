@@ -51,5 +51,7 @@ export function bankStats() {
     verified: live.filter((q) => q.status === "verified").length,
     books: new Set(live.map((q) => q.book)).size,
     verses: memoryVerses.length,
+    freeQuestions: live.filter(inFreeSample).length,
+    freeVerses: memoryVerses.filter((v) => v.free).length,
   };
 }

@@ -39,7 +39,7 @@ export default function GeneratePage() {
   const set = (patch: Partial<QuizSettings>) => setS((prev) => ({ ...prev, ...patch }));
   const maxQ = me?.limits.maxQuestions ?? 10;
   const books = BOOKS.filter((b) => s.testament === "all" || b.testament === s.testament);
-  const go = (path: "/quiz" | "/print") => {
+  const go = (path: "/quiz" | "/print" | "/class") => {
     const seed = Math.floor(Math.random() * 1_000_000_000) + 1;
     router.push(`${path}?${settingsToQuery({ ...s, books: s.books.filter((b) => books.some((x) => x.name === b)), seed })}`);
   };
@@ -112,7 +112,7 @@ export default function GeneratePage() {
       <div className="flex flex-col gap-3 sm:flex-row">
         <button type="button" className="btn-primary" onClick={() => go("/quiz")}>Start quiz</button>
         <button type="button" className="btn-ghost" onClick={() => go("/print")}>Print quiz + answer sheet</button>
-        <Link href="/class" className="btn-ghost">Set as a class quiz</Link>
+        <button type="button" className="btn-ghost" onClick={() => go("/class")}>Set as a class quiz</button>
       </div>
     </div>
   );

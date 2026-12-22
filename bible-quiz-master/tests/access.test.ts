@@ -20,7 +20,7 @@ describe("access codes", () => {
 describe("entitlement tokens", () => {
   it("round-trip a premium plan", () => {
     const expiresAt = new Date(Date.now() + 86400_000).toISOString();
-    expect(readToken(createToken({ plan: "premium", expiresAt }))).toEqual({ plan: "premium", expiresAt });
+    expect(readToken(createToken({ plan: "premium", expiresAt }))).toEqual({ plan: "premium", expiresAt, source: "code" });
   });
   it("fall back to free when expired, missing or tampered with", () => {
     expect(readToken(createToken({ plan: "premium", expiresAt: "2000-01-01T00:00:00Z" }))).toEqual({ plan: "free" });

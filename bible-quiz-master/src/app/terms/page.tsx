@@ -1,0 +1,29 @@
+import type { Metadata } from "next";
+import { CONTACT_EMAIL } from "@/lib/contact";
+
+export const metadata: Metadata = { title: "Terms" };
+
+export default function Terms() {
+  return (
+    <article className="mx-auto max-w-2xl space-y-5">
+      <h1 className="text-3xl font-bold">Terms of use</h1>
+      <p className="muted">Last updated December 2026.</p>
+
+      <h2 className="text-xl font-bold">Using the site</h2>
+      <p>Bible Quiz Master is for learning and fellowship. Please be kind in names you type in competitions and class quizzes; we may remove names that aren&apos;t.</p>
+
+      <h2 className="text-xl font-bold">Purchases</h2>
+      <p>Premium and Church are one-time payments that give access for one year from purchase. Nothing renews automatically. Premium is for an individual or household; Church is for a church, school or group, including use in classes and events.</p>
+      <p>Ebook codes are for the buyer. A code works on a few devices, or on every device when linked to an account. Codes shared publicly may be turned off.</p>
+      <p>{CONTACT_EMAIL ? <>If something isn&apos;t right with a purchase, contact <a className="underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</> : "If something isn't right with a purchase, contact us using the details on your receipt."}</p>
+
+      <h2 className="text-xl font-bold">Content</h2>
+      <p>Scripture quotations are from the King James Version. Questions are written to match the cited verses and are checked against the KJV text, but mistakes can happen: please report any you find. Interpretations of Scripture differ between traditions; questions stick to what the text says.</p>
+      <p>The questions, quizzes, ebook and app are protected by copyright. Churches and families may print quizzes for their own groups; please don&apos;t resell or republish them.</p>
+      <p>Certificates recognize personal achievement in the app. They are not academic or ministry qualifications.</p>
+
+      <h2 className="text-xl font-bold">The service</h2>
+      <p>We work to keep the site available and your progress safe, but the service is provided as it is, without guarantees. Progress kept only on a device can be lost if the browser&apos;s data is cleared; create an account or a backup to keep it.</p>
+    </article>
+  );
+}
