@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
 interface Data {
-  counts: { players: number; saved: number; paid: number; purchases: number; openReports: number; webReviews: number };
+  counts: { players: number; saved: number; paid: number; purchases: number; refunds: number; openReports: number; webReviews: number };
   revenue: Record<string, number>;
   bank: { total: number; verified: number };
   reports: { id: number; question_id: string; message: string; created_at: string; reference?: string; question?: string; answer?: string }[];
@@ -43,7 +43,7 @@ export default function AdminPage() {
     <div className="space-y-6">
       <h1 className="text-3xl font-bold">Admin</h1>
       <section className="grid grid-cols-2 gap-3 md:grid-cols-4" aria-label="Totals">
-        {[["Accounts", data.counts.players], ["Paid accounts", data.counts.paid], ["Purchases (last 500)", `${data.counts.purchases} · ${money}`], ["Verified questions", `${data.bank.verified}/${data.bank.total}`]].map(([k, v]) => (
+        {[["Accounts", data.counts.players], ["Paid accounts", data.counts.paid], ["Purchases (last 500)", `${data.counts.purchases} · ${money}${data.counts.refunds ? ` (${data.counts.refunds} refunded)` : ""}`], ["Verified questions", `${data.bank.verified}/${data.bank.total}`]].map(([k, v]) => (
           <div key={k as string} className="card p-4"><p className="text-xs muted">{k}</p><p className="text-xl font-bold">{v}</p></div>
         ))}
       </section>

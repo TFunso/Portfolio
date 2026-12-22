@@ -27,7 +27,7 @@ export async function GET() {
     count("profiles"),
     count("progress"),
     count("entitlements", (q) => q.or(`expires_at.is.null,expires_at.gt.${now}`)),
-    db.from("purchases").select("product, amount_total, currency, created_at").order("created_at", { ascending: false }).limit(500),
+    db.from("purchases").select("product, amount_total, currency, created_at, refunded_at").order("created_at", { ascending: false }).limit(500),
     db.from("question_reports").select("id, question_id, message, created_at").eq("resolved", false).order("created_at", { ascending: false }).limit(50),
     count("question_reviews"),
   ]);
@@ -41,11 +41,13 @@ export async function GET() {
   const staffWithEmail = await Promise.all(
     (staff ?? []).map(async (p) => ({ ...p, email: (await db.auth.admin.getUserById(p.id)).data.user?.email ?? "" })),
   );
+  const kept = (purchases.data ?? []).filter((p) => !p.refunded_at);
+  const refunds = (purchases.data?.length ?? 0) - kept.length;
   const revenue: Record<string, number> = {};
-  for (const p of purchases.data ?? []) if (p.amount_total) revenue[p.currency ?? "usd"] = (revenue[p.currency ?? "usd"] ?? 0) + p.amount_total;
+  for (const p of kept) if (p.amount_total) revenue[p.currency ?? "usd"] = (revenue[p.currency ?? "usd"] ?? 0) + p.amount_total;
 
   return json({
-    counts: { players, saved, paid, purchases: purchases.data?.length ?? 0, openReports: openReports.data?.length ?? 0, webReviews: reviews },
+    counts: { players, saved, paid, purchases: kept.length, refunds, openReports: openReports.data?.length ?? 0, webReviews: reviews },
     revenue,
     bank: { total: bank.filter((q) => q.status !== "rejected").length, verified: bank.filter((q) => q.status === "verified").length },
     reports: (openReports.data ?? []).map((r) => ({ ...r, ...brief(r.question_id) })),

@@ -16,7 +16,7 @@ All settings go in **Vercel → your project → Settings → Environment Variab
 
 ### Create the project
 1. Go to supabase.com → **New project**. Pick a region near your players and save the database password somewhere safe.
-2. When it's ready: **SQL Editor → New query**, paste all of `supabase/migrations/0001_init.sql`, and press **Run**. It should finish with "Success. No rows returned".
+2. When it's ready: **SQL Editor → New query**, paste all of `supabase/migrations/0001_init.sql`, and press **Run**. It should finish with "Success. No rows returned". Then do the same with each later file in that folder, in number order (`0002_refunds.sql`, ...).
    This creates the tables, turns on row level security for every table, and adds no public access rules. The browser can't read or change any table; everything goes through the site's own server code.
 
 ### Copy the keys into Vercel
@@ -70,7 +70,8 @@ Do this after Supabase: purchases are saved to accounts.
 3. **Developers → API keys**: copy the **Secret key** (`sk_test_...`).
 4. **Developers → Webhooks → Add endpoint**:
    - URL: `https://bible-quiz-master.vercel.app/api/stripe/webhook`
-   - Events: `checkout.session.completed`, `checkout.session.async_payment_succeeded` and `checkout.session.async_payment_failed`
+   - Events: `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `checkout.session.async_payment_failed`, `charge.refunded` and `charge.dispute.closed`
+   - A full refund, or a dispute the buyer wins, removes the year that purchase added (partial refunds keep access). The admin page leaves refunded sales out of revenue.
    - Copy the **Signing secret** (`whsec_...`).
 5. In Vercel:
 

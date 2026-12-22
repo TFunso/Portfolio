@@ -25,6 +25,9 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "bad signature" }, { status: 400 });
   }
 
+  if (event.type === "charge.refunded" || event.type === "charge.dispute.closed") {
+    return takeBack(s, db, event);
+  }
   if (event.type !== "checkout.session.completed" && event.type !== "checkout.session.async_payment_succeeded") {
     // Includes checkout.session.async_payment_failed: nothing was granted, so nothing to undo.
     return NextResponse.json({ received: true });
@@ -62,4 +65,37 @@ export async function POST(req: NextRequest) {
   // A 500 makes Stripe retry later, so a database hiccup doesn't lose a purchase.
   if (error) return NextResponse.json({ error: "could not record" }, { status: 500 });
   return NextResponse.json({ received: true });
+}
+
+/**
+ * A full refund, or a dispute the buyer won, takes the purchase's year back. Partial refunds keep
+ * access (a goodwill discount). Like the grant, everything is read fresh from Stripe first.
+ */
+async function takeBack(s: Stripe, db: NonNullable<ReturnType<typeof adminSupabase>>, event: Stripe.Event) {
+  let chargeId: string;
+  let reason: string;
+  try {
+    if (event.type === "charge.dispute.closed") {
+      const dispute = await s.disputes.retrieve((event.data.object as Stripe.Dispute).id);
+      if (dispute.status !== "lost") return NextResponse.json({ received: true, kept: dispute.status });
+      chargeId = typeof dispute.charge === "string" ? dispute.charge : dispute.charge.id;
+      reason = "dispute lost";
+    } else {
+      chargeId = (event.data.object as Stripe.Charge).id;
+      reason = "refunded";
+    }
+    const charge = await s.charges.retrieve(chargeId);
+    if (reason === "refunded" && !charge.refunded) return NextResponse.json({ received: true, kept: "partial refund" });
+    const pi = typeof charge.payment_intent === "string" ? charge.payment_intent : charge.payment_intent?.id;
+    if (!pi) return NextResponse.json({ received: true, ignored: "no payment" });
+    const sessions = await s.checkout.sessions.list({ payment_intent: pi, limit: 1 });
+    const session = sessions.data[0];
+    if (!session) return NextResponse.json({ received: true, ignored: "not a checkout" });
+    const { data, error } = await db.rpc("revoke_purchase", { p_session: session.id, p_days: ACCESS_DAYS, p_reason: reason });
+    if (error) return NextResponse.json({ error: "could not revoke" }, { status: 500 });
+    return NextResponse.json({ received: true, result: data });
+  } catch {
+    // Stripe retries on 500, so a brief outage doesn't leave access in place.
+    return NextResponse.json({ error: "could not load from Stripe" }, { status: 500 });
+  }
 }
