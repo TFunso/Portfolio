@@ -20,7 +20,7 @@ describe("summarizeCompletions", () => {
   });
 
   it("ranks games and orders score ranges", () => {
-    expect(s.byGame).toEqual([{ game: "daily", count: 5 }, { game: "adventure", count: 4 }, { game: "quiz", count: 1 }]);
+    expect(s.byGame.map(({ game, count }) => ({ game, count }))).toEqual([{ game: "daily", count: 5 }, { game: "adventure", count: 4 }, { game: "quiz", count: 1 }]);
     expect(s.byBand.map((b) => b.band)).toEqual(["80-100%", "60-79%", "40-59%", "0-39%"]);
   });
 

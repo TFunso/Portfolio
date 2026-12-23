@@ -41,7 +41,9 @@ export async function GET() {
   // Finished-game counters (migration 0003). null means the table isn't there yet.
   const since30 = new Date(Date.now() - 29 * 86_400_000).toISOString().slice(0, 10);
   const { data: completionRows, error: completionError } = await db.from("game_completions").select("day, game, band, first_game, count").gte("day", since30).limit(5000);
-  const completions = completionError ? null : summarizeCompletions(completionRows ?? []);
+  // Started / returned counters (migration 0004). If that table is missing, those numbers show as zero.
+  const { data: usageRows } = await db.from("usage_counts").select("day, event, game, count").gte("day", since30).limit(5000);
+  const completions = completionError ? null : summarizeCompletions(completionRows ?? [], new Date(), usageRows ?? []);
   const { data: staff } = await db.from("profiles").select("id, display_name, role").neq("role", "player").limit(50);
   const staffWithEmail = await Promise.all(
     (staff ?? []).map(async (p) => ({ ...p, email: (await db.auth.admin.getUserById(p.id)).data.user?.email ?? "" })),

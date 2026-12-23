@@ -1,10 +1,15 @@
 /** Turns the anonymous game_completions counters into the Admin page summary. */
 export interface CompletionRow { day: string; game: string; band: string; first_game: boolean; count: number }
 
+export interface UsageRow { day: string; event: string; game: string; count: number }
+
 export interface CompletionSummary {
   last7: { finished: number; firstGames: number };
   last30: { finished: number; firstGames: number };
-  byGame: { game: string; count: number }[];
+  /** started: first answer given; percent: finished / started, null when nothing was counted as started. */
+  byGame: { game: string; count: number; started: number; percent: number | null }[];
+  /** Players who came back within 7 days of their first game, against first games in the same 30 days. */
+  returning: { players: number; firstGames: number; percent: number | null };
   byBand: { band: string; count: number }[];
   byDay: { day: string; finished: number; firstGames: number }[];
 }
@@ -26,7 +31,7 @@ const BAND_ORDER = ["80-100%", "60-79%", "40-59%", "0-39%", "no score"];
 const dayKey = (d: Date) => d.toISOString().slice(0, 10);
 
 /** `rows` should cover the last 30 days; `now` is injectable for tests. Days are UTC. */
-export function summarizeCompletions(rows: CompletionRow[], now = new Date()): CompletionSummary {
+export function summarizeCompletions(rows: CompletionRow[], now = new Date(), usage: UsageRow[] = []): CompletionSummary {
   const start = (days: number) => dayKey(new Date(now.getTime() - (days - 1) * 86_400_000));
   const from7 = start(7);
   const from30 = start(30);
@@ -43,10 +48,24 @@ export function summarizeCompletions(rows: CompletionRow[], now = new Date()): C
     const day = dayKey(new Date(now.getTime() - (13 - i) * 86_400_000));
     return { day, ...total(recent.filter((r) => r.day === day)) };
   });
+  const usage30 = usage.filter((u) => u.day >= from30);
+  const started = new Map<string, number>();
+  for (const u of usage30) if (u.event === "started") started.set(u.game, (started.get(u.game) ?? 0) + u.count);
+  const names = new Set([...games.keys(), ...started.keys()]);
+  const pct = (a: number, b: number) => (b > 0 ? Math.min(100, Math.round((a / b) * 100)) : null);
+  const last30 = total(recent);
+  const returned = usage30.filter((u) => u.event === "returned").reduce((n, u) => n + u.count, 0);
   return {
     last7: total(recent.filter((r) => r.day >= from7)),
-    last30: total(recent),
-    byGame: [...games.entries()].map(([game, count]) => ({ game, count })).sort((a, b) => b.count - a.count),
+    last30,
+    byGame: [...names]
+      .map((game) => {
+        const count = games.get(game) ?? 0;
+        const s = started.get(game) ?? 0;
+        return { game, count, started: s, percent: pct(count, s) };
+      })
+      .sort((a, b) => b.count - a.count || b.started - a.started),
+    returning: { players: returned, firstGames: last30.firstGames, percent: pct(returned, last30.firstGames) },
     byBand: BAND_ORDER.filter((b) => bands.has(b)).map((band) => ({ band, count: bands.get(band)! })),
     byDay,
   };

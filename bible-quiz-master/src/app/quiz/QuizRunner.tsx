@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { markStarted } from "@/lib/analytics";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { ChallengeFriend, Recommendation } from "@/components/AfterGame";
@@ -86,13 +87,14 @@ export function QuizRunner() {
   const choose = useCallback(
     (value: string) => {
       if (!q || (immediate && checked[q.id])) return;
+      markStarted(isDaily ? "daily" : "quiz");
       setAnswers((a) => ({ ...a, [q.id]: value }));
       if (immediate) {
         setChecked((c) => ({ ...c, [q.id]: true }));
         play(isCorrect(q, value) ? "correct" : "wrong");
       }
     },
-    [q, immediate, checked],
+    [q, immediate, checked, isDaily],
   );
 
   const next = () => {

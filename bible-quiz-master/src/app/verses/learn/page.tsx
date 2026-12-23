@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { markStarted } from "@/lib/analytics";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
@@ -76,6 +77,7 @@ function Learn() {
             round={steps[step]}
             reference={verse.ref}
             onDone={(ok) => {
+              markStarted("verse");
               setResults((r) => [...r, ok]);
               setStep((s) => s + 1);
             }}

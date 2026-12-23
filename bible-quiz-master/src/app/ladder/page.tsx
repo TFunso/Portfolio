@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { markStarted } from "@/lib/analytics";
 import { useEffect, useRef, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { QuestionView } from "@/components/QuestionView";
@@ -92,6 +93,7 @@ export default function LadderPage() {
 
   const answer = (v: string) => {
     if (!q || given !== undefined) return;
+    markStarted("ladder");
     const ok = isCorrect(q, v);
     if (!ok && secondArmed) {
       setSecondArmed(false);
