@@ -21,3 +21,6 @@ returns void language sql security definer set search_path = public as $$
 $$;
 
 revoke all on function public.record_completion(text, text, boolean) from public, anon, authenticated;
+-- The server key must keep access (some projects don't grant it by default), then tell the API to see the new function.
+grant execute on function public.record_completion(text, text, boolean) to service_role;
+notify pgrst, 'reload schema';
