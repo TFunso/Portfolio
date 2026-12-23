@@ -1,4 +1,5 @@
 "use client";
+import { PremiumBadge } from "@/components/PremiumBadge";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useCallback, useEffect, useState } from "react";
@@ -125,7 +126,7 @@ function ClassPage() {
       </div>
       {me && me.plan !== "church" ? (
         <div className="card space-y-2">
-          <p>Class quizzes are part of the <strong>Church</strong> plan.</p>
+          <p><PremiumBadge plan="Church" /> Class quizzes are part of the <strong>Church</strong> plan.</p>
           <Link href="/pricing" className="btn-gold btn-sm">See plans</Link>
         </div>
       ) : fromGenerator ? (

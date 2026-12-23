@@ -239,8 +239,8 @@ export function QuizRunner() {
       </div>
 
       <div className="no-print flex flex-wrap justify-center gap-4 pt-4 text-sm text-ink/60">
-        <button className="underline" onClick={copyLink}>{copied ? "Link copied" : "Copy link to this quiz"}</button>
-        <Link className="underline" href={`/print?${query}`}>Print this quiz</Link>
+        <button className="inline-flex min-h-[44px] items-center px-2 underline" onClick={copyLink}>{copied ? "Link copied" : "Copy link to this quiz"}</button>
+        <Link className="inline-flex min-h-[44px] items-center px-2 underline" href={`/print?${query}`}>Print this quiz</Link>
       </div>
     </div>
   );

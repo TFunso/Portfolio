@@ -1,13 +1,15 @@
 "use client";
+import { PremiumBadge } from "@/components/PremiumBadge";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { useState } from "react";
 import { ProgressBar } from "@/components/ProgressBar";
 import { useProgress } from "@/components/ProgressProvider";
 import { useVerses } from "@/components/useVerses";
 import { LEVELS } from "@/lib/adventure";
-import { masteredVerseCount, nextAdventureLevel, passedLevelCount } from "@/lib/next-step";
+import { masteredVerseCount, nextAdventureLevel, nextStep, passedLevelCount } from "@/lib/next-step";
 import { BOOKS, CATEGORIES } from "@/lib/catalog";
-import { KNOWLEDGE, topicInsights } from "@/lib/progress";
+import { GOALS, KNOWLEDGE, topicInsights } from "@/lib/progress";
 import { DEFAULT_SETTINGS, settingsToQuery } from "@/lib/quiz";
 import type { QuizSettings } from "@/lib/types";
 
@@ -16,6 +18,10 @@ export default function LearnPage() {
   const { progress, ready } = useProgress();
   const insights = topicInsights(progress);
   const { verses, locked } = useVerses();
+  const [seed] = useState(() => Math.floor(Math.random() * 1e9) + 1);
+  const isNew = !progress.profile.onboarded && progress.stats.games === 0;
+  const next = nextStep(progress, seed);
+  const goal = progress.profile.goal;
   const mastered = masteredVerseCount(progress);
   const verseTotal = verses ? verses.length + locked : null;
   const passed = passedLevelCount(progress);
@@ -30,6 +36,23 @@ export default function LearnPage() {
         <h1 className="text-3xl font-bold">Learn</h1>
         <p className="mt-1 muted">Study at your own pace. Every answer shows the verse it comes from.</p>
       </div>
+
+      {ready && (
+        <section className="rounded-3xl bg-brand p-6 text-on-brand sm:p-8" aria-labelledby="continue">
+          <p className="eyebrow text-gold">{isNew ? "Start here" : goal ? `Your goal: ${GOALS[goal].label}` : "Recommended for you"}</p>
+          <h2 id="continue" className="mt-2 text-2xl font-bold">{isNew ? "Start your Bible journey" : "Continue your Bible journey"}</h2>
+          <p className="mt-3 text-lg font-semibold">{next.label}</p>
+          <p className="mt-1 text-on-brand/80">{next.reason}</p>
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row">
+            <Link href={next.href} className="btn-gold">{isNew ? "Start" : "Continue"}</Link>
+            {isNew ? (
+              <Link href="/start" className="btn border border-on-brand/30 text-on-brand hover:bg-white/10">Set up in 20 seconds</Link>
+            ) : !goal ? (
+              <Link href="/settings#goal" className="btn border border-on-brand/30 text-on-brand hover:bg-white/10">Choose a learning goal</Link>
+            ) : null}
+          </div>
+        </section>
+      )}
 
       <section className="card space-y-4" aria-labelledby="journey">
         <h2 id="journey" className="text-xl font-bold">Your learning journey</h2>
@@ -67,7 +90,7 @@ export default function LearnPage() {
             <div className="mt-3">
               <p className="mb-1 text-xs font-semibold text-royal-ink">{mastered} / {verseTotal} verses mastered</p>
               <ProgressBar value={mastered} max={verseTotal} label="Memory verses mastered" />
-              {locked > 0 && <p className="mt-1 text-xs muted">{verses!.length} free · {locked} more with Premium</p>}
+              {locked > 0 && <p className="mt-1 text-xs muted">{verses!.length} free · {locked} more with <PremiumBadge /></p>}
             </div>
           )}
           <span className="btn-royal btn-sm mt-4 self-start">Start practising</span>

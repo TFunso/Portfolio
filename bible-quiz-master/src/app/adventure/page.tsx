@@ -1,4 +1,5 @@
 "use client";
+import { PremiumBadge } from "@/components/PremiumBadge";
 import Link from "next/link";
 import { useProgress } from "@/components/ProgressProvider";
 import { LEVELS } from "@/lib/adventure";
@@ -41,7 +42,7 @@ export default function AdventureMap() {
               <div className={`card flex flex-1 flex-col gap-3 py-4 sm:flex-row sm:items-center sm:justify-between ${!open ? "opacity-70" : ""}`}>
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wide muted">Level {level.id} · {level.subtitle}</p>
-                  <h2 className="text-lg font-bold">{level.title}</h2>
+                  <h2 className="text-lg font-bold">{level.title} {!level.free && <PremiumBadge />}</h2>
                   <p className="text-sm muted">{level.summary}</p>
                   {a && <p className="mt-1 text-sm"><Stars n={a.stars} /> <span className="muted">Best {a.best}%</span></p>}
                 </div>
@@ -61,7 +62,7 @@ export default function AdventureMap() {
           );
         })}
       </ol>
-      <p className="text-sm muted">Levels 1 to 3 are free. Premium unlocks levels 4 to 8.</p>
+      <p className="text-sm muted">Levels 1 to 3 are free. <PremiumBadge /> unlocks levels 4 to 8.</p>
     </div>
   );
 }

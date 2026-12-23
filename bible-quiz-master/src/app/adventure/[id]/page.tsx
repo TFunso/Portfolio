@@ -1,4 +1,5 @@
 "use client";
+import { PremiumBadge } from "@/components/PremiumBadge";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -73,7 +74,7 @@ export default function AdventureLevel() {
         <p className="muted">{level.summary}</p>
         <p className="text-sm">10 questions at {KNOWLEDGE[progress.profile.knowledge].label} level · {PASS_PERCENT}% to pass · unlimited retries</p>
         {phase === "locked" ? (
-          <div className="notice">This level is part of Premium. <Link href="/pricing" className="font-semibold underline">See plans</Link></div>
+          <div className="notice"><PremiumBadge /> This level is part of Premium. <Link href="/pricing" className="font-semibold underline">See plans</Link></div>
         ) : (
           <button className="btn-royal w-full sm:w-auto" onClick={start} disabled={phase === "loading"}>{phase === "loading" ? "Loading…" : "Begin"}</button>
         )}

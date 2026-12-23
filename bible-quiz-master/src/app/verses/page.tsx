@@ -1,4 +1,5 @@
 "use client";
+import { PremiumBadge } from "@/components/PremiumBadge";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
@@ -57,7 +58,7 @@ export default function VersesPage() {
             })}
           </ul>
           {locked > 0 && (
-            <p className="notice">{locked} more verses come with Premium. <Link href="/pricing" className="font-semibold underline">See plans</Link></p>
+            <p className="notice"><PremiumBadge /> {locked} more verses come with Premium. <Link href="/pricing" className="font-semibold underline">See plans</Link></p>
           )}
         </>
       )}

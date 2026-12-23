@@ -1,4 +1,5 @@
 "use client";
+import { PremiumBadge } from "@/components/PremiumBadge";
 import Link from "next/link";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -51,7 +52,7 @@ export default function GeneratePage() {
         <p className="mt-2 muted">Choose what to ask. Questions come only from the checked question bank, never made up on the spot.</p>
         {me && !me.paid && (
           <p className="notice mt-3">
-            Free plan: quizzes of up to 10 questions from the free sample. <Link href="/pricing" className="font-semibold underline">Upgrade</Link> for the full bank and up to 100 questions.
+            Free plan: quizzes of up to 10 questions from the free sample. <PremiumBadge /> gives you the full bank and up to 100 questions. <Link href="/pricing" className="font-semibold underline">See plans</Link>
           </p>
         )}
       </div>
