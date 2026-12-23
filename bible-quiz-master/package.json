@@ -15,6 +15,7 @@
     "bank:export-csv": "tsx scripts/export-csv.ts",
     "bank:import-csv": "tsx scripts/import-csv.ts",
     "pdf": "tsx scripts/build-pdf.ts",
+    "freebie": "tsx scripts/build-lead-magnet.ts",
     "codes": "tsx scripts/generate-codes.ts"
   },
   "dependencies": {

@@ -90,17 +90,39 @@ function checkReturn(game: string, firstGame: boolean): void {
 
 /** Call once when the app loads. A tagged link is counted once per browser tab and remembered. */
 export function trackVisit(search: string): void {
-  const from = sourceFromQuery(search);
-  if (!from) return;
-  rememberSource(from);
+  const tagged = sourceFromQuery(search);
+  if (tagged) rememberSource(tagged);
+  // A new tagged link is its own visit; otherwise one visit per tab, under the remembered source.
+  const from = tagged ?? currentSource();
+  if (!once(tagged ? `visit:${tagged.source}/${tagged.content}` : "visit")) return;
+  if (tagged) once("visit");
+  post("/api/usage", { event: "visit", from });
+}
+
+/** True the first time this browser tab asks about a key. */
+function once(key: string): boolean {
   try {
-    const key = `bqm-visit:${from.source}/${from.content}`;
-    if (sessionStorage.getItem(key)) return;
-    sessionStorage.setItem(key, "1");
+    if (sessionStorage.getItem(`bqm-${key}`)) return false;
+    sessionStorage.setItem(`bqm-${key}`, "1");
   } catch {
     /* storage blocked: count it anyway */
   }
-  post("/api/usage", { event: "visit", from });
+  return true;
+}
+
+export const PAGE_EVENTS = ["premium_view", "share"] as const;
+export type PageEvent = (typeof PAGE_EVENTS)[number];
+
+/** The Plans page or the share button, counted once per tab. */
+export function trackOnce(event: PageEvent): void {
+  if (typeof window === "undefined" || !once(event)) return;
+  post("/api/usage", { event, from: currentSource() });
+}
+
+/** Tells the server which post a brand-new account came from. The server counts it once. */
+export function reportSignup(): void {
+  if (typeof window === "undefined" || !once("signup-check")) return;
+  post("/api/me/source", { from: currentSource() });
 }
 
 /** One event for every finished game; a second the first time a player finishes any game. Also counted in Supabase. */

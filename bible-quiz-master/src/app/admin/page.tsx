@@ -2,7 +2,9 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { AdminCompletions } from "@/components/AdminCompletions";
+import { AdminGrowth, type Inquiry } from "@/components/AdminGrowth";
 import { AdminSources } from "@/components/AdminSources";
+import type { Period } from "@/lib/report";
 import type { CompletionSummary } from "@/lib/completions";
 import type { SourceSummary } from "@/lib/sources";
 
@@ -15,6 +17,8 @@ interface Data {
   staff: { id: string; display_name: string; role: string; email: string }[];
   completions: CompletionSummary | null;
   sources: SourceSummary[] | null;
+  growth: { period: Period; subscribers: number | null };
+  inquiries: Inquiry[] | null;
 }
 
 export default function AdminPage() {
@@ -55,6 +59,8 @@ export default function AdminPage() {
       </section>
 
       <AdminCompletions c={data.completions} />
+
+      <AdminGrowth period={data.growth.period} subscribers={data.growth.subscribers} inquiries={data.inquiries} onHandled={(id) => post({ action: "handled", id }, "Marked as handled.")} />
 
       <AdminSources sources={data.sources} />
 

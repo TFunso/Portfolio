@@ -26,6 +26,21 @@ export function decodeChallenge(raw: string | null): Challenge | null {
   }
 }
 
+/**
+ * The link to send: the same settings and seed (so the same questions), the score to beat, and a
+ * "share" tag so visits from challenges are counted. Tags the sharer arrived with are dropped.
+ */
+export function challengeLink(origin: string, query: string, c: Challenge): string {
+  const p = new URLSearchParams(query);
+  for (const key of [...p.keys()]) if (key === "daily" || key.startsWith("utm_") || key === "fbclid") p.delete(key);
+  p.set("ch", encodeChallenge(c));
+  p.set("utm_source", "share");
+  p.set("utm_content", "challenge");
+  return `${origin}/quiz?${p.toString()}`;
+}
+
+export const challengeText = (correct: number, total: number) => `I scored ${correct}/${total} on Bible Quiz Master. Can you beat my score?`;
+
 export type ChallengeOutcome = "won" | "tied" | "lost" | "different";
 
 export function challengeOutcome(c: Challenge, correct: number, total: number): ChallengeOutcome {

@@ -2,7 +2,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { CATEGORIES } from "@/lib/catalog";
-import { encodeChallenge } from "@/lib/challenge";
+import { trackOnce } from "@/lib/analytics";
+import { challengeLink, challengeText } from "@/lib/challenge";
 import { KNOWLEDGE, recommend, type AnswerRecord } from "@/lib/progress";
 import { settingsToQuery, DEFAULT_SETTINGS } from "@/lib/quiz";
 import { useProgress } from "./ProgressProvider";
@@ -64,12 +65,9 @@ export function ChallengeFriend({ query, correct, total }: { query: string; corr
   const { progress } = useProgress();
   const [state, setState] = useState<"idle" | "copied" | "error">("idle");
   const share = async () => {
-    const p = new URLSearchParams(query);
-    p.delete("ch");
-    p.delete("daily");
-    p.set("ch", encodeChallenge({ name: progress.profile.name || "A friend", correct, total }));
-    const url = `${window.location.origin}/quiz?${p.toString()}`;
-    const text = `I scored ${correct}/${total} on this Bible quiz. Can you beat me?`;
+    const url = challengeLink(window.location.origin, query, { name: progress.profile.name || "A friend", correct, total });
+    const text = challengeText(correct, total);
+    trackOnce("share");
     try {
       if (navigator.share) await navigator.share({ title: "Bible quiz challenge", text, url });
       else {
@@ -83,6 +81,7 @@ export function ChallengeFriend({ query, correct, total }: { query: string; corr
   return (
     <div className="flex flex-col items-center gap-1">
       <button className="btn-gold" onClick={share}>Challenge a friend</button>
+      {progress.profile.name && <span className="text-xs muted">The link shows your score and the name “{progress.profile.name}”.</span>}
       {state === "copied" && <span role="status" className="text-sm text-ok">Challenge link copied. Paste it in a message.</span>}
       {state === "error" && <span role="status" className="text-sm muted">Sharing was blocked. Copy this page&apos;s link instead.</span>}
     </div>

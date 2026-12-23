@@ -4,6 +4,7 @@ import { bank } from "@/lib/server-bank";
 import { requireRole } from "@/lib/staff";
 import { summarizeCompletions } from "@/lib/completions";
 import { summarizeSources } from "@/lib/sources";
+import { loadReport } from "@/lib/server-report";
 
 export const dynamic = "force-dynamic";
 
@@ -58,6 +59,10 @@ export async function GET() {
   const revenue: Record<string, number> = {};
   for (const p of kept) if (p.amount_total) revenue[p.currency ?? "usd"] = (revenue[p.currency ?? "usd"] ?? 0) + p.amount_total;
 
+  // Funnel totals, and open church inquiries (null before migration 0006).
+  const growth = await loadReport(db, 30);
+  const { data: inquiries, error: inquiryError } = await db.from("church_inquiries").select("id, created_at, name, email, church, city, state, message, source, handled").eq("handled", false).order("created_at", { ascending: false }).limit(50);
+
   return json({
     counts: { players, saved, paid, purchases: kept.length, refunds, openReports: openReports.data?.length ?? 0, webReviews: reviews },
     revenue,
@@ -67,6 +72,8 @@ export async function GET() {
     staff: staffWithEmail,
     completions,
     sources,
+    growth: { period: growth.current, subscribers: growth.subscribers },
+    inquiries: inquiryError ? null : inquiries,
   });
 }
 
@@ -78,6 +85,10 @@ export async function POST(req: NextRequest) {
   const body = await readJson<{ action?: unknown; id?: unknown; email?: unknown; role?: unknown }>(req, 2000);
   if (body?.action === "resolve" && typeof body.id === "number") {
     const { error } = await db.from("question_reports").update({ resolved: true }).eq("id", body.id);
+    return error ? fail("Could not update.", 500) : json({ ok: true });
+  }
+  if (body?.action === "handled" && typeof body.id === "number") {
+    const { error } = await db.from("church_inquiries").update({ handled: true }).eq("id", body.id);
     return error ? fail("Could not update.", 500) : json({ ok: true });
   }
   if (body?.action === "role") {
