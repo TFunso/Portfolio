@@ -9,11 +9,14 @@ export type Audience = "kids" | "teens" | "adults" | "mixed";
 export type Knowledge = "beginner" | "developing" | "intermediate" | "advanced" | "expert";
 export type Mode = "quiz" | "daily" | "adventure" | "ladder" | "speed" | "verse" | "family" | "smart" | "compete" | "class";
 
+export type Goal = "basics" | "knowledge" | "memorize" | "compete" | "family";
+
 export interface Profile {
   name: string;
   audience: Audience;
   knowledge: Knowledge;
   onboarded: boolean;
+  goal?: Goal; // optional: players who set up before goals existed have none
 }
 
 export interface AnswerRecord {
@@ -85,6 +88,15 @@ export const AUDIENCES: Record<Audience, string> = {
   mixed: "Mixed ages",
 };
 
+export const GOALS: Record<Goal, { label: string; description: string; icon: string }> = {
+  basics: { label: "Learn the Bible basics", description: "Work through the big stories, Genesis to Revelation", icon: "🧭" },
+  knowledge: { label: "Grow my Bible knowledge", description: "Practise the topics I find hardest", icon: "🧠" },
+  memorize: { label: "Memorize Scripture", description: "Learn verses by heart", icon: "📖" },
+  compete: { label: "Prepare for competitions", description: "Harder questions, against the clock", icon: "🏆" },
+  family: { label: "Play with family and friends", description: "Games for everyone on one screen", icon: "👨‍👩‍👧" },
+};
+export const GOAL_ORDER: Goal[] = ["basics", "knowledge", "memorize", "compete", "family"];
+
 export const XP_FOR: Record<Difficulty, number> = { easy: 10, medium: 15, hard: 20 };
 export const PASS_PERCENT = 80;
 const HISTORY_MAX = 50;
@@ -121,7 +133,7 @@ export function normalizeProgress(raw: unknown, now = new Date()): Progress {
     ...base,
     ...p,
     version: 1,
-    profile: { ...base.profile, ...p.profile },
+    profile: cleanProfile({ ...base.profile, ...p.profile }),
     stats: { ...base.stats, ...p.stats },
     streak: { ...base.streak, ...p.streak },
     difficulty: { ...base.difficulty, ...p.difficulty },
@@ -134,6 +146,12 @@ export function normalizeProgress(raw: unknown, now = new Date()): Progress {
     badges: { ...p.badges },
     history: Array.isArray(p.history) ? p.history.slice(0, HISTORY_MAX) : [],
   };
+}
+
+function cleanProfile(profile: Profile): Profile {
+  if (profile.goal === undefined || GOAL_ORDER.includes(profile.goal)) return profile;
+  const { goal: _drop, ...rest } = profile;
+  return rest;
 }
 
 // ---------- dates (the player's local calendar) ----------
