@@ -4,6 +4,7 @@ import Script from "next/script";
 import { BottomTabs, Header } from "@/components/Nav";
 import { ProgressProvider } from "@/components/ProgressProvider";
 import { ServiceWorker } from "@/components/ServiceWorker";
+import { SourceCapture } from "@/components/SourceCapture";
 import { PREPAINT_SCRIPT } from "@/lib/settings";
 import "./globals.css";
 
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <BottomTabs />
         </ProgressProvider>
         <ServiceWorker />
+        <SourceCapture />
         {/* Vercel Web Analytics: cookieless page-view counts. Only served on Vercel deployments. */}
         {process.env.VERCEL && (
           <>

@@ -1,6 +1,7 @@
 import type Stripe from "stripe";
 import { NextResponse, type NextRequest } from "next/server";
 import { ACCESS_DAYS } from "@/lib/access";
+import { cleanSource } from "@/lib/sources";
 import { PRODUCTS, isProduct, priceId, stripe } from "@/lib/stripe";
 import { adminSupabase } from "@/lib/supabase/server";
 
@@ -64,6 +65,10 @@ export async function POST(req: NextRequest) {
   });
   // A 500 makes Stripe retry later, so a database hiccup doesn't lose a purchase.
   if (error) return NextResponse.json({ error: "could not record" }, { status: 500 });
+  // Which post brought the buyer. Setting it again on a repeated event changes nothing, and a
+  // failure (for example before migration 0005) must not hold up the purchase.
+  const from = cleanSource(session.metadata?.source, session.metadata?.source_content);
+  if (from) await db.from("purchases").update({ source: from.source, source_content: from.content }).eq("stripe_session_id", session.id);
   return NextResponse.json({ received: true });
 }
 

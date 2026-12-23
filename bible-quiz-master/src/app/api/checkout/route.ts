@@ -1,7 +1,9 @@
 import type { NextRequest } from "next/server";
 import { fail, json, readJson, sameOrigin } from "@/lib/http";
 import { PRODUCTS, ebookReady, isProduct, managedPayments, priceId, stripe } from "@/lib/stripe";
-import { currentUser } from "@/lib/supabase/server";
+import { recordSource } from "@/lib/server-sources";
+import { cleanSource } from "@/lib/sources";
+import { adminSupabase, currentUser } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
 
@@ -16,9 +18,10 @@ export async function POST(req: NextRequest) {
   if (!sameOrigin(req)) return fail("Bad origin.", 403);
   const user = await currentUser().catch(() => null);
   if (!user) return fail("Sign in first so your purchase is saved to your account.", 401);
-  const body = await readJson<{ product?: unknown }>(req, 1000);
+  const body = await readJson<{ product?: unknown; from?: { source?: unknown; content?: unknown } }>(req, 1000);
   if (!isProduct(body?.product)) return fail("Unknown product.", 400);
   const product = body.product;
+  const from = cleanSource(body.from?.source, body.from?.content);
   const price = priceId(product);
   if (!price) return fail("This option isn't available yet.", 503);
   if (product === "bundle" && !ebookReady()) return fail("The ebook isn't available yet.", 503);
@@ -30,13 +33,15 @@ export async function POST(req: NextRequest) {
       line_items: [{ price, quantity: 1 }],
       client_reference_id: user.id,
       customer_email: user.email || undefined,
-      metadata: { product, plan: PRODUCTS[product].plan, user_id: user.id },
+      metadata: { product, plan: PRODUCTS[product].plan, user_id: user.id, ...(from ? { source: from.source, source_content: from.content } : {}) },
       success_url: `${origin}/account?paid=1`,
       cancel_url: `${origin}/pricing?cancelled=1`,
       allow_promotion_codes: true,
       ...(managedPayments() ? { managed_payments: { enabled: true } } : {}),
     });
     if (!session.url) return fail("Could not start checkout.", 502);
+    const db = adminSupabase();
+    if (db && from) await recordSource(db, from, "checkout").catch(() => {});
     return json({ url: session.url });
   } catch {
     return fail("Could not start checkout. Please try again.", 502);

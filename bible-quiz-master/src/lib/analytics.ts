@@ -7,6 +7,8 @@
 export const GAMES = ["quiz", "daily", "adventure", "ladder", "speed", "verse", "family", "smart", "compete", "class"] as const;
 export const BANDS = ["0-39%", "40-59%", "60-79%", "80-100%", "no score"] as const;
 
+import { currentSource, rememberSource, sourceFromQuery } from "./sources";
+
 type EventData = Record<string, string | number | boolean | null>;
 
 export function track(name: string, data?: EventData): void {
@@ -48,7 +50,7 @@ const open = new Set<string>();
 export function markStarted(game: (typeof GAMES)[number]): void {
   if (open.has(game)) return;
   open.add(game);
-  post("/api/usage", { event: "started", game });
+  post("/api/usage", { event: "started", game, from: currentSource() });
 }
 
 export function clearStarted(): void {
@@ -86,13 +88,28 @@ function checkReturn(game: string, firstGame: boolean): void {
   }
 }
 
+/** Call once when the app loads. A tagged link is counted once per browser tab and remembered. */
+export function trackVisit(search: string): void {
+  const from = sourceFromQuery(search);
+  if (!from) return;
+  rememberSource(from);
+  try {
+    const key = `bqm-visit:${from.source}/${from.content}`;
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, "1");
+  } catch {
+    /* storage blocked: count it anyway */
+  }
+  post("/api/usage", { event: "visit", from });
+}
+
 /** One event for every finished game; a second the first time a player finishes any game. Also counted in Supabase. */
 export function trackGameCompleted(game: string, correct: number, total: number, firstGame: boolean): void {
   const score = scoreBand(correct, total);
   track("Quiz Completed", { game, score });
   if (firstGame) track("First Quiz Completed", { game });
   // Our own anonymous counter in Supabase (Vercel custom events need a paid plan to view).
-  post("/api/completions", { game, score, first: firstGame });
+  post("/api/completions", { game, score, first: firstGame, from: currentSource() });
   open.delete(game);
   checkReturn(game, firstGame);
 }
