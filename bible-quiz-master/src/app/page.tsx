@@ -10,11 +10,6 @@ const choices = [
   { href: "/compete", icon: "🏆", title: "Join a Competition", body: "Live quiz for your church or family. One screen hosts, everyone plays on a phone.", tone: "gold" },
 ];
 
-const pillars = [
-  { title: "Learn", body: "Verse memorization, Smart Practice that adjusts to you, and the verse behind every answer." },
-  { title: "Play", body: "Adventure levels, Jacob's Ladder, Speed Challenge and a Daily Challenge with streaks you won't lose for one missed day." },
-  { title: "Compete", body: "Challenge a friend with a link, play Family Bible Night on one screen, or host a live church competition." },
-];
 
 export default function Home() {
   const stats = bankStats();
@@ -52,15 +47,6 @@ export default function Home() {
             </Link>
           ))}
         </div>
-      </section>
-
-      <section className="grid gap-4 md:grid-cols-3" aria-label="Learn, play, compete">
-        {pillars.map((p, i) => (
-          <div key={p.title} className="rounded-2xl bg-ink/5 p-6">
-            <p className={`eyebrow ${i === 1 ? "text-royal-ink" : "text-gold-ink"}`}>{p.title}</p>
-            <p className="mt-2 text-ink/85">{p.body}</p>
-          </div>
-        ))}
       </section>
 
       <section className="card grid gap-6 md:grid-cols-2" aria-labelledby="trust">
