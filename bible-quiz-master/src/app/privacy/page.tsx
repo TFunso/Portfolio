@@ -28,6 +28,7 @@ export default function Privacy() {
 
       <h2 className="text-xl font-bold">Who else processes data</h2>
       <p>Vercel hosts the website (and keeps standard server logs, such as IP addresses, for security). Supabase hosts the database and sends sign-in emails. Stripe processes payments. There are no ads, no advertising trackers and no analytics cookies. We use Vercel Web Analytics to count page visits and see which pages and websites people arrive from; we also keep an anonymous daily count of finished games in our own database (the kind of game, a score range such as 60-79% and whether it was a first game), plus daily counts of games started and of players who came back within a week. Never your name, email, device or answers. To count a return once, this browser remembers the day of your first game. It uses no cookies and doesn&apos;t identify you.</p>
+      <p>If you open the site from one of our tagged links (for example in a YouTube or Instagram post), this browser remembers for 30 days which site and post it was. We count visits, games and checkouts for each post, without names or device ids. If you buy something in that time, the site and post are saved with your purchase record and with the payment at Stripe.</p>
 
       <h2 className="text-xl font-bold">Contact</h2>
       <p>{CONTACT_EMAIL ? <>Questions or requests: <a className="underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</> : "Use the contact details on the site or your receipt."}</p>

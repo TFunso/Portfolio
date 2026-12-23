@@ -3,6 +3,7 @@ import { cleanText, fail, json, readJson, sameOrigin } from "@/lib/http";
 import { bank } from "@/lib/server-bank";
 import { requireRole } from "@/lib/staff";
 import { summarizeCompletions } from "@/lib/completions";
+import { summarizeSources } from "@/lib/sources";
 
 export const dynamic = "force-dynamic";
 
@@ -44,6 +45,10 @@ export async function GET() {
   // Started / returned counters (migration 0004). If that table is missing, those numbers show as zero.
   const { data: usageRows } = await db.from("usage_counts").select("day, event, game, count").gte("day", since30).limit(5000);
   const completions = completionError ? null : summarizeCompletions(completionRows ?? [], new Date(), usageRows ?? []);
+  // Which post brought players and buyers (migration 0005). null means it hasn't been run yet.
+  const { data: sourceRows, error: sourceError } = await db.from("source_counts").select("day, source, content, event, count").gte("day", since30).limit(5000);
+  const { data: sourcePurchases } = await db.from("purchases").select("source, source_content, amount_total, currency").not("source", "is", null).is("refunded_at", null).gte("created_at", since30).limit(500);
+  const sources = sourceError ? null : summarizeSources(sourceRows ?? [], sourcePurchases ?? []);
   const { data: staff } = await db.from("profiles").select("id, display_name, role").neq("role", "player").limit(50);
   const staffWithEmail = await Promise.all(
     (staff ?? []).map(async (p) => ({ ...p, email: (await db.auth.admin.getUserById(p.id)).data.user?.email ?? "" })),
@@ -61,6 +66,7 @@ export async function GET() {
     flagged,
     staff: staffWithEmail,
     completions,
+    sources,
   });
 }
 

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
+import { currentSource } from "@/lib/sources";
 
 export function BuyButton({ product, label, className = "btn-gold" }: { product: string; label: string; className?: string }) {
   const { me } = useProgress();
@@ -13,7 +14,7 @@ export function BuyButton({ product, label, className = "btn-gold" }: { product:
   const buy = async () => {
     setBusy(true);
     setError(null);
-    const r = await fetch("/api/checkout", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ product }) });
+    const r = await fetch("/api/checkout", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ product, from: currentSource() }) });
     const d = (await r.json().catch(() => ({}))) as { url?: string; error?: string };
     if (d.url) return location.assign(d.url);
     setBusy(false);

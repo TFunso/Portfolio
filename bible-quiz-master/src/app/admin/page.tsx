@@ -2,7 +2,9 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { AdminCompletions } from "@/components/AdminCompletions";
+import { AdminSources } from "@/components/AdminSources";
 import type { CompletionSummary } from "@/lib/completions";
+import type { SourceSummary } from "@/lib/sources";
 
 interface Data {
   counts: { players: number; saved: number; paid: number; purchases: number; refunds: number; openReports: number; webReviews: number };
@@ -12,6 +14,7 @@ interface Data {
   flagged: { questionId: string; attempts: number; percent: number; reference?: string; question?: string; answer?: string }[];
   staff: { id: string; display_name: string; role: string; email: string }[];
   completions: CompletionSummary | null;
+  sources: SourceSummary[] | null;
 }
 
 export default function AdminPage() {
@@ -52,6 +55,8 @@ export default function AdminPage() {
       </section>
 
       <AdminCompletions c={data.completions} />
+
+      <AdminSources sources={data.sources} />
 
       <section className="card space-y-2">
         <h2 className="text-xl font-bold">Question review decisions</h2>
