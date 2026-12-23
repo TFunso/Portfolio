@@ -30,6 +30,9 @@ export default function ReviewPage() {
     setName((n) => n || d.reviewerName);
   }, [scope, book]);
   useEffect(() => { load(); }, [load]);
+  // When the last card on screen is decided, fetch the next batch instead of showing an empty page.
+  const emptyWithMore = scope === "pending" && !!data && data.questions.length === 0 && data.counts.pending > 0;
+  useEffect(() => { if (emptyWithMore) load(); }, [emptyWithMore, load]);
 
   const decide = async (q: ReviewQ, decision: "approved" | "rejected") => {
     setError(null);
@@ -63,7 +66,7 @@ export default function ReviewPage() {
       </section>
       <p className="text-sm muted">For each question check: one defensible answer, wrong options clearly wrong, wording fits the difficulty, and the verse really says it.</p>
       {error && <p className="text-bad" role="alert">{error}</p>}
-      {data.questions.length === 0 && <p className="card">Nothing here. {scope === "pending" ? "Every question has a decision." : ""}</p>}
+      {data.questions.length === 0 && (emptyWithMore ? <p className="card">Loading the next questions…</p> : <p className="card">Nothing here. {scope === "pending" ? "Every question has a decision." : ""}</p>)}
       <ul className="space-y-4">
         {data.questions.map((q) => {
           const inVerse = q.type === "tf" || q.acceptedAnswers.some((a) => norm(q.verseText).includes(norm(a)));
