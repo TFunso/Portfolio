@@ -1,15 +1,16 @@
 "use client";
 import Link from "next/link";
+import { Icon, type IconName } from "./Icon";
 import { usePathname } from "next/navigation";
 import { levelInfo } from "@/lib/progress";
 import { useProgress } from "./ProgressProvider";
 
-const SECTIONS = [
-  { href: "/play", label: "Play", icon: "🎮", match: ["/play", "/adventure", "/ladder", "/speed", "/daily", "/family", "/quiz"] },
-  { href: "/learn", label: "Learn", icon: "📖", match: ["/learn", "/verses", "/practice"] },
-  { href: "/generate", label: "Create", icon: "🛠️", match: ["/generate", "/print", "/class"] },
-  { href: "/compete", label: "Compete", icon: "🏆", match: ["/compete"] },
-  { href: "/progress", label: "Progress", icon: "⭐", match: ["/progress", "/certificate"] },
+const SECTIONS: { href: string; label: string; icon: IconName; match: string[] }[] = [
+  { href: "/play", label: "Play", icon: "play", match: ["/play", "/adventure", "/ladder", "/speed", "/daily", "/family", "/quiz"] },
+  { href: "/learn", label: "Learn", icon: "book", match: ["/learn", "/verses", "/practice"] },
+  { href: "/generate", label: "Create", icon: "create", match: ["/generate", "/print", "/class"] },
+  { href: "/compete", label: "Compete", icon: "trophy", match: ["/compete"] },
+  { href: "/progress", label: "Progress", icon: "star", match: ["/progress", "/certificate"] },
 ];
 
 const isActive = (path: string, match: string[]) => match.some((m) => path === m || path.startsWith(`${m}/`));
@@ -66,7 +67,7 @@ export function BottomTabs() {
           return (
             <li key={s.href}>
               <Link href={s.href} aria-current={active ? "page" : undefined} className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-xs ${active ? "font-semibold text-royal-ink" : "text-ink/70"}`}>
-                <span aria-hidden className="text-lg leading-none">{s.icon}</span>
+                <Icon name={s.icon} className="h-5 w-5" />
                 {s.label}
               </Link>
             </li>

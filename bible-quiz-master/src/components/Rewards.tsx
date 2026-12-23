@@ -48,11 +48,12 @@ export function Rewards({ gains, xpTotal }: { gains: Gains; xpTotal: number }) {
     <section className="card space-y-4 animate-slide-up" aria-labelledby="rewards">
       <Confetti fire={celebrate} />
       <div className="flex flex-wrap items-end justify-between gap-3">
-        <h2 id="rewards" className="text-xl font-bold">
-          +{gains.xp} XP
+        <h2 id="rewards" className="flex items-center gap-3 text-xl font-bold">
+          <span className="rounded-full bg-gold px-4 py-1.5 font-sans text-2xl font-extrabold text-[#14213D] shadow-sm animate-pop-in">+{gains.xp} XP</span>
+          <span className="font-sans text-base font-semibold muted">earned</span>
         </h2>
-        <p className="text-sm muted">
-          🔥 {gains.streak}-day streak{gains.usedFreeze ? " (your weekly free pass covered a missed day)" : ""}
+        <p className="rounded-full bg-ink/5 px-3 py-1 text-sm font-semibold">
+          <span aria-hidden>🔥 </span>{gains.streak}-day streak{gains.usedFreeze ? " (your weekly free pass covered a missed day)" : ""}
         </p>
       </div>
       {gains.breakdown.length > 0 && (
@@ -67,7 +68,7 @@ export function Rewards({ gains, xpTotal }: { gains: Gains; xpTotal: number }) {
       )}
       <div>
         <div className="mb-1 flex justify-between text-xs font-semibold">
-          <span className={levelUp ? "text-royal-ink" : ""}>{levelUp ? `Level up! Level ${info.level}: ${info.title}` : `Level ${info.level}: ${info.title}`}</span>
+          <span className={levelUp ? "rounded-full bg-royal px-2 py-0.5 text-white" : ""}>{levelUp ? `Level up! Level ${info.level}: ${info.title}` : `Level ${info.level}: ${info.title}`}</span>
           <span className="muted">
             {info.xpIntoLevel}/{info.xpForNext} XP
           </span>
@@ -97,5 +98,35 @@ export function Rewards({ gains, xpTotal }: { gains: Gains; xpTotal: number }) {
         </div>
       )}
     </section>
+  );
+}
+
+/** An encouraging headline for a score. Honest at every level: never praises a low score. */
+export function scoreHeadline(percent: number): { title: string; note: string } {
+  if (percent === 100) return { title: "Perfect score!", note: "Every answer right. Well done." };
+  if (percent >= 80) return { title: "Excellent work!", note: "You know this part of the Bible well." };
+  if (percent >= 60) return { title: "Well done!", note: "A solid result. A little more practice will lock it in." };
+  if (percent >= 40) return { title: "Good effort", note: "Read the verses under the answers you missed, then try again." };
+  return { title: "Keep going", note: "Every answer below shows its verse. Learning starts here." };
+}
+
+/** The score as a ring that fills to the percentage, with the count underneath. */
+export function ScoreRing({ correct, total }: { correct: number; total: number }) {
+  const percent = total ? Math.round((correct / total) * 100) : 0;
+  const r = 52;
+  const c = 2 * Math.PI * r;
+  return (
+    <div className="relative mx-auto h-36 w-36" role="img" aria-label={`${percent}%: ${correct} of ${total} correct`}>
+      <svg viewBox="0 0 120 120" className="h-full w-full -rotate-90" aria-hidden>
+        <circle cx="60" cy="60" r={r} fill="none" strokeWidth="10" className="stroke-ink/10" />
+        <circle cx="60" cy="60" r={r} fill="none" strokeWidth="10" strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - percent / 100)} className={`transition-[stroke-dashoffset] duration-1000 ${percent >= 80 ? "stroke-gold" : "stroke-royal"}`} />
+      </svg>
+      <span aria-hidden className="absolute inset-0 grid place-items-center">
+        <span>
+          <span className="block font-serif text-4xl font-bold leading-none">{percent}%</span>
+          <span className="mt-1 block text-xs font-semibold muted">{correct} of {total}</span>
+        </span>
+      </span>
+    </div>
   );
 }

@@ -1,14 +1,21 @@
 import Link from "next/link";
 import { HomeWelcome } from "@/components/HomeWelcome";
+import { Icon, type IconName } from "@/components/Icon";
 import { bankStats } from "@/lib/server-bank";
 
-const choices = [
-  { href: "/play", icon: "🎮", title: "Play a Bible Quiz", body: "Daily Challenge, Speed Challenge and Jacob's Ladder. Earn XP, streaks and badges.", tone: "royal" },
-  { href: "/adventure", icon: "🧭", title: "Start Bible Adventure", body: "Eight levels from Creation to Revelation. Score 80% to unlock the next.", tone: "gold" },
-  { href: "/generate", icon: "🛠️", title: "Generate a Quiz", body: "Pick books, topics and difficulty. Play it, share it, or print it with an answer sheet.", tone: "gold" },
-  { href: "/verses", icon: "📖", title: "Practice Bible Verses", body: "Learn memory verses: fill the gap, put the verse in order, name the reference.", tone: "royal" },
-  { href: "/compete", icon: "🏆", title: "Join a Competition", body: "Live quiz for your church or family. One screen hosts, everyone plays on a phone.", tone: "gold" },
+const choices: { href: string; icon: IconName; title: string; body: string; cta: string; tone: "royal" | "gold" | "brand" }[] = [
+  { href: "/play", icon: "play", title: "Play a Bible Quiz", body: "Daily Challenge, Speed Challenge and Jacob's Ladder. Earn XP, streaks and badges.", cta: "Play now", tone: "royal" },
+  { href: "/adventure", icon: "compass", title: "Bible Adventure", body: "Eight levels from Creation to Revelation. Score 80% to unlock the next.", cta: "Start the journey", tone: "gold" },
+  { href: "/generate", icon: "create", title: "Generate a Quiz", body: "Pick books, topics and difficulty. Play it, share it, or print it with an answer sheet.", cta: "Build a quiz", tone: "brand" },
+  { href: "/verses", icon: "book", title: "Memory Verses", body: "Fill the gap, put the verse in order, name the reference.", cta: "Practise verses", tone: "royal" },
+  { href: "/compete", icon: "trophy", title: "Live Competition", body: "For church or family: one screen hosts, everyone plays on a phone.", cta: "Host or join", tone: "gold" },
 ];
+
+const TONE = {
+  royal: { tile: "bg-royal text-white", glow: "bg-royal/15", cta: "text-royal-ink", hover: "hover:border-royal/50" },
+  gold: { tile: "bg-gold text-[#14213D]", glow: "bg-gold/20", cta: "text-gold-ink", hover: "hover:border-gold/60" },
+  brand: { tile: "bg-brand text-on-brand ring-1 ring-on-brand/15", glow: "bg-ink/10", cta: "text-ink", hover: "hover:border-ink/40" },
+};
 
 
 export default function Home() {
@@ -36,16 +43,28 @@ export default function Home() {
 
       <section aria-labelledby="choices">
         <h2 id="choices" className="mb-6 text-2xl font-bold">What would you like to do?</h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {choices.map((c) => (
-            <Link key={c.href} href={c.href} className="card group flex gap-4 transition hover:-translate-y-0.5 hover:shadow-md">
-              <span aria-hidden className={`grid h-12 w-12 shrink-0 place-items-center rounded-xl text-2xl ${c.tone === "royal" ? "bg-royal-soft" : "bg-gold-soft"}`}>{c.icon}</span>
-              <span>
-                <span className="block text-lg font-bold group-hover:underline">{c.title}</span>
-                <span className="mt-1 block text-sm muted">{c.body}</span>
-              </span>
-            </Link>
-          ))}
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
+          {choices.map((c, i) => {
+            const t = TONE[c.tone];
+            return (
+              <Link
+                key={c.href}
+                href={c.href}
+                className={`card group relative flex flex-col overflow-hidden border-2 border-transparent transition duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:-translate-y-1 ${t.hover} ${i < 2 ? "lg:col-span-3" : "lg:col-span-2"} ${i === 4 ? "sm:col-span-2" : ""}`}
+              >
+                <span aria-hidden className={`pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full blur-2xl ${t.glow}`} />
+                <span className={`relative grid h-14 w-14 place-items-center rounded-2xl shadow-sm ${t.tile}`}>
+                  <Icon name={c.icon} className="h-7 w-7" />
+                </span>
+                <span className="relative mt-4 block text-xl font-bold">{c.title}</span>
+                <span className="relative mt-1 block grow text-sm muted">{c.body}</span>
+                <span className={`relative mt-4 inline-flex items-center gap-1.5 text-sm font-semibold ${t.cta}`}>
+                  {c.cta}
+                  <Icon name="arrow" className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Link>
+            );
+          })}
         </div>
       </section>
 

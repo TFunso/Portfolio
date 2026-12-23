@@ -6,7 +6,7 @@ import { ChallengeFriend, Recommendation } from "@/components/AfterGame";
 import { useProgress } from "@/components/ProgressProvider";
 import { ProgressBar, QuestionView, Verse } from "@/components/QuestionView";
 import { ReportProblem } from "@/components/ReportProblem";
-import { Rewards } from "@/components/Rewards";
+import { Rewards, ScoreRing, scoreHeadline } from "@/components/Rewards";
 import { useQuiz } from "@/components/useQuiz";
 import { CATEGORIES } from "@/lib/catalog";
 import { challengeOutcome, decodeChallenge } from "@/lib/challenge";
@@ -132,10 +132,10 @@ export function QuizRunner() {
       <div className="space-y-6">
         <section className="card text-center">
           <p className="label">{isDaily ? "Daily Challenge result" : "Your result"}</p>
-          <p className="font-serif text-6xl font-bold">{result.percent}%</p>
-          <p className="mt-2 muted">
-            {result.correct} of {result.total} correct{answeredCount < result.total ? ` (${result.total - answeredCount} unanswered)` : ""}
-          </p>
+          <div className="mt-3"><ScoreRing correct={result.correct} total={result.total} /></div>
+          <h1 className="mt-4 text-3xl font-bold">{scoreHeadline(result.percent).title}</h1>
+          <p className="mt-1 muted">{scoreHeadline(result.percent).note}</p>
+          {answeredCount < result.total && <p className="mt-1 text-sm muted">{result.total - answeredCount} question{result.total - answeredCount === 1 ? "" : "s"} left unanswered.</p>}
           {challenge && outcome && (
             <p className={`mx-auto mt-4 max-w-md rounded-xl px-4 py-3 font-semibold ${outcome === "won" ? "bg-ok-soft text-ok" : outcome === "lost" ? "bg-bad-soft text-bad" : "bg-ink/5"}`} role="status">
               {outcome === "won" && `You beat ${challenge.name}'s ${challenge.correct}/${challenge.total}!`}

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { QuestionView } from "@/components/QuestionView";
 import { ReportProblem } from "@/components/ReportProblem";
-import { Rewards } from "@/components/Rewards";
+import { Rewards, ScoreRing, scoreHeadline } from "@/components/Rewards";
 import { DIFFICULTIES } from "@/lib/catalog";
 import { nextDifficulty } from "@/lib/games";
 import { KNOWLEDGE, type AnswerRecord, type Gains } from "@/lib/progress";
@@ -100,7 +100,8 @@ export default function SmartPractice() {
       <div className="mx-auto max-w-2xl space-y-6">
         <section className="card text-center">
           <p className="eyebrow text-royal-ink">Smart Practice</p>
-          <p className="mt-2 font-serif text-6xl font-bold">{right}/{log.length}</p>
+          <div className="mt-3"><ScoreRing correct={right} total={log.length} /></div>
+          <h1 className="mt-4 text-3xl font-bold">{scoreHeadline(log.length ? Math.round((right / log.length) * 100) : 0).title}</h1>
           <p className="mt-2 muted">You finished at {DIFFICULTIES[difficulty]} level.</p>
           <ul className="mx-auto mt-4 grid max-w-sm grid-cols-3 gap-2 text-sm">
             {levels.map((x) => <li key={x.d} className="rounded-lg bg-ink/5 p-2"><span className="block font-semibold">{DIFFICULTIES[x.d]}</span>{x.right}/{x.n}</li>)}

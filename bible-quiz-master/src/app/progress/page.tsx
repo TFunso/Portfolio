@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useProgress } from "@/components/ProgressProvider";
+import { ProgressBar } from "@/components/ProgressBar";
 import { BadgeIcon } from "@/components/Rewards";
 import { LEVELS } from "@/lib/adventure";
 import { CATEGORIES, DIFFICULTIES } from "@/lib/catalog";
@@ -71,22 +72,42 @@ export default function ProgressPage() {
       </section>
       <p className="text-sm muted">Free pass this week: {freeLeft ? "available" : "used"}. If you miss a single day, it keeps your streak going. Your best streak is never lost.</p>
 
-      <section className="card" aria-labelledby="badges">
-        <h2 id="badges" className="text-xl font-bold">Badges</h2>
-        <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-          {BADGES.map((b) => {
-            const at = p.badges[b.id];
-            return (
-              <li key={b.id} className={`flex items-center gap-3 rounded-xl p-2 ${at ? "" : "opacity-60"}`}>
-                <BadgeIcon badge={b} earned={!!at} size="sm" />
-                <span className="min-w-0">
-                  <span className="block truncate text-sm font-semibold">{b.name}</span>
-                  <span className="block text-xs muted">{at ? `Earned ${new Date(at).toLocaleDateString()}` : b.description}</span>
-                </span>
+      <section className="card space-y-5" aria-labelledby="badges">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="badges" className="text-xl font-bold">Badges</h2>
+          <p className="text-sm font-semibold muted">{earned.length} of {BADGES.length} collected</p>
+        </div>
+        <ProgressBar value={earned.length} max={BADGES.length} label="Badges collected" tone="gold" />
+        {earned.length > 0 ? (
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+            {earned.map((b) => (
+              <li key={b.id} className={`flex flex-col items-center rounded-2xl p-4 text-center ${b.tier === "royal" ? "bg-royal-soft" : "bg-gold-soft"}`}>
+                <BadgeIcon badge={b} size="lg" />
+                <span className="mt-2 block text-sm font-bold">{b.name}</span>
+                <span className="block text-xs muted">{b.description}</span>
+                <span className="mt-1 block text-xs font-semibold text-gold-ink">Earned {new Date(p.badges[b.id]).toLocaleDateString()}</span>
               </li>
-            );
-          })}
-        </ul>
+            ))}
+          </ul>
+        ) : (
+          <p className="text-sm muted">Your first badge is one game away.</p>
+        )}
+        {earned.length < BADGES.length && (
+          <div>
+            <h3 className="label">Still to earn</h3>
+            <ul className="mt-2 grid grid-cols-1 gap-2 min-[420px]:grid-cols-2 lg:grid-cols-3">
+              {BADGES.filter((b) => !p.badges[b.id]).map((b) => (
+                <li key={b.id} className="flex items-center gap-3 rounded-xl bg-ink/5 p-2">
+                  <BadgeIcon badge={b} earned={false} size="sm" />
+                  <span className="min-w-0">
+                    <span className="block text-sm font-semibold">{b.name}</span>
+                    <span className="block text-xs muted">{b.description}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </section>
 
       <div className="grid gap-6 md:grid-cols-2">
