@@ -1,6 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
+import { AdminCompletions } from "@/components/AdminCompletions";
+import type { CompletionSummary } from "@/lib/completions";
 
 interface Data {
   counts: { players: number; saved: number; paid: number; purchases: number; refunds: number; openReports: number; webReviews: number };
@@ -9,6 +11,7 @@ interface Data {
   reports: { id: number; question_id: string; message: string; created_at: string; reference?: string; question?: string; answer?: string }[];
   flagged: { questionId: string; attempts: number; percent: number; reference?: string; question?: string; answer?: string }[];
   staff: { id: string; display_name: string; role: string; email: string }[];
+  completions: CompletionSummary | null;
 }
 
 export default function AdminPage() {
@@ -47,6 +50,8 @@ export default function AdminPage() {
           <div key={k as string} className="card p-4"><p className="text-xs muted">{k}</p><p className="text-xl font-bold">{v}</p></div>
         ))}
       </section>
+
+      <AdminCompletions c={data.completions} />
 
       <section className="card space-y-2">
         <h2 className="text-xl font-bold">Question review decisions</h2>
@@ -95,3 +100,4 @@ export default function AdminPage() {
     </div>
   );
 }
+

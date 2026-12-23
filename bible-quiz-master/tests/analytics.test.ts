@@ -30,6 +30,17 @@ describe("analytics", () => {
     expect(va).toHaveBeenCalledTimes(1);
   });
 
+  it("posts an anonymous counter to our own API", () => {
+    const fetchMock = vi.fn(() => Promise.resolve(new Response("{}")));
+    vi.stubGlobal("window", {});
+    vi.stubGlobal("fetch", fetchMock);
+    trackGameCompleted("adventure", 8, 10, false);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    const [url, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit];
+    expect(url).toBe("/api/completions");
+    expect(JSON.parse(init.body as string)).toEqual({ game: "adventure", score: "80-100%", first: false });
+  });
+
   it("never throws if the analytics call fails", () => {
     vi.stubGlobal("window", { va: () => { throw new Error("blocked"); } });
     expect(() => trackGameCompleted("quiz", 1, 2, false)).not.toThrow();
