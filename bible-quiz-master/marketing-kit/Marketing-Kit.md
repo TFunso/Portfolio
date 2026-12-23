@@ -6,10 +6,30 @@ Everything here is checked against the live app: the Daily Challenge is 10 free 
 
 ---
 
-## Suggested schedule
+## Launch plan
 
-| When | What |
-|---|---|
+**The approach:** launch on **Jan 1** with the New Year Bible-goals angle, but don't rely on that one post. Line up churches first, then let the free **Daily Challenge** do the work: it's the easiest thing to invite people to (free, 10 questions, no account, new every day). Every post links to **quiz.theabidingyear.com/daily**, not the homepage, so there's one clear action.
+
+**Your goal for Jan 15** (write it down now): ______ finished games and ______ churches running a demo.
+For example: "100 finished games and 2 churches." Pick numbers that feel like a stretch but possible.
+
+| When | What | Why |
+|---|---|---|
+| **Dec 23–26** | Play every game once on your phone. Check the Daily Challenge, one Adventure level and the Admin page. | Find any problem before strangers do. |
+| **Dec 26–30** | Teaser on WhatsApp status and Instagram stories: "Something for your 2027 Bible goals is coming Jan 1." | Builds anticipation without asking for anything yet. |
+| **Dec 27–31** | Message 5–10 pastors and youth leaders you know personally (section 2). Offer a free demo game for their January youth night. | One church playing together brings 20–40 players at once, more than any single post. |
+| **Jan 1 (morning)** | Launch post on Instagram, Facebook and WhatsApp, plus the 30-second video (section 1). | One clear action: "Try today's 10 questions." |
+| **Jan 1–7** | One carousel a day, with the answer reveal that evening (section 3). End each with "Today's Daily Challenge 👉 quiz.theabidingyear.com/daily". | A daily habit matches the daily quiz. |
+| **Jan 2–3** | Thank everyone who shared, and ask 3–5 friends to send you their score. | Scores shared in group chats are the best word of mouth. |
+| **Weekly from Jan 1** | 1–2 quiz Shorts on Scripture Animate (section 4). | Reaches people who don't know you yet. |
+| **Jan 8 and Jan 15** | Do the launch review (last section). Do more of what worked, less of what didn't. | Adjust in week 2 instead of guessing. |
+
+**Risks to plan for:**
+1. **Jan 1 is noisy.** People are busy and feeds are crowded. A quiet launch day is normal; days 2–7 and the church demos matter more.
+2. **Premium sales lag.** Most people try free first. Lots of finished games with few sales in the first two weeks is expected, not a failure.
+3. **A live church demo can go wrong.** Run one yourself first on a TV or projector with 2–3 phones (checklist in section 2).
+
+---|---|
 | Dec 26–30 | Teaser on WhatsApp status and Instagram stories: "Something for your 2027 Bible goals is coming Jan 1." |
 | Dec 27 onward | Send the youth pastor message (section 2) to 5–10 leaders you know, and offer to run a free demo game. |
 | **Jan 1** | Launch post on all channels (section 1) and the announcement video. |
@@ -263,7 +283,28 @@ One Story. One Scripture. One Life Changed.
 
 ---
 
-## Measuring what works
-- **Sales and sign-ups:** check the Admin page and Stripe once a week.
-- **Visitors and where they came from:** Vercel Web Analytics is free, and I can switch it on for you. Turn it on before Jan 1 so the launch is measured.
-- **Shorts:** in YouTube Studio, compare these quiz Shorts with your story Shorts on average view duration and "viewed vs swiped away".
+## Launch review (Jan 8 and Jan 15)
+
+Set aside 20 minutes. Write the numbers down each time so you can compare.
+
+**1. Admin page → Finished games** (quiz.theabidingyear.com/admin)
+| Look at | What it tells you | If it's low |
+|---|---|---|
+| Finished, last 7 days | Is anyone playing? | Post more, follow up with churches, ask friends to share their scores. |
+| First games, last 7 days | Are new people arriving? | Reach new audiences: more Shorts, more church messages. |
+| Finished of started, per game | Do people finish what they start? | Under about 60% for one game means it may be too hard or confusing. Play it yourself and look for the snag. |
+| Came back within 7 days | Is it becoming a habit? | Remind people that a new Daily Challenge comes every day. The number always reads low for the latest week. |
+| Scores | Is the difficulty right? | Lots of 0–39% means many players are beginners. Point them to Bible Adventure, which starts easy. |
+
+**2. Vercel → Analytics** (vercel.com → your project → Analytics)
+- **Visitors:** the trend day by day, especially Jan 1–3.
+- **Referrers:** which places sent people: instagram.com, facebook.com, youtube.com. WhatsApp usually shows as "direct", with no referrer.
+- **Pages:** which pages people open most. That shows you what people are curious about.
+
+**3. Stripe → Payments**
+- **Sales:** how many, and which product (Premium, Church or the Ebook bundle).
+
+**4. Decide one change for the next week.**
+For example: "Instagram sent the most visitors, so post the carousels there first", or "the youth pastor messages got 2 demos, so send 10 more."
+
+**Shorts:** in YouTube Studio, compare the quiz Shorts with your story Shorts on average view duration and "viewed vs swiped away".
