@@ -1,6 +1,7 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
-import { trackGameCompleted } from "@/lib/analytics";
+import { usePathname } from "next/navigation";
+import { clearStarted, trackGameCompleted } from "@/lib/analytics";
 import type { Limits, Plan } from "@/lib/access";
 import { mergeProgress, newProgress, normalizeProgress, recordResult, type Gains, type GameResult, type Profile, type Progress } from "@/lib/progress";
 
@@ -102,6 +103,10 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     window.addEventListener("storage", onStorage);
     return () => window.removeEventListener("storage", onStorage);
   }, [persist, push, refreshMe]);
+
+  // A game left unfinished on another page counts as abandoned, so the next one is a new start.
+  const path = usePathname();
+  useEffect(() => clearStarted(), [path]);
 
   const record = useCallback(
     (r: GameResult) => {

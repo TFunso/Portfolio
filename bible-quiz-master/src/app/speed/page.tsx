@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { markStarted } from "@/lib/analytics";
 import { useEffect, useRef, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { QuestionView, Verse } from "@/components/QuestionView";
@@ -74,6 +75,7 @@ export default function SpeedPage() {
   const q = questions[index];
   const answer = (v: string) => {
     if (!q || flash !== undefined || phase !== "running") return;
+    markStarted("speed");
     const ok = isCorrect(q, v);
     play(ok ? "correct" : "wrong");
     setFlash(v);

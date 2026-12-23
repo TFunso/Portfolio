@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { markStarted } from "@/lib/analytics";
 import { useEffect, useRef, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { QuestionView } from "@/components/QuestionView";
@@ -69,6 +70,7 @@ export default function SmartPractice() {
 
   const answer = (v: string) => {
     if (!current || given !== undefined) return;
+    markStarted("smart");
     const ok = isCorrect(current, v);
     play(ok ? "correct" : "wrong");
     setGiven(v);

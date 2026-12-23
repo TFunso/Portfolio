@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { markStarted } from "@/lib/analytics";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { ProgressBar } from "@/components/QuestionView";
@@ -55,7 +56,7 @@ export default function VerseQuizPage() {
       <div className="flex justify-between text-sm"><span className="font-semibold">Verse quiz · {index + 1} of {rounds.length}</span><span className="muted">{results.filter(Boolean).length} right</span></div>
       <ProgressBar value={index} max={rounds.length} tone="royal" />
       <section className="card" key={`${seed}-${index}`}>
-        <VerseRoundView round={r.round} reference={r.verse.ref} onDone={(ok) => { setResults((x) => [...x, ok]); setIndex((i) => i + 1); }} />
+        <VerseRoundView round={r.round} reference={r.verse.ref} onDone={(ok) => { markStarted("verse"); setResults((x) => [...x, ok]); setIndex((i) => i + 1); }} />
       </section>
     </div>
   );

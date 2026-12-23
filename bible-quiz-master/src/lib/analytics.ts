@@ -29,13 +29,70 @@ export function scoreBand(correct: number, total: number): (typeof BANDS)[number
   return "0-39%";
 }
 
+export const USAGE_EVENTS = ["started", "returned"] as const;
+export type UsageEvent = (typeof USAGE_EVENTS)[number];
+
+function post(url: string, body: object): void {
+  if (typeof fetch !== "function" || typeof window === "undefined") return;
+  try {
+    fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), keepalive: true }).catch(() => {});
+  } catch {
+    /* never break a game */
+  }
+}
+
+// Games started on this page and not yet finished. Cleared when the game finishes or the page changes.
+const open = new Set<string>();
+
+/** Call on the player's first answer of a round; counts once until the round finishes or they leave the page. */
+export function markStarted(game: (typeof GAMES)[number]): void {
+  if (open.has(game)) return;
+  open.add(game);
+  post("/api/usage", { event: "started", game });
+}
+
+export function clearStarted(): void {
+  open.clear();
+}
+
+/** Remembered on this device only: the UTC day of the first finished game and whether a return was counted. */
+export interface ReturnState { firstDay: string; returned?: boolean }
+const RETURN_KEY = "bqm-analytics-v1";
+const DAY_MS = 86_400_000;
+
+/**
+ * A player "came back within 7 days" the first time they finish a game on a later UTC day, at
+ * most 7 days after their first game. Counted once per player (per device). Players who started
+ * before this was added have no first day here and are never counted.
+ */
+export function returnCheck(state: ReturnState | null, firstGame: boolean, today: string): { state: ReturnState | null; returned: boolean } {
+  if (firstGame) return { state: { firstDay: today }, returned: false };
+  if (!state || state.returned || today <= state.firstDay) return { state, returned: false };
+  const days = (Date.parse(today) - Date.parse(state.firstDay)) / DAY_MS;
+  if (days > 7) return { state, returned: false };
+  return { state: { ...state, returned: true }, returned: true };
+}
+
+function checkReturn(game: string, firstGame: boolean): void {
+  if (typeof localStorage === "undefined") return;
+  try {
+    const raw = localStorage.getItem(RETURN_KEY);
+    const before = raw ? (JSON.parse(raw) as ReturnState) : null;
+    const { state, returned } = returnCheck(before, firstGame, new Date().toISOString().slice(0, 10));
+    if (state && state !== before) localStorage.setItem(RETURN_KEY, JSON.stringify(state));
+    if (returned) post("/api/usage", { event: "returned", game });
+  } catch {
+    /* storage blocked: skip */
+  }
+}
+
 /** One event for every finished game; a second the first time a player finishes any game. Also counted in Supabase. */
 export function trackGameCompleted(game: string, correct: number, total: number, firstGame: boolean): void {
   const score = scoreBand(correct, total);
   track("Quiz Completed", { game, score });
   if (firstGame) track("First Quiz Completed", { game });
   // Our own anonymous counter in Supabase (Vercel custom events need a paid plan to view).
-  if (typeof fetch === "function" && typeof window !== "undefined") {
-    fetch("/api/completions", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ game, score, first: firstGame }), keepalive: true }).catch(() => {});
-  }
+  post("/api/completions", { game, score, first: firstGame });
+  open.delete(game);
+  checkReturn(game, firstGame);
 }

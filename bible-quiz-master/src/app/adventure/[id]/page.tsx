@@ -1,5 +1,6 @@
 "use client";
 import { PremiumBadge } from "@/components/PremiumBadge";
+import { markStarted } from "@/lib/analytics";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -132,6 +133,7 @@ export default function AdventureLevel() {
         large={progress.profile.audience === "kids"}
         onAnswer={(v) => {
           if (revealed) return;
+          markStarted("adventure");
           setAnswers((a) => ({ ...a, [q.id]: v }));
           play(isCorrect(q, v) ? "correct" : "wrong");
         }}
