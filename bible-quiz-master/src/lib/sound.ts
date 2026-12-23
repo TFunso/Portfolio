@@ -1,7 +1,7 @@
 "use client";
 import { readDisplay } from "./settings";
 
-/** Short tones made with Web Audio, so there are no sound files to license or download. Off unless turned on in Settings. */
+/** Short tones made with Web Audio, so there are no sound files to license or download. On by default; can be turned off in Settings. */
 let ctx: AudioContext | null = null;
 
 function tone(freq: number, start: number, duration: number, type: OscillatorType = "sine", gain = 0.08) {

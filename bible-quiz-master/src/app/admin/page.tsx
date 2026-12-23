@@ -48,6 +48,12 @@ export default function AdminPage() {
         ))}
       </section>
 
+      <section className="card space-y-2">
+        <h2 className="text-xl font-bold">Question review decisions</h2>
+        <p className="text-sm muted">Decisions made on the Review page reach the live question bank once they&apos;re added to the project. Download them here and send the file to whoever maintains the question bank.</p>
+        <a className="btn-primary btn-sm inline-block" href="/api/admin/reviews" download>Download review decisions</a>
+      </section>
+
       <section className="card space-y-3">
         <h2 className="text-xl font-bold">Problem reports ({data.reports.length})</h2>
         {data.reports.length === 0 ? <p className="muted">None open.</p> : (
