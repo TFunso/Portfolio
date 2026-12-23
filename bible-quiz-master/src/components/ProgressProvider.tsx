@@ -1,5 +1,6 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { trackGameCompleted } from "@/lib/analytics";
 import type { Limits, Plan } from "@/lib/access";
 import { mergeProgress, newProgress, normalizeProgress, recordResult, type Gains, type GameResult, type Profile, type Progress } from "@/lib/progress";
 
@@ -104,7 +105,9 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
 
   const record = useCallback(
     (r: GameResult) => {
+      const firstGame = latest.current.stats.games === 0;
       const { progress: next, gains } = recordResult(latest.current, r);
+      trackGameCompleted(r.mode, r.answers.filter((a) => a.correct).length, r.answers.length, firstGame);
       persist(next);
       push();
       const stats = r.answers.filter((a) => a.id).map((a) => ({ id: a.id, correct: a.correct }));
