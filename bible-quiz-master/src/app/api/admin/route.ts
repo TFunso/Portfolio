@@ -2,6 +2,7 @@ import type { NextRequest } from "next/server";
 import { cleanText, fail, json, readJson, sameOrigin } from "@/lib/http";
 import { bank } from "@/lib/server-bank";
 import { requireRole } from "@/lib/staff";
+import { summarizeCompletions } from "@/lib/completions";
 
 export const dynamic = "force-dynamic";
 
@@ -37,6 +38,10 @@ export async function GET() {
     .sort((a, b) => a.rate - b.rate)
     .slice(0, 15)
     .map((s) => ({ questionId: s.question_id, attempts: s.attempts, percent: Math.round(s.rate * 100), ...brief(s.question_id) }));
+  // Finished-game counters (migration 0003). null means the table isn't there yet.
+  const since30 = new Date(Date.now() - 29 * 86_400_000).toISOString().slice(0, 10);
+  const { data: completionRows, error: completionError } = await db.from("game_completions").select("day, game, band, first_game, count").gte("day", since30).limit(5000);
+  const completions = completionError ? null : summarizeCompletions(completionRows ?? []);
   const { data: staff } = await db.from("profiles").select("id, display_name, role").neq("role", "player").limit(50);
   const staffWithEmail = await Promise.all(
     (staff ?? []).map(async (p) => ({ ...p, email: (await db.auth.admin.getUserById(p.id)).data.user?.email ?? "" })),
@@ -53,6 +58,7 @@ export async function GET() {
     reports: (openReports.data ?? []).map((r) => ({ ...r, ...brief(r.question_id) })),
     flagged,
     staff: staffWithEmail,
+    completions,
   });
 }
 
