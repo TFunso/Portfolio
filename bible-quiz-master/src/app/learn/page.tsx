@@ -1,4 +1,5 @@
 "use client";
+import { Icon } from "@/components/Icon";
 import { PremiumBadge } from "@/components/PremiumBadge";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -83,8 +84,8 @@ export default function LearnPage() {
 
       <div className="grid gap-4 md:grid-cols-2">
         <Link href="/verses" className="card group flex flex-col transition hover:shadow-md">
-          <span aria-hidden className="text-3xl">📖</span>
-          <h2 className="mt-2 text-xl font-bold group-hover:underline">Verse Master</h2>
+          <span className="grid h-12 w-12 place-items-center rounded-2xl bg-royal text-white shadow-sm"><Icon name="book" /></span>
+          <h2 className="mt-3 text-xl font-bold group-hover:underline">Verse Master</h2>
           <p className="mt-1 text-sm muted">Memorize Scripture: fill the gap, put the verse in order, match it to its reference.</p>
           {ready && verseTotal !== null && (
             <div className="mt-3">
@@ -96,8 +97,8 @@ export default function LearnPage() {
           <span className="btn-royal btn-sm mt-4 self-start">Start practising</span>
         </Link>
         <Link href="/practice" className="card group flex flex-col transition hover:shadow-md">
-          <span aria-hidden className="text-3xl">🧠</span>
-          <h2 className="mt-2 text-xl font-bold group-hover:underline">Smart Practice</h2>
+          <span className="grid h-12 w-12 place-items-center rounded-2xl bg-gold text-[#14213D] shadow-sm"><Icon name="target" /></span>
+          <h2 className="mt-3 text-xl font-bold group-hover:underline">Smart Practice</h2>
           <p className="mt-1 text-sm muted">Questions get harder after two right in a row and easier after two wrong, so you&apos;re always at the edge of what you know.</p>
           {ready && accuracy !== null && (
             <div className="mt-3">
