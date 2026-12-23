@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { BottomTabs, Header } from "@/components/Nav";
 import { ProgressProvider } from "@/components/ProgressProvider";
 import { ServiceWorker } from "@/components/ServiceWorker";
@@ -42,6 +43,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <BottomTabs />
         </ProgressProvider>
         <ServiceWorker />
+        {/* Vercel Web Analytics: cookieless page-view counts. Only served on Vercel deployments. */}
+        {process.env.VERCEL && (
+          <>
+            <Script id="va-init" strategy="afterInteractive">{"window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};"}</Script>
+            <Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
+          </>
+        )}
       </body>
     </html>
   );

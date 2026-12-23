@@ -27,7 +27,7 @@ export default function Privacy() {
       <p>Payments are handled by Stripe. Your card details go to Stripe, never to us. We receive the email used, what was bought and the amount.</p>
 
       <h2 className="text-xl font-bold">Who else processes data</h2>
-      <p>Vercel hosts the website (and keeps standard server logs, such as IP addresses, for security). Supabase hosts the database and sends sign-in emails. Stripe processes payments. There are no ads, no advertising trackers and no analytics cookies.</p>
+      <p>Vercel hosts the website (and keeps standard server logs, such as IP addresses, for security). Supabase hosts the database and sends sign-in emails. Stripe processes payments. There are no ads, no advertising trackers and no analytics cookies. We use Vercel Web Analytics to count page visits and see which pages and websites people arrive from; it uses no cookies and doesn&apos;t identify you.</p>
 
       <h2 className="text-xl font-bold">Contact</h2>
       <p>{CONTACT_EMAIL ? <>Questions or requests: <a className="underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</> : "Use the contact details on the site or your receipt."}</p>
