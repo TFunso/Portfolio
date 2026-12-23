@@ -2,7 +2,8 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
-import { AUDIENCES, KNOWLEDGE, KNOWLEDGE_ORDER, type Audience, type Knowledge } from "@/lib/progress";
+import { nextStep } from "@/lib/next-step";
+import { AUDIENCES, GOAL_ORDER, GOALS, KNOWLEDGE, KNOWLEDGE_ORDER, type Audience, type Goal, type Knowledge } from "@/lib/progress";
 
 const AUDIENCE_ICONS: Record<Audience, string> = { kids: "🧒", teens: "🧑", adults: "🧔", mixed: "👨‍👩‍👧" };
 
@@ -12,16 +13,19 @@ export default function StartPage() {
   const [step, setStep] = useState(0);
   const [audience, setAudience] = useState<Audience>(progress.profile.audience);
   const [knowledge, setKnowledge] = useState<Knowledge>(progress.profile.knowledge);
+  const [goal, setGoal] = useState<Goal | undefined>(progress.profile.goal);
   const [name, setName] = useState(progress.profile.name);
 
   const finish = () => {
-    updateProfile({ audience, knowledge, name: name.trim(), onboarded: true });
-    router.push("/play");
+    const profile = { ...progress.profile, audience, knowledge, goal, name: name.trim(), onboarded: true };
+    updateProfile(profile);
+    // Start where their goal points; without a goal, the games menu as before.
+    router.push(goal ? nextStep({ ...progress, profile }, Math.floor(Math.random() * 1e9) + 1).href : "/play");
   };
 
   return (
     <div className="mx-auto max-w-xl space-y-6">
-      <p className="text-sm muted">Step {step + 1} of 3</p>
+      <p className="text-sm muted">Step {step + 1} of 4</p>
       {step === 0 && (
         <section className="space-y-4 animate-slide-up">
           <h1 className="text-3xl font-bold">Who&apos;s playing?</h1>
@@ -56,12 +60,30 @@ export default function StartPage() {
       )}
       {step === 2 && (
         <section className="space-y-4 animate-slide-up">
+          <h1 className="text-3xl font-bold">What would you like to achieve?</h1>
+          <p className="muted">We&apos;ll suggest what to play next based on this. You can change it any time in Settings.</p>
+          <div className="grid gap-2">
+            {GOAL_ORDER.map((g) => (
+              <button key={g} type="button" aria-pressed={goal === g} onClick={() => setGoal(g)} className={`rounded-xl border-2 px-4 py-3 text-left ${goal === g ? "border-royal bg-royal-soft" : "border-ink/15 bg-surface"}`}>
+                <span className="block font-semibold"><span aria-hidden>{GOALS[g].icon} </span>{GOALS[g].label}</span>
+                <span className="text-sm muted">{GOALS[g].description}</span>
+              </button>
+            ))}
+          </div>
+          <div className="flex gap-3">
+            <button className="btn-ghost" onClick={() => setStep(1)}>Back</button>
+            <button className="btn-primary flex-1" onClick={() => setStep(3)}>{goal ? "Next" : "Skip"}</button>
+          </div>
+        </section>
+      )}
+      {step === 3 && (
+        <section className="space-y-4 animate-slide-up">
           <h1 className="text-3xl font-bold">What should we call you?</h1>
           <p className="muted">Optional. Used on your certificates and when you play in a competition. It stays on this device unless you create an account.</p>
           <input className="field text-lg" autoFocus maxLength={40} value={name} onChange={(e) => setName(e.target.value)} placeholder="First name or nickname" />
           {audience === "kids" && <p className="notice">For children, a first name or nickname is best. Please don&apos;t enter a full name.</p>}
           <div className="flex gap-3">
-            <button className="btn-ghost" onClick={() => setStep(1)}>Back</button>
+            <button className="btn-ghost" onClick={() => setStep(2)}>Back</button>
             <button className="btn-gold flex-1" onClick={finish}>Start playing</button>
           </div>
         </section>

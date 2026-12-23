@@ -1,7 +1,11 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { ProgressBar } from "@/components/ProgressBar";
 import { useProgress } from "@/components/ProgressProvider";
+import { useVerses } from "@/components/useVerses";
+import { LEVELS } from "@/lib/adventure";
+import { masteredVerseCount, nextAdventureLevel, passedLevelCount } from "@/lib/next-step";
 import { BOOKS, CATEGORIES } from "@/lib/catalog";
 import { KNOWLEDGE, topicInsights } from "@/lib/progress";
 import { DEFAULT_SETTINGS, settingsToQuery } from "@/lib/quiz";
@@ -11,7 +15,12 @@ export default function LearnPage() {
   const router = useRouter();
   const { progress, ready } = useProgress();
   const insights = topicInsights(progress);
-  const mastered = Object.values(progress.verses).filter((v) => v.mastered).length;
+  const { verses, locked } = useVerses();
+  const mastered = masteredVerseCount(progress);
+  const verseTotal = verses ? verses.length + locked : null;
+  const passed = passedLevelCount(progress);
+  const nextLevel = nextAdventureLevel(progress);
+  const accuracy = progress.stats.answered ? Math.round((progress.stats.correct / progress.stats.answered) * 100) : null;
   const go = (patch: Partial<QuizSettings>) =>
     router.push(`/quiz?${settingsToQuery({ ...DEFAULT_SETTINGS, difficulties: KNOWLEDGE[progress.profile.knowledge].difficulties, count: 10, ...patch, seed: Math.floor(Math.random() * 1e9) + 1 })}`);
 
@@ -22,17 +31,58 @@ export default function LearnPage() {
         <p className="mt-1 muted">Study at your own pace. Every answer shows the verse it comes from.</p>
       </div>
 
+      <section className="card space-y-4" aria-labelledby="journey">
+        <h2 id="journey" className="text-xl font-bold">Your learning journey</h2>
+        {ready ? (
+          <div className="grid gap-5 sm:grid-cols-3">
+            <div>
+              <p className="flex justify-between text-sm font-semibold"><span>Bible Adventure</span><span>{passed} / {LEVELS.length} levels</span></p>
+              <div className="mt-2"><ProgressBar value={passed} max={LEVELS.length} label="Bible Adventure levels passed" tone="gold" /></div>
+              <Link href={nextLevel ? `/adventure/${nextLevel.id}` : "/adventure"} className="mt-2 inline-block text-sm font-semibold text-royal-ink underline">
+                {nextLevel ? `Next: ${nextLevel.title}` : "All levels passed. Replay for stars"}
+              </Link>
+            </div>
+            <div>
+              <p className="flex justify-between text-sm font-semibold"><span>Memory verses</span><span>{mastered}{verseTotal !== null ? ` / ${verseTotal}` : ""} mastered</span></p>
+              <div className="mt-2"><ProgressBar value={mastered} max={verseTotal ?? 1} label="Memory verses mastered" /></div>
+              <Link href="/verses" className="mt-2 inline-block text-sm font-semibold text-royal-ink underline">{mastered ? "Learn your next verse" : "Learn your first verse"}</Link>
+            </div>
+            <div>
+              <p className="flex justify-between text-sm font-semibold"><span>Jacob&apos;s Ladder</span><span>best {progress.ladder.bestRung} / 15 rungs</span></p>
+              <div className="mt-2"><ProgressBar value={progress.ladder.bestRung} max={15} label="Best Jacob's Ladder climb" tone="gold" /></div>
+              <Link href="/ladder" className="mt-2 inline-block text-sm font-semibold text-royal-ink underline">{progress.ladder.climbs ? "Climb again" : "Take your first climb"}</Link>
+            </div>
+          </div>
+        ) : (
+          <p className="text-sm muted">Loading your progress…</p>
+        )}
+      </section>
+
       <div className="grid gap-4 md:grid-cols-2">
-        <Link href="/verses" className="card group transition hover:shadow-md">
+        <Link href="/verses" className="card group flex flex-col transition hover:shadow-md">
           <span aria-hidden className="text-3xl">📖</span>
           <h2 className="mt-2 text-xl font-bold group-hover:underline">Verse Master</h2>
           <p className="mt-1 text-sm muted">Memorize Scripture: fill the gap, put the verse in order, match it to its reference.</p>
-          {ready && <p className="mt-2 text-xs font-semibold text-royal-ink">{mastered} verses mastered</p>}
+          {ready && verseTotal !== null && (
+            <div className="mt-3">
+              <p className="mb-1 text-xs font-semibold text-royal-ink">{mastered} / {verseTotal} verses mastered</p>
+              <ProgressBar value={mastered} max={verseTotal} label="Memory verses mastered" />
+              {locked > 0 && <p className="mt-1 text-xs muted">{verses!.length} free · {locked} more with Premium</p>}
+            </div>
+          )}
+          <span className="btn-royal btn-sm mt-4 self-start">Start practising</span>
         </Link>
-        <Link href="/practice" className="card group transition hover:shadow-md">
+        <Link href="/practice" className="card group flex flex-col transition hover:shadow-md">
           <span aria-hidden className="text-3xl">🧠</span>
           <h2 className="mt-2 text-xl font-bold group-hover:underline">Smart Practice</h2>
           <p className="mt-1 text-sm muted">Questions get harder after two right in a row and easier after two wrong, so you&apos;re always at the edge of what you know.</p>
+          {ready && accuracy !== null && (
+            <div className="mt-3">
+              <p className="mb-1 text-xs font-semibold text-royal-ink">Overall accuracy {accuracy}% · {progress.stats.answered} questions answered</p>
+              <ProgressBar value={progress.stats.correct} max={progress.stats.answered} label="Overall accuracy" tone="gold" />
+            </div>
+          )}
+          <span className="btn-royal btn-sm mt-4 self-start">Start practising</span>
         </Link>
       </div>
 

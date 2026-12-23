@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
-import { AUDIENCES, KNOWLEDGE, KNOWLEDGE_ORDER, newProgress, normalizeProgress, type Audience } from "@/lib/progress";
+import { AUDIENCES, GOAL_ORDER, GOALS, KNOWLEDGE, KNOWLEDGE_ORDER, newProgress, normalizeProgress, type Audience } from "@/lib/progress";
 import { DEFAULT_DISPLAY, readDisplay, saveDisplay, type DisplaySettings } from "@/lib/settings";
 import { play } from "@/lib/sound";
 
@@ -79,6 +79,18 @@ export default function SettingsPage() {
               <button key={k} type="button" aria-pressed={progress.profile.knowledge === k} onClick={() => updateProfile({ knowledge: k, onboarded: true })} className={`rounded-xl border-2 px-4 py-3 text-left ${progress.profile.knowledge === k ? "border-royal bg-royal-soft" : "border-ink/15 bg-surface"}`}>
                 <span className="block font-semibold">{KNOWLEDGE[k].label}</span>
                 <span className="text-sm muted">{KNOWLEDGE[k].description}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+        <fieldset id="goal" className="scroll-mt-24">
+          <legend className="label">Learning goal</legend>
+          <p className="mb-2 text-sm muted">Used to suggest what to do next on the home page.</p>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {GOAL_ORDER.map((g) => (
+              <button key={g} type="button" aria-pressed={progress.profile.goal === g} onClick={() => updateProfile({ goal: g, onboarded: true })} className={`rounded-xl border-2 px-4 py-3 text-left ${progress.profile.goal === g ? "border-royal bg-royal-soft" : "border-ink/15 bg-surface"}`}>
+                <span className="block font-semibold"><span aria-hidden>{GOALS[g].icon} </span>{GOALS[g].label}</span>
+                <span className="text-sm muted">{GOALS[g].description}</span>
               </button>
             ))}
           </div>
