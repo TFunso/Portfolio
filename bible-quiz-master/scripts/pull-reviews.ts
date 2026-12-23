@@ -3,6 +3,8 @@
  * Copies decisions made on the website's /review page into data/reviews.json, then rebuild with
  * "npm run bank:build" and commit, so every approval is kept in the project history.
  * Needs NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SECRET_KEY (or SUPABASE_SERVICE_ROLE_KEY), e.g. in .env.local.
+ * Or, with no keys: npm run bank:pull-reviews -- --file review-decisions.json
+ * (the file from "Download review decisions" on the Admin page).
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { createClient } from "@supabase/supabase-js";
@@ -16,14 +18,30 @@ for (const f of [".env.local", ".env"]) {
   }
 }
 
-async function main() {
+interface Row { question_id: string; content_hash: string; decision: "approved" | "rejected"; note: string | null; reviewer_name: string; created_at: string }
+
+async function fetchRows(): Promise<Row[]> {
+  const i = process.argv.indexOf("--file");
+  if (i !== -1) {
+    const path = process.argv[i + 1];
+    if (!path) throw new Error("Give the file after --file.");
+    const rows = JSON.parse(readFileSync(path, "utf8")) as Row[];
+    if (!Array.isArray(rows) || rows.some((r) => typeof r?.question_id !== "string" || typeof r.content_hash !== "string" || (r.decision !== "approved" && r.decision !== "rejected") || typeof r.reviewer_name !== "string" || typeof r.created_at !== "string")) {
+      throw new Error(`${path} isn't a review decisions file.`);
+    }
+    return rows;
+  }
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.SUPABASE_SECRET_KEY ?? process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key) throw new Error("Set NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SECRET_KEY (in .env.local or the environment).");
   const db = createClient(url, key, { auth: { persistSession: false } });
   const { data, error } = await db.from("question_reviews").select("question_id, content_hash, decision, note, reviewer_name, created_at").order("created_at", { ascending: true });
   if (error) throw new Error(error.message);
+  return data as Row[];
+}
 
+async function main() {
+  const data = await fetchRows();
   const reviews = loadReviews();
   const { questions } = compile(loadSource(), loadKjv(), reviews);
   const hashes = new Map(questions.map((q) => [q.id, q.contentHash]));

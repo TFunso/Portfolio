@@ -122,7 +122,7 @@ Tips: put the projector computer on mains power and stop it sleeping. The game k
 3. They review at `/review` (approve, or reject with a reason).
 4. To publish their decisions to the live bank, on your computer with the Supabase settings in `.env.local`:
    ```bash
-   npm run bank:pull-reviews   # copies web decisions into data/reviews.json
+   npm run bank:pull-reviews   # copies web decisions into data/reviews.json (or: -- --file review-decisions.json, downloaded from Admin)
    npm run bank:build
    git commit -am "Question reviews" && git push
    ```

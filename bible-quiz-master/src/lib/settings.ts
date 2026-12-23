@@ -7,7 +7,7 @@ export interface DisplaySettings {
 }
 
 export const SETTINGS_KEY = "bqm-settings";
-export const DEFAULT_DISPLAY: DisplaySettings = { theme: "system", text: "normal", motion: "system", sound: false };
+export const DEFAULT_DISPLAY: DisplaySettings = { theme: "system", text: "normal", motion: "system", sound: true };
 
 export function readDisplay(): DisplaySettings {
   if (typeof window === "undefined") return DEFAULT_DISPLAY;
