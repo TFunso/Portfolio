@@ -3,7 +3,7 @@
  * by. Kept on the device for 30 days (first tagged link wins) and sent with the anonymous
  * counters. No names, emails or device ids.
  */
-export const SOURCES = ["youtube", "instagram", "facebook", "tiktok", "whatsapp", "email", "other"] as const;
+export const SOURCES = ["youtube", "instagram", "facebook", "tiktok", "whatsapp", "email", "share", "other", "direct"] as const;
 export interface Source { source: (typeof SOURCES)[number]; content: string }
 
 const KEY = "bqm-source-v1";
@@ -61,7 +61,7 @@ export function rememberSource(incoming: Source): void {
 
 // ---- Admin summary ----
 
-export const SOURCE_EVENTS = ["visit", "started", "finished", "first_finished", "checkout"] as const;
+export const SOURCE_EVENTS = ["visit", "started", "finished", "first_finished", "checkout", "premium_view", "signup", "subscribe", "inquiry", "share"] as const;
 export type SourceEvent = (typeof SOURCE_EVENTS)[number];
 
 export interface SourceRow { day: string; source: string; content: string; event: string; count: number }
@@ -69,6 +69,7 @@ export interface SourcePurchase { source: string | null; source_content: string 
 export interface SourceSummary {
   source: string; content: string;
   visits: number; started: number; finished: number; firstGames: number; checkouts: number; purchases: number;
+  premiumViews: number; signups: number; subscribes: number; inquiries: number; shares: number;
   revenue: Record<string, number>;
 }
 
@@ -78,10 +79,10 @@ export function summarizeSources(rows: SourceRow[], purchases: SourcePurchase[])
   const line = (source: string, content: string) => {
     const key = `${source}/${content}`;
     let l = byKey.get(key);
-    if (!l) byKey.set(key, (l = { source, content, visits: 0, started: 0, finished: 0, firstGames: 0, checkouts: 0, purchases: 0, revenue: {} }));
+    if (!l) byKey.set(key, (l = { source, content, visits: 0, started: 0, finished: 0, firstGames: 0, checkouts: 0, purchases: 0, premiumViews: 0, signups: 0, subscribes: 0, inquiries: 0, shares: 0, revenue: {} }));
     return l;
   };
-  const field = { visit: "visits", started: "started", finished: "finished", first_finished: "firstGames", checkout: "checkouts" } as const;
+  const field = { visit: "visits", started: "started", finished: "finished", first_finished: "firstGames", checkout: "checkouts", premium_view: "premiumViews", signup: "signups", subscribe: "subscribes", inquiry: "inquiries", share: "shares" } as const;
   for (const r of rows) {
     const f = field[r.event as SourceEvent];
     if (f) line(r.source, r.content)[f] += r.count;

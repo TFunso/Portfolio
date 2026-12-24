@@ -41,7 +41,7 @@ export async function POST(req: NextRequest) {
     });
     if (!session.url) return fail("Could not start checkout.", 502);
     const db = adminSupabase();
-    if (db && from) await recordSource(db, from, "checkout").catch(() => {});
+    if (db) await recordSource(db, from, "checkout").catch(() => {});
     return json({ url: session.url });
   } catch {
     return fail("Could not start checkout. Please try again.", 502);

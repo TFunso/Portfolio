@@ -5,6 +5,7 @@ import { LEVELS } from "@/lib/adventure";
 import { bankStats } from "@/lib/server-bank";
 import { ebookReady, livePrices, managedPayments, paymentsEnabled } from "@/lib/stripe";
 import { adminEnabled } from "@/lib/supabase/server";
+import { TrackPage } from "@/components/TrackPage";
 import { BuyButton } from "./BuyButton";
 
 export const metadata: Metadata = { title: "Plans" };
@@ -53,6 +54,7 @@ export default async function Pricing() {
   return (
     <div className="space-y-10">
       <div className="text-center">
+        <TrackPage event="premium_view" />
         <h1 className="text-4xl font-bold">Plans</h1>
         <p className="mx-auto mt-2 max-w-xl muted">Start free. Upgrade once for a year: no subscription, nothing renews automatically.</p>
       </div>

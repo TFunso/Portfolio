@@ -5,6 +5,7 @@ import { BottomTabs, Header } from "@/components/Nav";
 import { ProgressProvider } from "@/components/ProgressProvider";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import { SourceCapture } from "@/components/SourceCapture";
+import { emailEnabled } from "@/lib/email";
 import { PREPAINT_SCRIPT } from "@/lib/settings";
 import "./globals.css";
 
@@ -39,6 +40,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/privacy" className="underline">Privacy</Link>
               <Link href="/terms" className="underline">Terms</Link>
               <Link href="/unlock" className="underline">Enter a code</Link>
+              <Link href="/churches" className="underline">For churches</Link>
+              {emailEnabled() && <Link href="/free-questions" className="underline">Free PDF</Link>}
             </p>
           </footer>
           <BottomTabs />

@@ -1,7 +1,7 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { clearStarted, trackGameCompleted } from "@/lib/analytics";
+import { clearStarted, reportSignup, trackGameCompleted } from "@/lib/analytics";
 import type { Limits, Plan } from "@/lib/access";
 import { mergeProgress, newProgress, normalizeProgress, recordResult, type Gains, type GameResult, type Profile, type Progress } from "@/lib/progress";
 
@@ -86,6 +86,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     refreshMe().then(async (m) => {
       if (!m?.user || !m.features.accounts) return;
       signedIn.current = true;
+      reportSignup();
       try {
         const r = await fetch("/api/progress", { cache: "no-store" });
         if (!r.ok) throw new Error();
