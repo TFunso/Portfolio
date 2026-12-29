@@ -26,8 +26,11 @@ export default function Privacy() {
       <h2 className="text-xl font-bold">Competitions and class quizzes</h2>
       <p>Players type a name to join. Names and answers in live competitions are deleted about a week after the game. Class quiz results are deleted 90 days after the quiz is created. Use first names or nicknames.</p>
 
+      <h2 className="text-xl font-bold">Weekly Leaderboard</h2>
+      <p>If you join, we keep your nickname and your daily scores, and everyone can see your nickname and points. A secret saved in your browser lets you keep playing under that name. If you are signed in when you join, the name is linked to your account. Don&apos;t use your full name. You can remove your name and scores with the button on the leaderboard page, and we can remove any nickname.</p>
+
       <h2 className="text-xl font-bold">Children</h2>
-      <p>Children can play without an account; nothing about them is sent to us. Accounts are for people aged 13 and over. A parent or teacher can create one and supervise. If you believe a child under 13 has made an account, contact us and we&apos;ll delete it.</p>
+      <p>Children can play without an account. If they join the Weekly Leaderboard or type a name into a competition or class quiz, we receive that name and their scores, so they should use a nickname. Accounts are for people aged 13 and over. A parent or teacher can create one and supervise. If you believe a child under 13 has made an account, contact us and we&apos;ll delete it.</p>
 
       <h2 className="text-xl font-bold">Payments</h2>
       <p>Payments are handled by Stripe. Your card details go to Stripe, never to us. We receive the email used, what was bought and the amount.</p>

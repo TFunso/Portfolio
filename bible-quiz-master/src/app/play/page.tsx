@@ -44,6 +44,7 @@ export default function PlayPage() {
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <GameCard href="/daily" icon="☀️" title="Daily Challenge" body="Ten new questions every day, the same for everyone. Keep your streak going." meta={ready ? `🔥 ${progress.streak.current}-day streak · best ${progress.streak.best}` : undefined} cta="Play today's" />
+        <GameCard href="/leaderboard" icon="🥇" title="Weekly Leaderboard" tone="royal" body="One scored quiz a day. Add up your points and see your nickname on this week's board." cta="Join in" />
         <GameCard href="/adventure" icon="🧭" title="Bible Adventure" tone="royal" body="Eight levels from Creation to Revelation. Score 80% to unlock the next, with unlimited retries." meta={ready ? `${passed} of ${LEVELS.length} levels passed` : undefined} cta="Continue the journey" />
         <GameCard href="/ladder" icon="🪜" title="Jacob's Ladder" tone="royal" body="Climb 15 rungs of harder and harder questions. Four lifelines to help you up." meta={ready && progress.ladder.bestRung ? `Best: rung ${progress.ladder.bestRung} · ${progress.ladder.bestPoints.toLocaleString()} points` : undefined} cta="Start climbing" />
         <GameCard href="/speed" icon="⚡" title="Speed Challenge" body="How many can you get right in 30 seconds, a minute, or five minutes?" meta={ready && progress.speed["60"] ? `Best in 60 seconds: ${progress.speed["60"]}` : undefined} cta="Beat the clock" />
