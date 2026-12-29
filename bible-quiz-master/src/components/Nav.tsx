@@ -6,7 +6,7 @@ import { levelInfo } from "@/lib/progress";
 import { useProgress } from "./ProgressProvider";
 
 const SECTIONS: { href: string; label: string; icon: IconName; match: string[] }[] = [
-  { href: "/play", label: "Play", icon: "play", match: ["/play", "/adventure", "/ladder", "/speed", "/daily", "/family", "/quiz"] },
+  { href: "/play", label: "Play", icon: "play", match: ["/play", "/adventure", "/ladder", "/speed", "/daily", "/family", "/quiz", "/leaderboard"] },
   { href: "/learn", label: "Learn", icon: "book", match: ["/learn", "/verses", "/practice"] },
   { href: "/generate", label: "Create", icon: "create", match: ["/generate", "/print", "/class"] },
   { href: "/compete", label: "Compete", icon: "trophy", match: ["/compete"] },

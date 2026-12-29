@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { AdminCompletions } from "@/components/AdminCompletions";
+import { AdminLeaderboard } from "@/components/AdminLeaderboard";
 import { AdminGrowth, type Inquiry } from "@/components/AdminGrowth";
 import { AdminSources } from "@/components/AdminSources";
 import type { Period } from "@/lib/report";
@@ -63,6 +64,8 @@ export default function AdminPage() {
       <AdminGrowth period={data.growth.period} subscribers={data.growth.subscribers} inquiries={data.inquiries} onHandled={(id) => post({ action: "handled", id }, "Marked as handled.")} />
 
       <AdminSources sources={data.sources} />
+
+      <AdminLeaderboard />
 
       <section className="card space-y-2">
         <h2 className="text-xl font-bold">Question review decisions</h2>
