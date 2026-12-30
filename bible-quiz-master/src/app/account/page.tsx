@@ -8,6 +8,17 @@ import { browserSupabase } from "@/lib/supabase/browser";
 
 const PLAN_NAME = { free: "Free", premium: "Premium", church: "Church" } as const;
 
+// The email we're waiting on, kept so the code box is still there after a visit to the mail app.
+const PENDING = "bqm-signin-email";
+const PENDING_MS = 60 * 60 * 1000;
+const forget = () => {
+  try {
+    localStorage.removeItem(PENDING);
+  } catch {
+    /* storage blocked: nothing was kept */
+  }
+};
+
 function Account() {
   const { me, syncState, replace, refreshMe } = useProgress();
   const params = useSearchParams();
@@ -24,7 +35,23 @@ function Account() {
   const [code, setCode] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "sent" | "verifying">("idle");
   const [error, setError] = useState<string | null>(params.get("error") === "link" ? "That sign-in link has expired or was already used. Send yourself a new one." : null);
+  const [inApp, setInApp] = useState(false);
   const sb = browserSupabase();
+  useEffect(() => {
+    setInApp(window.matchMedia("(display-mode: standalone)").matches || (navigator as { standalone?: boolean }).standalone === true);
+    try {
+      const p = JSON.parse(localStorage.getItem(PENDING) ?? "null") as { email: string; at: number } | null;
+      if (p && Date.now() - p.at < PENDING_MS) {
+        setEmail(p.email);
+        setState("sent");
+      } else forget();
+    } catch {
+      forget();
+    }
+  }, []);
+  useEffect(() => {
+    if (me?.user) forget();
+  }, [me]);
 
   if (!me) return <p>Loading…</p>;
 
@@ -45,7 +72,14 @@ function Account() {
     if (error) {
       setState("idle");
       setError(error.status === 429 ? "Too many sign-in emails. Please wait a minute and try again." : "Could not send the email. Check the address and try again.");
-    } else setState("sent");
+    } else {
+      setState("sent");
+      try {
+        localStorage.setItem(PENDING, JSON.stringify({ email: email.trim(), at: Date.now() }));
+      } catch {
+        /* storage blocked: the box just won't survive a reload */
+      }
+    }
   };
 
   const verify = async (e: React.FormEvent) => {
@@ -56,7 +90,10 @@ function Account() {
     if (error) {
       setState("sent");
       setError("That code didn't work. Check it, or use the link in the email.");
-    } else location.assign("/account");
+    } else {
+      forget();
+      location.assign("/account");
+    }
   };
 
   if (!me.user) {
@@ -69,16 +106,18 @@ function Account() {
         {state === "sent" || state === "verifying" ? (
           <section className="card space-y-4" aria-live="polite">
             <p className="text-lg font-semibold">Check your email</p>
-            <p className="muted">We sent a sign-in link to <strong>{email}</strong>. Open it on this device. It can take a minute; check spam if it doesn&apos;t arrive.</p>
+            <p className="muted">
+              We sent an email to <strong>{email}</strong>. {inApp ? "Type the code from it below. The link in the email opens your browser, not this app." : "Open the link on this device, or type the code below."} It can take a minute; check spam if it doesn&apos;t arrive.
+            </p>
             <form onSubmit={verify} className="space-y-2">
-              <label className="label" htmlFor="otp">Or enter the code from the email</label>
+              <label className="label" htmlFor="otp">Code from the email</label>
               <div className="flex gap-2">
                 <input id="otp" className="field tracking-widest" inputMode="numeric" autoComplete="one-time-code" maxLength={10} value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))} />
-                <button className="btn-primary" disabled={code.length < 6 || state === "verifying"}>Sign in</button>
+                <button className="btn-primary shrink-0 whitespace-nowrap" disabled={code.length < 6 || state === "verifying"}>Sign in</button>
               </div>
             </form>
             {error && <p className="text-bad" role="alert">{error}</p>}
-            <button className="text-sm underline" onClick={() => { setState("idle"); setCode(""); }}>Use a different email</button>
+            <button className="text-sm underline" onClick={() => { forget(); setState("idle"); setCode(""); }}>Use a different email</button>
           </section>
         ) : (
           <form className="card space-y-4" onSubmit={send}>
