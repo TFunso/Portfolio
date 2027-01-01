@@ -71,7 +71,7 @@ export default function GeneratePage() {
 
         <details className="group">
           <summary className="label cursor-pointer select-none">
-            Books {s.books.length ? `(${s.books.length} selected)` : "(all)"} <span className="text-gold group-open:hidden">show</span>
+            Books {s.books.length ? `(${s.books.length} selected)` : "(all)"} <span className="text-gold-ink group-open:hidden">show</span>
           </summary>
           <Chips label="" items={books.map((b) => [b.name, b.name] as [string, string])} selected={s.books} onChange={(v) => set({ books: v })} />
         </details>

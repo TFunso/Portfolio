@@ -2,6 +2,7 @@ import Link from "next/link";
 import { HomeWelcome } from "@/components/HomeWelcome";
 import { Icon, type IconName } from "@/components/Icon";
 import { InstallCard } from "@/components/InstallApp";
+import { Lumi } from "@/components/Lumi";
 import { bankStats } from "@/lib/server-bank";
 
 const choices: { href: string; icon: IconName; title: string; body: string; cta: string; tone: "royal" | "gold" | "brand" }[] = [
@@ -12,30 +13,35 @@ const choices: { href: string; icon: IconName; title: string; body: string; cta:
   { href: "/compete", icon: "trophy", title: "Live Competition", body: "For church or family: one screen hosts, everyone plays on a phone.", cta: "Host or join", tone: "gold" },
 ];
 
-const TONE = {
-  royal: { tile: "bg-royal text-white", glow: "bg-royal/15", cta: "text-royal-ink", hover: "hover:border-royal/50" },
-  gold: { tile: "bg-gold text-[#14213D]", glow: "bg-gold/20", cta: "text-gold-ink", hover: "hover:border-gold/60" },
-  brand: { tile: "bg-brand text-on-brand ring-1 ring-on-brand/15", glow: "bg-ink/10", cta: "text-ink", hover: "hover:border-ink/40" },
-};
-
+// Fixed deep colours so the white lettering stays readable in both themes.
+const TILE = { royal: "bg-[#7648E2]", gold: "bg-[#C2620A]", brand: "bg-[#0E857A]" };
+const OUTLINE = "[text-shadow:0_2px_0_#2A1C5E,2px_0_0_#2A1C5E,-2px_0_0_#2A1C5E,0_-2px_0_#2A1C5E,0_5px_0_#2A1C5E]";
 
 export default function Home() {
   const stats = bankStats();
   return (
     <div className="space-y-14">
-      <section className="relative overflow-hidden rounded-3xl bg-brand px-6 py-14 text-center text-on-brand sm:px-12">
-        <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-royal/40 blur-3xl" />
-        <div aria-hidden className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-gold/20 blur-3xl" />
-        <p className="eyebrow relative text-gold">Genesis to Revelation</p>
-        <h1 className="relative mx-auto mt-3 max-w-2xl text-4xl font-bold leading-tight sm:text-5xl">Learn the Bible. Play. Compete.</h1>
-        <p className="relative mx-auto mt-4 max-w-xl text-on-brand/80">
-          Bible quizzes and games for children, teens and adults, from beginners to competition players. Every question is tied to a verse you can read.
-        </p>
-        <div className="relative mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-          <Link href="/play" className="btn-gold text-lg">Start Playing Free</Link>
-          <Link href="/daily" className="btn border border-on-brand/30 text-on-brand hover:bg-white/10">Today&apos;s Daily Challenge</Link>
+      <section className="relative overflow-hidden rounded-[2rem] border-[3px] border-edge bg-gradient-to-b from-[#2B9BEF] to-[#A5E1FF] px-5 pb-6 pt-10 text-center shadow-card dark:from-[#16104A] dark:to-[#3A2C84] sm:px-12">
+        <span aria-hidden className="pointer-events-none absolute right-5 top-4 h-12 w-12 rounded-full bg-[#FFD23F] shadow-[0_0_40px_12px_rgba(255,210,63,.55)] dark:bg-[#F6F1FF] dark:shadow-[0_0_30px_8px_rgba(246,241,255,.35)]" />
+        <svg aria-hidden viewBox="0 0 430 120" preserveAspectRatio="none" className="pointer-events-none absolute inset-x-0 bottom-0 h-40 w-full">
+          <path d="M0 62Q80 4 180 56T430 30V120H0z" className="fill-[#9BE265] dark:fill-[#2C6B57]" />
+          <path d="M0 92Q140 40 270 88T430 74V120H0z" className="fill-[#6FC84C] dark:fill-[#1F5246]" />
+        </svg>
+        <p className="relative mx-auto inline-block rounded-full bg-[#2A1C5E] px-4 py-1 font-serif text-xs font-extrabold uppercase tracking-[0.18em] text-[#FFE36B]">Genesis to Revelation</p>
+        <h1 className={`relative mx-auto mt-3 max-w-2xl text-4xl font-extrabold leading-tight text-white sm:text-6xl ${OUTLINE}`}>
+          Learn the Bible. <span className="text-[#FFD23F]">Play. Compete.</span>
+        </h1>
+        <div className="relative mx-auto mt-5 flex max-w-xl items-end gap-3 text-left">
+          <Lumi className="h-28 w-28 shrink-0 animate-bob sm:h-36 sm:w-36" />
+          <p className="rounded-2xl border-[3px] border-edge bg-surface px-4 py-3 text-sm font-bold text-ink shadow-card sm:text-base">
+            Bible quizzes and games for children, teens and adults, from beginners to competition players. Every question is tied to a verse you can read.
+          </p>
         </div>
-        <p className="relative mt-8 text-sm text-on-brand/60">
+        <div className="relative mx-auto mt-6 flex max-w-xl flex-col justify-center gap-4 sm:flex-row">
+          <Link href="/play" className="btn-gold py-4 text-2xl font-extrabold">▶ Start Playing Free</Link>
+          <Link href="/daily" className="btn bg-[#7648E2] py-4 text-lg text-white hover:brightness-110">Today&apos;s Daily Challenge</Link>
+        </div>
+        <p className="relative mx-auto mt-6 inline-block rounded-full border-2 border-edge bg-surface px-4 py-1 text-sm font-bold text-ink">
           {stats.total} questions across {stats.books} books · {stats.verses} memory verses
         </p>
       </section>
@@ -46,28 +52,19 @@ export default function Home() {
 
       <section aria-labelledby="choices">
         <h2 id="choices" className="mb-6 text-2xl font-bold">What would you like to do?</h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
-          {choices.map((c, i) => {
-            const t = TONE[c.tone];
-            return (
-              <Link
-                key={c.href}
-                href={c.href}
-                className={`card group relative flex flex-col overflow-hidden border-2 border-transparent transition duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:-translate-y-1 ${t.hover} ${i < 2 ? "lg:col-span-3" : "lg:col-span-2"} ${i === 4 ? "sm:col-span-2" : ""}`}
-              >
-                <span aria-hidden className={`pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full blur-2xl ${t.glow}`} />
-                <span className={`relative grid h-14 w-14 place-items-center rounded-2xl shadow-sm ${t.tile}`}>
-                  <Icon name={c.icon} className="h-7 w-7" />
-                </span>
-                <span className="relative mt-4 block text-xl font-bold">{c.title}</span>
-                <span className="relative mt-1 block grow text-sm muted">{c.body}</span>
-                <span className={`relative mt-4 inline-flex items-center gap-1.5 text-sm font-semibold ${t.cta}`}>
-                  {c.cta}
-                  <Icon name="arrow" className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                </span>
-              </Link>
-            );
-          })}
+        <div className="grid grid-cols-2 gap-4 lg:grid-cols-6">
+          {choices.map((c, i) => (
+            <Link
+              key={c.href}
+              href={c.href}
+              className={`group flex flex-col items-center rounded-3xl border-[3px] border-edge p-4 text-center text-white shadow-btn transition hover:-translate-y-1 hover:brightness-110 active:translate-y-1 active:shadow-btn-down ${TILE[c.tone]} ${i < 2 ? "lg:col-span-3" : "lg:col-span-2"} ${i === 4 ? "col-span-2" : ""}`}
+            >
+              <Icon name={c.icon} className="h-16 w-16 transition-transform group-hover:scale-110" />
+              <span className="mt-2 block font-serif text-xl font-extrabold leading-tight">{c.title}</span>
+              <span className="mt-1 block grow text-xs font-bold sm:text-sm">{c.body}</span>
+              <span className="mt-3 inline-block rounded-full border-2 border-[#2A1C5E] bg-white px-3 py-1 font-serif text-sm font-extrabold text-[#2A1C5E]">{c.cta}</span>
+            </Link>
+          ))}
         </div>
       </section>
 

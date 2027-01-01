@@ -32,7 +32,7 @@ export default function AdventureMap() {
       </div>
 
       {ready && (
-        <section className="rounded-3xl bg-brand p-5 text-on-brand sm:p-7" aria-labelledby="journey">
+        <section className="rounded-3xl border-[3px] border-edge bg-brand p-5 text-on-brand shadow-card sm:p-7" aria-labelledby="journey">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2 id="journey" className="text-xl font-bold">Your journey</h2>
             <p className="text-sm text-on-brand/80">
@@ -51,7 +51,7 @@ export default function AdventureMap() {
                   <Link
                     href={`/adventure/${l.id}`}
                     aria-label={`Level ${l.id}: ${l.title}${done ? ", passed" : here ? ", you are here" : ""}`}
-                    className={`grid h-8 w-8 place-items-center rounded-full border-2 text-sm sm:h-12 sm:w-12 sm:text-xl ${done ? "border-gold bg-gold-soft" : here ? "border-on-brand bg-royal ring-4 ring-royal/40" : "border-on-brand/25 bg-brand grayscale"}`}
+                    className={`grid h-9 w-9 place-items-center rounded-full border-[3px] text-sm shadow-[0_4px_0_#2A1C5E] sm:h-12 sm:w-12 sm:text-xl ${done ? "border-gold bg-gold-soft" : here ? "border-on-brand bg-royal ring-4 ring-royal/40" : "border-on-brand/25 bg-brand grayscale"}`}
                   >
                     <span aria-hidden>{l.icon}</span>
                   </Link>

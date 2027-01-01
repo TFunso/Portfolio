@@ -4,8 +4,10 @@ import { useEffect, useState } from "react";
 import { levelInfo, type Badge, type Gains } from "@/lib/progress";
 import { prefersReducedMotion } from "@/lib/settings";
 import { play } from "@/lib/sound";
+import { Icon } from "./Icon";
+import { Lumi } from "./Lumi";
 
-const COLORS = ["#D4A647", "#6046B8", "#247A57", "#E9D48A", "#A898F0"];
+const COLORS = ["#FFD23F", "#FF5F7E", "#3F8CFF", "#8B5CF6", "#52C93F"];
 
 /** A short burst of falling confetti. Renders nothing when reduced motion is on. */
 export function Confetti({ fire }: { fire: boolean }) {
@@ -28,7 +30,7 @@ export function Confetti({ fire }: { fire: boolean }) {
 
 export function BadgeIcon({ badge, earned = true, size = "md" }: { badge: Badge; earned?: boolean; size?: "sm" | "md" | "lg" }) {
   const dims = size === "lg" ? "h-20 w-20 text-4xl" : size === "sm" ? "h-10 w-10 text-xl" : "h-14 w-14 text-2xl";
-  const ring = badge.tier === "royal" ? "from-royal to-[#8f7ae0]" : "from-gold to-[#f0d58c]";
+  const ring = badge.tier === "royal" ? "from-royal to-[#B79BFF]" : "from-gold to-[#FFE99A]";
   return (
     <span className={`grid shrink-0 place-items-center rounded-full bg-gradient-to-br p-[3px] ${earned ? ring : "from-ink/15 to-ink/15"} ${dims}`} aria-hidden>
       <span className={`grid h-full w-full place-items-center rounded-full bg-surface ${earned ? "" : "opacity-40 grayscale"}`}>{badge.icon}</span>
@@ -47,6 +49,13 @@ export function Rewards({ gains, xpTotal }: { gains: Gains; xpTotal: number }) {
   return (
     <section className="card space-y-4 animate-slide-up" aria-labelledby="rewards">
       <Confetti fire={celebrate} />
+      {celebrate && (
+        <div aria-hidden className="flex items-end justify-center gap-2">
+          <Icon name="star" className="h-14 w-14 animate-star" />
+          <Lumi className="h-28 w-28 animate-bob" />
+          <Icon name="star" className="h-14 w-14 animate-star [animation-delay:.25s]" />
+        </div>
+      )}
       <div className="flex flex-wrap items-end justify-between gap-3">
         <h2 id="rewards" className="flex items-center gap-3 text-xl font-bold">
           <span className="rounded-full bg-gold px-4 py-1.5 font-sans text-2xl font-extrabold text-[#14213D] shadow-sm animate-pop-in">+{gains.xp} XP</span>
