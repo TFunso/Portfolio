@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import Link from "next/link";
 import { markStarted } from "@/lib/analytics";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -195,7 +196,7 @@ export function QuizRunner() {
     <div className="mx-auto max-w-2xl space-y-5">
       {challenge && index === 0 && !given && (
         <p className="rounded-xl bg-royal-soft px-4 py-3 text-sm font-semibold text-royal-ink" role="status">
-          ⚔️ {challenge.name} scored {challenge.correct}/{challenge.total} on this quiz. Can you beat it?
+          <Art e="⚔️" className="mr-1 h-5 w-5 align-text-bottom" /> {challenge.name} scored {challenge.correct}/{challenge.total} on this quiz. Can you beat it?
         </p>
       )}
       {(quiz.shortfall > 0 || data.capped) && (

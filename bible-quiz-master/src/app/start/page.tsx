@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
@@ -32,7 +33,7 @@ export default function StartPage() {
           <div className="grid grid-cols-2 gap-3">
             {(Object.keys(AUDIENCES) as Audience[]).map((a) => (
               <button key={a} type="button" aria-pressed={audience === a} onClick={() => setAudience(a)} className={`card flex flex-col items-center gap-2 py-6 ${audience === a ? "border-2 border-royal bg-royal-soft" : ""}`}>
-                <span aria-hidden className="text-4xl">{AUDIENCE_ICONS[a]}</span>
+                <Art e={AUDIENCE_ICONS[a]} className="h-14 w-14" />
                 <span className="font-semibold">{AUDIENCES[a]}</span>
               </button>
             ))}
@@ -65,7 +66,7 @@ export default function StartPage() {
           <div className="grid gap-2">
             {GOAL_ORDER.map((g) => (
               <button key={g} type="button" aria-pressed={goal === g} onClick={() => setGoal(g)} className={`rounded-xl border-2 px-4 py-3 text-left ${goal === g ? "border-royal bg-royal-soft" : "border-ink/15 bg-surface"}`}>
-                <span className="block font-semibold"><span aria-hidden>{GOALS[g].icon} </span>{GOALS[g].label}</span>
+                <span className="block font-semibold"><Art e={GOALS[g].icon} className="mr-1 h-6 w-6 align-text-bottom" />{GOALS[g].label}</span>
                 <span className="text-sm muted">{GOALS[g].description}</span>
               </button>
             ))}

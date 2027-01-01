@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import Link from "next/link";
 import { markStarted } from "@/lib/analytics";
 import { useSearchParams } from "next/navigation";
@@ -88,7 +89,7 @@ function Learn() {
       {done && (
         <>
           <section className="card space-y-3 text-center">
-            <p className="text-5xl" aria-hidden>{results.every(Boolean) ? "💛" : "📖"}</p>
+            <p><Art e={results.every(Boolean) ? "💛" : "📖"} className="h-16 w-16" /></p>
             <h1 className="text-2xl font-bold">{results.every(Boolean) ? `${verse.ref} mastered!` : `${results.filter(Boolean).length} of ${results.length} right first time`}</h1>
             <p className="font-serif text-lg italic">{verse.text}</p>
             {!results.every(Boolean) && <p className="text-sm muted">Go through it once more with every step right to master it.</p>}

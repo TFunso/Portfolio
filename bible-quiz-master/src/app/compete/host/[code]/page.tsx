@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Confetti } from "@/components/Rewards";
@@ -111,7 +112,7 @@ export default function HostScreen({ params }: { params: { code: string } }) {
               const h = ["h-40", "h-28", "h-20"][i];
               return (
                 <li key={i} className="flex flex-col items-center gap-2">
-                  {p && <><span className="text-3xl" aria-hidden>{["🥇", "🥈", "🥉"][i]}</span><span className="font-bold">{p.name}</span><span className="text-sm">{p.score.toLocaleString()}</span></>}
+                  {p && <><Art e={["🥇", "🥈", "🥉"][i]} className="h-10 w-10" /><span className="font-bold">{p.name}</span><span className="text-sm">{p.score.toLocaleString()}</span></>}
                   <span className={`w-full rounded-t-xl ${h} ${p ? ["bg-gold", "bg-royal", "bg-ok"][i] : ""}`} />
                 </li>
               );

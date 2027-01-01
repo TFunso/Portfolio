@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
@@ -106,7 +107,7 @@ export default function FamilyNight() {
             <div className="space-y-2">
               {teams.map((t, i) => (
                 <div key={i} className="flex items-center gap-2">
-                  <span aria-hidden className={`grid h-10 w-10 shrink-0 place-items-center rounded-full text-xl ${COLORS[i]}`}>{ICONS[i]}</span>
+                  <span aria-hidden className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${COLORS[i]}`}><Art e={ICONS[i]} /></span>
                   <label className="sr-only" htmlFor={`team-${i}`}>Team {i + 1} name</label>
                   <input id={`team-${i}`} className="field" maxLength={24} value={t} onChange={(e) => setTeams((ts) => ts.map((x, j) => (j === i ? e.target.value : x)))} />
                   {teams.length > 2 && <button type="button" className="btn-ghost btn-sm" aria-label={`Remove ${t}`} onClick={() => setTeams((ts) => ts.filter((_, j) => j !== i))}>✕</button>}
@@ -149,7 +150,7 @@ export default function FamilyNight() {
     <ul className="grid gap-2" style={{ gridTemplateColumns: `repeat(${teams.length}, minmax(0, 1fr))` }} aria-label="Scores">
       {teams.map((t, i) => (
         <li key={i} className={`rounded-xl p-3 text-center ${i === answeringTeam && phase === "playing" ? "ring-4 ring-gold" : ""} bg-surface border border-ink/10`}>
-          <span aria-hidden className={`mx-auto mb-1 grid h-9 w-9 place-items-center rounded-full text-lg ${COLORS[i]}`}>{ICONS[i]}</span>
+          <span aria-hidden className={`mx-auto mb-1 grid h-9 w-9 place-items-center rounded-full ${COLORS[i]}`}><Art e={ICONS[i]} className="h-7 w-7" /></span>
           <span className="block truncate text-sm font-semibold">{t}</span>
           <span className="block font-serif text-3xl font-bold">{scores[i]}</span>
         </li>
@@ -163,7 +164,7 @@ export default function FamilyNight() {
     return (
       <div className="mx-auto max-w-3xl space-y-6 text-center">
         <Confetti fire />
-        <p className="text-6xl" aria-hidden>🏆</p>
+        <p><Art e="🏆" className="h-20 w-20" /></p>
         <h1 className="text-4xl font-bold">{winners.length > 1 ? `It's a tie: ${winners.join(" and ")}!` : `${winners[0]} wins!`}</h1>
         <Board />
         <div className="flex justify-center gap-3">
@@ -180,7 +181,7 @@ export default function FamilyNight() {
     <div className="mx-auto max-w-3xl space-y-5">
       <Board />
       <div className="flex items-center justify-between text-sm">
-        <span className="text-lg font-bold">{ICONS[answeringTeam]} {teams[answeringTeam]}&apos;s {stealing !== null ? "steal" : "turn"}</span>
+        <span className="text-lg font-bold"><Art e={ICONS[answeringTeam]} className="mr-1 h-7 w-7 align-text-bottom" /> {teams[answeringTeam]}&apos;s {stealing !== null ? "steal" : "turn"}</span>
         <span className="muted">Question {index + 1} of {Math.min(total, questions.length)} · worth {POINTS[q.difficulty]}</span>
       </div>
       <QuestionView key={`${q.id}-${stealing}`} q={q} given={given} reveal={given !== undefined} onAnswer={answer} hidden={wrong && given === undefined ? [wrong] : []} large showMeta={false} />

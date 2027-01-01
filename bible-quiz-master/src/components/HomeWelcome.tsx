@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "./Art";
 import Link from "next/link";
 import { useState } from "react";
 import { dailyScore, liveStreak, nextStep } from "@/lib/next-step";
@@ -52,7 +53,7 @@ export function HomeWelcome() {
         </div>
         <div className="rounded-2xl bg-ink/5 p-4">
           <p className="eyebrow text-gold-ink">Streak</p>
-          <p className="mt-1 text-2xl font-bold"><span aria-hidden>🔥 </span>{streak} day{streak === 1 ? "" : "s"}</p>
+          <p className="mt-1 text-2xl font-bold"><Art e="🔥" className="mr-1 h-7 w-7 align-text-bottom" />{streak} day{streak === 1 ? "" : "s"}</p>
           <p className="mt-1 text-sm muted">{streak === 0 ? "Play any game today to start one." : `Best: ${Math.max(progress.streak.best, streak)} days`}</p>
         </div>
         <div className="rounded-2xl bg-ink/5 p-4">
