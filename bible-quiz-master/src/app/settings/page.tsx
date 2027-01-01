@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
@@ -89,7 +90,7 @@ export default function SettingsPage() {
           <div className="grid gap-2 sm:grid-cols-2">
             {GOAL_ORDER.map((g) => (
               <button key={g} type="button" aria-pressed={progress.profile.goal === g} onClick={() => updateProfile({ goal: g, onboarded: true })} className={`rounded-xl border-2 px-4 py-3 text-left ${progress.profile.goal === g ? "border-royal bg-royal-soft" : "border-ink/15 bg-surface"}`}>
-                <span className="block font-semibold"><span aria-hidden>{GOALS[g].icon} </span>{GOALS[g].label}</span>
+                <span className="block font-semibold"><Art e={GOALS[g].icon} className="mr-1 h-6 w-6 align-text-bottom" />{GOALS[g].label}</span>
                 <span className="text-sm muted">{GOALS[g].description}</span>
               </button>
             ))}

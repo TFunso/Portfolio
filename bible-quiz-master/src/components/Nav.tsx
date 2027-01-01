@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "./Art";
 import Link from "next/link";
 import { Icon, type IconName } from "./Icon";
 import { Lumi } from "./Lumi";
@@ -37,7 +38,7 @@ export function Header() {
         <div className="flex items-center gap-1.5 text-sm">
           {ready && progress.stats.games > 0 && (
             <Link href="/progress" className="hidden rounded-full border-2 border-edge bg-surface px-3 py-1 font-serif font-bold text-ink sm:inline-block" title={`${progress.xp} XP`}>
-              Lv {info.level} · 🔥 {progress.streak.current}
+              Lv {info.level} · <Art e="🔥" className="h-4 w-4 align-text-bottom" /> {progress.streak.current}
             </Link>
           )}
           <Link href="/settings" className="grid h-10 w-10 place-items-center rounded-lg hover:bg-white/10" aria-label="Settings">

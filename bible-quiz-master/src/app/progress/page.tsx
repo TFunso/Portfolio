@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import Link from "next/link";
 import { useProgress } from "@/components/ProgressProvider";
 import { ProgressBar } from "@/components/ProgressBar";
@@ -24,7 +25,7 @@ export default function ProgressPage() {
   if (p.stats.games === 0) {
     return (
       <div className="mx-auto max-w-xl space-y-4 text-center">
-        <p className="text-6xl" aria-hidden>⭐</p>
+        <p><Art e="⭐" className="h-20 w-20" /></p>
         <h1 className="text-3xl font-bold">Your progress lives here</h1>
         <p className="muted">Play any game to start earning XP, keeping a streak and collecting {BADGES.length} badges.</p>
         <Link href="/play" className="btn-gold">Start playing</Link>
@@ -64,7 +65,7 @@ export default function ProgressPage() {
           ["🏅", `${earned.length}/${BADGES.length}`, "Badges"],
         ].map(([icon, big, small]) => (
           <div key={String(small)} className="card p-4 text-center">
-            <span aria-hidden className="text-2xl">{icon}</span>
+            <Art e={String(icon)} className="mx-auto h-10 w-10" />
             <span className="block font-serif text-2xl font-bold">{big}</span>
             <span className="text-xs muted">{small}</span>
           </div>

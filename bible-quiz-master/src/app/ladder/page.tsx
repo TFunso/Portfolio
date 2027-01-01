@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import Link from "next/link";
 import { markStarted } from "@/lib/analytics";
 import { useEffect, useRef, useState } from "react";
@@ -152,7 +153,7 @@ export default function LadderPage() {
           </ul>
           <div className="grid grid-cols-2 gap-2">
             {LIFELINES.map((l) => (
-              <div key={l.id} className="rounded-xl bg-ink/5 p-3 text-sm"><span aria-hidden>{l.icon}</span> <strong>{l.label}</strong><br /><span className="muted">{l.help}</span></div>
+              <div key={l.id} className="rounded-xl bg-ink/5 p-3 text-sm"><Art e={l.icon} className="h-5 w-5 align-text-bottom" /> <strong>{l.label}</strong><br /><span className="muted">{l.help}</span></div>
             ))}
           </div>
           {progress.ladder.bestRung > 0 && <p className="text-sm">Your best: rung {progress.ladder.bestRung}, {fmt(progress.ladder.bestPoints)} points.</p>}
@@ -170,7 +171,7 @@ export default function LadderPage() {
       <div className="mx-auto max-w-2xl space-y-6">
         <section className="card text-center">
           <p className="eyebrow text-royal-ink">Jacob&apos;s Ladder</p>
-          <p className="mt-3 text-5xl" aria-hidden>{end.reason === "top" ? "✨" : end.reason === "walked" ? "🚶" : "🪜"}</p>
+          <p className="mt-3"><Art e={end.reason === "top" ? "✨" : end.reason === "walked" ? "🚶" : "🪜"} className="h-16 w-16" /></p>
           <h1 className="mt-2 text-3xl font-bold">
             {end.reason === "top" ? "You reached the top!" : end.reason === "walked" ? "You walked away" : end.reason === "empty" ? "The ladder ran out of questions" : "The climb is over"}
           </h1>
@@ -202,12 +203,12 @@ export default function LadderPage() {
             const off = used.includes(l.id) || revealed || (l.id === "skip" && !spareLeft);
             return (
               <button key={l.id} type="button" disabled={off} onClick={() => applyLifeline(l.id)} title={l.help} className={`chip ${l.id === "second" && secondArmed ? "border-royal bg-royal-soft text-royal-ink" : "border-ink/20 bg-surface"} disabled:opacity-40`}>
-                <span aria-hidden>{l.icon}</span> {l.label}{used.includes(l.id) ? " (used)" : ""}
+                <Art e={l.icon} className="h-5 w-5 align-text-bottom" /> {l.label}{used.includes(l.id) ? " (used)" : ""}
               </button>
             );
           })}
         </div>
-        {hint && <p className="notice">📜 Scripture hint: look in <strong>{hint}</strong>.</p>}
+        {hint && <p className="notice"><Art e="📜" className="mr-1 h-5 w-5 align-text-bottom" /> Scripture hint: look in <strong>{hint}</strong>.</p>}
         {secondArmed && <p className="rounded-xl bg-royal-soft px-4 py-2 text-sm text-royal-ink">Second chance is on: if you answer wrong, you can try again.</p>}
         <QuestionView key={q.id} q={q} given={given} reveal={revealed} hidden={hidden} onAnswer={answer} />
         <div className="flex flex-wrap justify-between gap-3">

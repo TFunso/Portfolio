@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useProgress } from "@/components/ProgressProvider";
@@ -10,7 +11,7 @@ function GameCard({ href, icon, title, body, meta, tone = "gold", cta }: { href:
   return (
     <Link href={href} className="card group flex flex-col gap-3 transition hover:-translate-y-0.5 hover:shadow-md">
       <div className="flex items-center gap-3">
-        <span aria-hidden className={`grid h-12 w-12 place-items-center rounded-xl text-2xl ${tone === "royal" ? "bg-royal-soft" : "bg-gold-soft"}`}>{icon}</span>
+        <span aria-hidden className={`grid h-14 w-14 place-items-center rounded-2xl border-2 border-edge ${tone === "royal" ? "bg-royal-soft" : "bg-gold-soft"}`}><Art e={icon} className="h-9 w-9" /></span>
         <h2 className="text-xl font-bold">{title}</h2>
       </div>
       <p className="text-sm muted">{body}</p>

@@ -1,4 +1,5 @@
 "use client";
+import { Art, StarRow } from "@/components/Art";
 import { PremiumBadge } from "@/components/PremiumBadge";
 import { markStarted } from "@/lib/analytics";
 import Link from "next/link";
@@ -69,7 +70,7 @@ export default function AdventureLevel() {
   if (phase === "intro" || phase === "loading" || phase === "error" || phase === "locked") {
     return (
       <div className="mx-auto max-w-xl space-y-5 text-center">
-        <span aria-hidden className="text-6xl">{level.icon}</span>
+        <Art e={level.icon} className="h-20 w-20" />
         <p className="eyebrow text-royal-ink">Level {level.id} · {level.subtitle}</p>
         <h1 className="text-3xl font-bold">{level.title}</h1>
         <p className="muted">{level.summary}</p>
@@ -91,9 +92,7 @@ export default function AdventureLevel() {
       <div className="mx-auto max-w-2xl space-y-6">
         <section className="card text-center">
           <p className="eyebrow text-royal-ink">Level {level.id}: {level.title}</p>
-          <p className="mt-3 text-5xl" aria-label={`${gains?.stars ?? 0} stars`}>
-            {[1, 2, 3].map((i) => <span key={i} aria-hidden className={i <= (gains?.stars ?? 0) ? "text-gold" : "text-ink/15"}>★</span>)}
-          </p>
+          <p className="mt-3"><StarRow n={gains?.stars ?? 0} className="h-14 w-14 animate-star" /></p>
           <p className="mt-2 font-serif text-5xl font-bold">{percent}%</p>
           <p className="mt-2 muted">{correct} of {questions.length} correct</p>
           <p className={`mt-3 font-semibold ${passedNow ? "text-ok" : "text-bad"}`}>
@@ -121,7 +120,7 @@ export default function AdventureLevel() {
   return (
     <div className="mx-auto max-w-2xl space-y-5">
       <div className="flex items-center justify-between text-sm">
-        <span className="font-semibold">{level.icon} {level.title} · {index + 1} of {questions.length}</span>
+        <span className="font-semibold"><Art e={level.icon} className="mr-1 h-6 w-6 align-text-bottom" /> {level.title} · {index + 1} of {questions.length}</span>
         <span className="muted">{correct} right</span>
       </div>
       <ProgressBar value={index + (revealed ? 1 : 0)} max={questions.length} tone="royal" />

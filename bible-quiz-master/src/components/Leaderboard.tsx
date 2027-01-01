@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "./Art";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { OPTION_SHAPES, OPTION_STYLES } from "@/components/compete";
@@ -153,7 +154,7 @@ export function Leaderboard() {
       </div>
 
       {snap.champions.length > 0 && (
-        <p className="card bg-gold-soft text-center">🏆 Last week&apos;s champion{snap.champions.length > 1 ? "s" : ""}: <strong>{snap.champions.map((c) => c.name).join(", ")}</strong> with {snap.champions[0].score.toLocaleString()} points</p>
+        <p className="card bg-gold-soft text-center"><Art e="🏆" className="mr-1 h-6 w-6 align-text-bottom" /> Last week&apos;s champion{snap.champions.length > 1 ? "s" : ""}: <strong>{snap.champions.map((c) => c.name).join(", ")}</strong> with {snap.champions[0].score.toLocaleString()} points</p>
       )}
 
       {!me ? (

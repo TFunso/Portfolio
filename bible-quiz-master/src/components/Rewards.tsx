@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "./Art";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { levelInfo, type Badge, type Gains } from "@/lib/progress";
@@ -33,7 +34,7 @@ export function BadgeIcon({ badge, earned = true, size = "md" }: { badge: Badge;
   const ring = badge.tier === "royal" ? "from-royal to-[#B79BFF]" : "from-gold to-[#FFE99A]";
   return (
     <span className={`grid shrink-0 place-items-center rounded-full bg-gradient-to-br p-[3px] ${earned ? ring : "from-ink/15 to-ink/15"} ${dims}`} aria-hidden>
-      <span className={`grid h-full w-full place-items-center rounded-full bg-surface ${earned ? "" : "opacity-40 grayscale"}`}>{badge.icon}</span>
+      <span className={`grid h-full w-full place-items-center rounded-full bg-surface ${earned ? "" : "opacity-40 grayscale"}`}><Art e={badge.icon} className="h-[72%] w-[72%]" /></span>
     </span>
   );
 }
@@ -62,7 +63,7 @@ export function Rewards({ gains, xpTotal }: { gains: Gains; xpTotal: number }) {
           <span className="font-sans text-base font-semibold muted">earned</span>
         </h2>
         <p className="rounded-full bg-ink/5 px-3 py-1 text-sm font-semibold">
-          <span aria-hidden>🔥 </span>{gains.streak}-day streak{gains.usedFreeze ? " (your weekly free pass covered a missed day)" : ""}
+          <Art e="🔥" className="mr-1 h-5 w-5 align-text-bottom" />{gains.streak}-day streak{gains.usedFreeze ? " (your weekly free pass covered a missed day)" : ""}
         </p>
       </div>
       {gains.breakdown.length > 0 && (
@@ -86,7 +87,7 @@ export function Rewards({ gains, xpTotal }: { gains: Gains; xpTotal: number }) {
           <div className="h-full rounded-full bg-gradient-to-r from-gold to-royal transition-all duration-700" style={{ width: `${info.percent}%` }} />
         </div>
       </div>
-      {gains.personalBest && <p className="rounded-xl bg-royal-soft px-4 py-2 text-sm font-semibold text-royal-ink">🏅 {gains.personalBest}</p>}
+      {gains.personalBest && <p className="rounded-xl bg-royal-soft px-4 py-2 text-sm font-semibold text-royal-ink"><Art e="🏅" className="mr-1 h-5 w-5 align-text-bottom" /> {gains.personalBest}</p>}
       {gains.newBadges.length > 0 && (
         <div>
           <p className="label">New badge{gains.newBadges.length > 1 ? "s" : ""}</p>

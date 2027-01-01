@@ -1,4 +1,5 @@
 "use client";
+import { Art } from "@/components/Art";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Board, OPTION_SHAPES, OPTION_STYLES, act, useCompetition, useCountdown } from "@/components/compete";
@@ -83,7 +84,7 @@ export default function PlayerScreen({ params }: { params: { code: string } }) {
 
       {snap.state === "lobby" && (
         <div className="card space-y-3 text-center" role="status">
-          <p className="text-5xl" aria-hidden>🙌</p>
+          <p><Art e="🙌" className="h-16 w-16" /></p>
           <p className="text-xl font-bold">You&apos;re in!</p>
           <p className="muted">Watch the big screen. The game starts soon.</p>
           <p className="text-sm muted">{snap.playerCount} player{snap.playerCount === 1 ? "" : "s"} here</p>
@@ -114,7 +115,7 @@ export default function PlayerScreen({ params }: { params: { code: string } }) {
       {snap.state === "reveal" && (
         <div className="space-y-4" role="status">
           <div className={`card text-center ${snap.myAnswer?.correct ? "bg-ok-soft" : "bg-bad-soft"}`}>
-            <p className="text-4xl" aria-hidden>{snap.myAnswer?.correct ? "🎉" : snap.myAnswer ? "😮" : "⏰"}</p>
+            <p><Art e={snap.myAnswer?.correct ? "🎉" : snap.myAnswer ? "😮" : "⏰"} className="h-14 w-14" /></p>
             <p className="text-2xl font-bold">{snap.myAnswer?.correct ? `Correct! +${snap.myAnswer.points}` : snap.myAnswer ? "Not this time" : "Time's up"}</p>
             <p className="mt-1">Answer: <strong>{snap.reveal?.answer}</strong> <span className="text-sm muted">({snap.reveal?.reference})</span></p>
             {me.rank && <p className="mt-2 text-sm">You&apos;re <strong>#{me.rank}</strong> of {snap.playerCount}</p>}
@@ -125,7 +126,7 @@ export default function PlayerScreen({ params }: { params: { code: string } }) {
 
       {snap.state === "finished" && (
         <div className="space-y-4 text-center">
-          <p className="text-5xl" aria-hidden>{me.rank === 1 ? "🏆" : me.rank && me.rank <= 3 ? "🏅" : "🙏"}</p>
+          <p><Art e={me.rank === 1 ? "🏆" : me.rank && me.rank <= 3 ? "🏅" : "🙏"} className="h-16 w-16" /></p>
           <p className="text-2xl font-bold">You finished #{me.rank} with {me.score.toLocaleString()} points</p>
           <div className="text-left"><Board rows={snap.leaderboard} highlight={me.id} teams={snap.teamStandings} /></div>
           <Link href="/play" className="btn-gold">Keep playing</Link>
