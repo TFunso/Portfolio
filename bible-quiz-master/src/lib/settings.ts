@@ -7,7 +7,7 @@ export interface DisplaySettings {
 }
 
 export const SETTINGS_KEY = "bqm-settings";
-export const DEFAULT_DISPLAY: DisplaySettings = { theme: "system", text: "normal", motion: "system", sound: true };
+export const DEFAULT_DISPLAY: DisplaySettings = { theme: "light", text: "normal", motion: "system", sound: true };
 
 export function readDisplay(): DisplaySettings {
   if (typeof window === "undefined") return DEFAULT_DISPLAY;
@@ -26,7 +26,7 @@ export function applyDisplay(s: DisplaySettings) {
   if (s.motion === "system") delete html.dataset.motion;
   else html.dataset.motion = s.motion;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", dark ? "#0B1222" : "#14213D");
+  if (meta) meta.setAttribute("content", dark ? "#3A2C84" : "#235CC4");
 }
 
 export function saveDisplay(s: DisplaySettings) {
@@ -44,4 +44,4 @@ export function prefersReducedMotion(): boolean {
 }
 
 /** Runs inline in <head> before first paint. Must stay self-contained (no imports). */
-export const PREPAINT_SCRIPT = `(function(){try{var s=JSON.parse(localStorage.getItem("${SETTINGS_KEY}")||"{}");var h=document.documentElement;var d=s.theme==="dark"||((!s.theme||s.theme==="system")&&matchMedia("(prefers-color-scheme: dark)").matches);if(d)h.classList.add("dark");h.dataset.text=s.text||"normal";if(s.motion&&s.motion!=="system")h.dataset.motion=s.motion;}catch(e){}})();`;
+export const PREPAINT_SCRIPT = `(function(){try{var s=JSON.parse(localStorage.getItem("${SETTINGS_KEY}")||"{}");var h=document.documentElement;var d=s.theme==="dark"||(s.theme==="system"&&matchMedia("(prefers-color-scheme: dark)").matches);if(d)h.classList.add("dark");h.dataset.text=s.text||"normal";if(s.motion&&s.motion!=="system")h.dataset.motion=s.motion;}catch(e){}})();`;

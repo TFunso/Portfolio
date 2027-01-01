@@ -5,6 +5,7 @@ import { isCorrect } from "@/lib/quiz";
 import type { QuizQuestion } from "@/lib/types";
 
 export const LETTERS = "ABCDEFGH";
+const LETTER_COLORS = ["bg-[#2F6FE0]", "bg-[#D6335A]", "bg-[#7648E2]", "bg-[#C2620A]"];
 
 export function Verse({ q }: { q: Pick<QuizQuestion, "verseText" | "reference"> }) {
   return (
@@ -65,7 +66,7 @@ export function QuestionView({ q, given, reveal, onAnswer, hidden = [], large, s
           {TYPES[q.type]} · {DIFFICULTIES[q.difficulty]} · {CATEGORIES[q.category] ?? q.category}
         </p>
       )}
-      <Heading className={`mt-2 font-sans font-semibold leading-snug ${large ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl"}`}>{q.question}</Heading>
+      <Heading className={`mt-2 font-serif font-bold leading-snug ${large ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl"}`}>{q.question}</Heading>
       {q.status !== "verified" && showMeta && <p className="mt-1 text-xs text-ink/50">Passed the automatic KJV check; awaiting human review.</p>}
 
       {q.type === "fib" ? (
@@ -75,9 +76,10 @@ export function QuestionView({ q, given, reveal, onAnswer, hidden = [], large, s
           {q.options.map((opt, i) => {
             const gone = hidden.includes(opt);
             const selected = given === opt;
-            let style = selected ? "border-primary bg-ink/5" : "border-ink/15 bg-surface hover:border-ink/50";
+            let style = selected ? "border-edge bg-royal-soft" : "border-edge bg-surface hover:brightness-105";
             if (reveal && opt === q.answer) style = "border-ok bg-ok-soft";
             else if (reveal && selected) style = "border-bad bg-bad-soft animate-shake";
+            else if (reveal) style = "border-edge bg-surface opacity-60";
             return (
               <button
                 key={opt}
@@ -85,9 +87,9 @@ export function QuestionView({ q, given, reveal, onAnswer, hidden = [], large, s
                 disabled={reveal || gone}
                 aria-pressed={selected}
                 onClick={() => onAnswer(opt)}
-                className={`flex items-center gap-3 rounded-xl border-2 text-left transition ${large ? "min-h-[64px] px-5 py-4 text-lg" : "min-h-[52px] px-4 py-3"} ${style} ${gone ? "invisible" : ""}`}
+                className={`flex items-center gap-3 rounded-2xl border-[3px] font-bold text-left shadow-btn transition active:translate-y-1 active:shadow-btn-down disabled:active:translate-y-0 ${large ? "min-h-[64px] px-5 py-4 text-lg" : "min-h-[52px] px-4 py-3"} ${style} ${gone ? "invisible" : ""}`}
               >
-                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-ink/10 text-sm font-bold">{LETTERS[i]}</span>
+                <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-xl border-2 border-edge font-serif font-extrabold text-white ${LETTER_COLORS[i % 4]}`}>{LETTERS[i]}</span>
                 <span>{opt}</span>
               </button>
             );

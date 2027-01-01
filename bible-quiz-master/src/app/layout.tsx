@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import Script from "next/script";
+import { Baloo_2, Nunito } from "next/font/google";
 import { BottomTabs, Header } from "@/components/Nav";
 import { ProgressProvider } from "@/components/ProgressProvider";
 import { ServiceWorker } from "@/components/ServiceWorker";
@@ -8,6 +9,10 @@ import { SourceCapture } from "@/components/SourceCapture";
 import { emailEnabled } from "@/lib/email";
 import { PREPAINT_SCRIPT } from "@/lib/settings";
 import "./globals.css";
+
+// Self-hosted at build time, so pages never call Google from the visitor's browser.
+const display = Baloo_2({ subsets: ["latin"], variable: "--font-display" });
+const body = Nunito({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
   title: { default: "Bible Quiz Master", template: "%s | Bible Quiz Master" },
@@ -17,11 +22,11 @@ export const metadata: Metadata = {
   appleWebApp: { capable: true, title: "Bible Quiz" },
 };
 
-export const viewport: Viewport = { themeColor: "#14213D", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#235CC4", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: PREPAINT_SCRIPT }} />
         {/* The browser can offer the install before the page is interactive, so keep the offer. */}
@@ -36,7 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main" className="mx-auto w-full max-w-5xl flex-1 px-4 pb-24 pt-6 md:pb-10">
             {children}
           </main>
-          <footer className="no-print mb-16 border-t border-ink/10 py-6 text-center text-sm text-ink/60 md:mb-0">
+          <footer className="no-print mb-16 border-t-[3px] border-edge bg-surface py-6 text-center text-sm text-ink/70 md:mb-0">
             <p>Scripture quotations are from the King James Version (public domain in the United States).</p>
             <p className="mt-2 space-x-4">
               <Link href="/install" className="underline">Get the app</Link>

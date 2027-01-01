@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { Icon, type IconName } from "./Icon";
+import { Lumi } from "./Lumi";
 import { usePathname } from "next/navigation";
 import { levelInfo } from "@/lib/progress";
 import { useProgress } from "./ProgressProvider";
@@ -20,10 +21,10 @@ export function Header() {
   const { progress, ready, me } = useProgress();
   const info = levelInfo(progress.xp);
   return (
-    <header className="no-print sticky top-0 z-40 border-b border-white/10 bg-brand text-on-brand">
+    <header className="no-print sticky top-0 z-40 border-b-[3px] border-edge bg-brand text-on-brand">
       <nav className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-2.5" aria-label="Main">
         <Link href="/" className="flex items-center gap-2 font-serif text-lg font-bold">
-          <span aria-hidden className="grid h-8 w-8 place-items-center rounded-lg bg-gold text-[#14213D]">✦</span>
+          <Lumi className="h-9 w-9" />
           <span className="hidden min-[380px]:inline">Bible Quiz Master</span>
         </Link>
         <div className="hidden items-center gap-1 text-sm md:flex">
@@ -35,7 +36,7 @@ export function Header() {
         </div>
         <div className="flex items-center gap-1.5 text-sm">
           {ready && progress.stats.games > 0 && (
-            <Link href="/progress" className="hidden rounded-full bg-white/10 px-3 py-1.5 font-semibold sm:inline-block" title={`${progress.xp} XP`}>
+            <Link href="/progress" className="hidden rounded-full border-2 border-edge bg-surface px-3 py-1 font-serif font-bold text-ink sm:inline-block" title={`${progress.xp} XP`}>
               Lv {info.level} · 🔥 {progress.streak.current}
             </Link>
           )}
@@ -48,7 +49,7 @@ export function Header() {
           {me?.user ? (
             <Link href="/account" className="rounded-lg px-3 py-2 hover:bg-white/10">Account</Link>
           ) : me?.paid ? null : (
-            <Link href="/pricing" className="rounded-lg bg-gold px-3 py-2 font-semibold text-[#14213D] hover:brightness-105">Upgrade</Link>
+            <Link href="/pricing" className="rounded-xl border-2 border-edge bg-gold px-3 py-1.5 font-serif font-bold text-[#2A1C5E] shadow-btn hover:brightness-105">Upgrade</Link>
           )}
         </div>
       </nav>
@@ -60,14 +61,14 @@ export function BottomTabs() {
   const path = usePathname() ?? "/";
   if (path.startsWith("/compete/host") || path.startsWith("/print") || path.startsWith("/certificate")) return null;
   return (
-    <nav className="no-print fixed inset-x-0 bottom-0 z-40 border-t border-ink/10 bg-surface/95 backdrop-blur md:hidden" aria-label="Sections">
+    <nav className="no-print fixed inset-x-0 bottom-0 z-40 border-t-[3px] border-edge bg-surface md:hidden" aria-label="Sections">
       <ul className="mx-auto grid max-w-lg grid-cols-5">
         {SECTIONS.map((s) => {
           const active = isActive(path, s.match);
           return (
             <li key={s.href}>
-              <Link href={s.href} aria-current={active ? "page" : undefined} className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-xs ${active ? "font-semibold text-royal-ink" : "text-ink/70"}`}>
-                <Icon name={s.icon} className="h-5 w-5" />
+              <Link href={s.href} aria-current={active ? "page" : undefined} className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-xs ${active ? "bg-royal-soft font-extrabold text-royal-ink" : "font-bold text-ink/70"}`}>
+                <Icon name={s.icon} className={`h-7 w-7 transition-transform ${active ? "scale-110" : ""}`} />
                 {s.label}
               </Link>
             </li>
