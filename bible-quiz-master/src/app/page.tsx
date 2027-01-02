@@ -3,6 +3,7 @@ import { HomeWelcome } from "@/components/HomeWelcome";
 import { Icon, type IconName } from "@/components/Icon";
 import { InstallCard } from "@/components/InstallApp";
 import { Lumi } from "@/components/Lumi";
+import { SignupCard } from "@/components/SignupCard";
 import { bankStats } from "@/lib/server-bank";
 
 const choices: { href: string; icon: IconName; title: string; body: string; cta: string; tone: "royal" | "gold" | "brand" }[] = [
@@ -47,6 +48,8 @@ export default function Home() {
       </section>
 
       <HomeWelcome />
+
+      <SignupCard />
 
       <InstallCard />
 

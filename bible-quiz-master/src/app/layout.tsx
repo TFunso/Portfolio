@@ -4,6 +4,7 @@ import Script from "next/script";
 import { Baloo_2, Nunito } from "next/font/google";
 import { BottomTabs, Header } from "@/components/Nav";
 import { ProgressProvider } from "@/components/ProgressProvider";
+import { SignupEnabled } from "@/components/SignupCard";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import { SourceCapture } from "@/components/SourceCapture";
 import { emailEnabled } from "@/lib/email";
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-3 focus:py-2">
           Skip to content
         </a>
+        <SignupEnabled enabled={emailEnabled()}>
         <ProgressProvider>
           <Header />
           <main id="main" className="mx-auto w-full max-w-5xl flex-1 px-4 pb-24 pt-6 md:pb-10">
@@ -61,6 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </footer>
           <BottomTabs />
         </ProgressProvider>
+        </SignupEnabled>
         <ServiceWorker />
         <SourceCapture />
         {/* Vercel Web Analytics: cookieless page-view counts. Only served on Vercel deployments. */}

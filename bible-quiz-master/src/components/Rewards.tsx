@@ -7,6 +7,7 @@ import { prefersReducedMotion } from "@/lib/settings";
 import { play } from "@/lib/sound";
 import { Icon } from "./Icon";
 import { Lumi } from "./Lumi";
+import { SignupCard } from "./SignupCard";
 
 const COLORS = ["#FFD23F", "#FF5F7E", "#3F8CFF", "#8B5CF6", "#52C93F"];
 
@@ -48,66 +49,69 @@ export function Rewards({ gains, xpTotal }: { gains: Gains; xpTotal: number }) {
     if (celebrate) play("win");
   }, [celebrate]);
   return (
-    <section className="card space-y-4 animate-slide-up" aria-labelledby="rewards">
-      <Confetti fire={celebrate} />
-      {celebrate && (
-        <div aria-hidden className="flex items-end justify-center gap-2">
-          <Icon name="star" className="h-14 w-14 animate-star" />
-          <Lumi className="h-28 w-28 animate-bob" />
-          <Icon name="star" className="h-14 w-14 animate-star [animation-delay:.25s]" />
+    <>
+      <section className="card space-y-4 animate-slide-up" aria-labelledby="rewards">
+        <Confetti fire={celebrate} />
+        {celebrate && (
+          <div aria-hidden className="flex items-end justify-center gap-2">
+            <Icon name="star" className="h-14 w-14 animate-star" />
+            <Lumi className="h-28 w-28 animate-bob" />
+            <Icon name="star" className="h-14 w-14 animate-star [animation-delay:.25s]" />
+          </div>
+        )}
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <h2 id="rewards" className="flex items-center gap-3 text-xl font-bold">
+            <span className="rounded-full bg-gold px-4 py-1.5 font-sans text-2xl font-extrabold text-[#14213D] shadow-sm animate-pop-in">+{gains.xp} XP</span>
+            <span className="font-sans text-base font-semibold muted">earned</span>
+          </h2>
+          <p className="rounded-full bg-ink/5 px-3 py-1 text-sm font-semibold">
+            <Art e="🔥" className="mr-1 h-5 w-5 align-text-bottom" />{gains.streak}-day streak{gains.usedFreeze ? " (your weekly free pass covered a missed day)" : ""}
+          </p>
         </div>
-      )}
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <h2 id="rewards" className="flex items-center gap-3 text-xl font-bold">
-          <span className="rounded-full bg-gold px-4 py-1.5 font-sans text-2xl font-extrabold text-[#14213D] shadow-sm animate-pop-in">+{gains.xp} XP</span>
-          <span className="font-sans text-base font-semibold muted">earned</span>
-        </h2>
-        <p className="rounded-full bg-ink/5 px-3 py-1 text-sm font-semibold">
-          <Art e="🔥" className="mr-1 h-5 w-5 align-text-bottom" />{gains.streak}-day streak{gains.usedFreeze ? " (your weekly free pass covered a missed day)" : ""}
-        </p>
-      </div>
-      {gains.breakdown.length > 0 && (
-        <ul className="space-y-1 text-sm">
-          {gains.breakdown.map((b) => (
-            <li key={b.label} className="flex justify-between">
-              <span className="muted">{b.label}</span>
-              <span className="font-semibold">+{b.xp}</span>
-            </li>
-          ))}
-        </ul>
-      )}
-      <div>
-        <div className="mb-1 flex justify-between text-xs font-semibold">
-          <span className={levelUp ? "rounded-full bg-royal px-2 py-0.5 text-white" : ""}>{levelUp ? `Level up! Level ${info.level}: ${info.title}` : `Level ${info.level}: ${info.title}`}</span>
-          <span className="muted">
-            {info.xpIntoLevel}/{info.xpForNext} XP
-          </span>
-        </div>
-        <div className="h-2.5 overflow-hidden rounded-full bg-ink/10" role="progressbar" aria-valuenow={info.percent} aria-valuemin={0} aria-valuemax={100} aria-label="Progress to next level">
-          <div className="h-full rounded-full bg-gradient-to-r from-gold to-royal transition-all duration-700" style={{ width: `${info.percent}%` }} />
-        </div>
-      </div>
-      {gains.personalBest && <p className="rounded-xl bg-royal-soft px-4 py-2 text-sm font-semibold text-royal-ink"><Art e="🏅" className="mr-1 h-5 w-5 align-text-bottom" /> {gains.personalBest}</p>}
-      {gains.newBadges.length > 0 && (
-        <div>
-          <p className="label">New badge{gains.newBadges.length > 1 ? "s" : ""}</p>
-          <ul className="grid gap-3 sm:grid-cols-2">
-            {gains.newBadges.map((b) => (
-              <li key={b.id} className="flex items-center gap-3 rounded-xl bg-ink/5 p-3 animate-pop-in">
-                <BadgeIcon badge={b} />
-                <span>
-                  <span className="block font-semibold">{b.name}</span>
-                  <span className="text-sm muted">{b.description}</span>
-                </span>
+        {gains.breakdown.length > 0 && (
+          <ul className="space-y-1 text-sm">
+            {gains.breakdown.map((b) => (
+              <li key={b.label} className="flex justify-between">
+                <span className="muted">{b.label}</span>
+                <span className="font-semibold">+{b.xp}</span>
               </li>
             ))}
           </ul>
-          <Link href="/progress" className="mt-3 inline-block text-sm font-semibold underline">
-            See all your badges
-          </Link>
+        )}
+        <div>
+          <div className="mb-1 flex justify-between text-xs font-semibold">
+            <span className={levelUp ? "rounded-full bg-royal px-2 py-0.5 text-white" : ""}>{levelUp ? `Level up! Level ${info.level}: ${info.title}` : `Level ${info.level}: ${info.title}`}</span>
+            <span className="muted">
+              {info.xpIntoLevel}/{info.xpForNext} XP
+            </span>
+          </div>
+          <div className="h-2.5 overflow-hidden rounded-full bg-ink/10" role="progressbar" aria-valuenow={info.percent} aria-valuemin={0} aria-valuemax={100} aria-label="Progress to next level">
+            <div className="h-full rounded-full bg-gradient-to-r from-gold to-royal transition-all duration-700" style={{ width: `${info.percent}%` }} />
+          </div>
         </div>
-      )}
-    </section>
+        {gains.personalBest && <p className="rounded-xl bg-royal-soft px-4 py-2 text-sm font-semibold text-royal-ink"><Art e="🏅" className="mr-1 h-5 w-5 align-text-bottom" /> {gains.personalBest}</p>}
+        {gains.newBadges.length > 0 && (
+          <div>
+            <p className="label">New badge{gains.newBadges.length > 1 ? "s" : ""}</p>
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {gains.newBadges.map((b) => (
+                <li key={b.id} className="flex items-center gap-3 rounded-xl bg-ink/5 p-3 animate-pop-in">
+                  <BadgeIcon badge={b} />
+                  <span>
+                    <span className="block font-semibold">{b.name}</span>
+                    <span className="text-sm muted">{b.description}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <Link href="/progress" className="mt-3 inline-block text-sm font-semibold underline">
+              See all your badges
+            </Link>
+          </div>
+        )}
+      </section>
+      <SignupCard />
+    </>
   );
 }
 
