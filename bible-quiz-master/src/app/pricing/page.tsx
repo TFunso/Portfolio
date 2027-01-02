@@ -95,6 +95,14 @@ export default async function Pricing() {
         </div>
       </section>
 
+      <section className="card flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h2 className="text-xl font-bold">Planning your 2027?</h2>
+          <p className="mt-1 muted">Our sister shop, The Abiding Year, has a Christian planner for the new year.</p>
+        </div>
+        <a href="https://theabidingyear.com/products/abiding-year-2027-planner?utm_source=quiz&utm_content=pricing" className="btn-ghost">See the 2027 planner</a>
+      </section>
+
       <section className="mx-auto max-w-2xl space-y-4">
         <h2 className="text-2xl font-bold">Questions</h2>
         <details className="card"><summary className="cursor-pointer font-semibold">Is it a subscription?</summary><p className="mt-2 muted">No. You pay once and get a year. Nothing renews automatically; we&apos;ll never charge you again unless you choose to buy again.</p></details>
