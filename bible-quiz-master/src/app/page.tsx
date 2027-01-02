@@ -32,14 +32,14 @@ export default function Home() {
         <h1 className={`relative mx-auto mt-3 max-w-2xl text-4xl font-extrabold leading-tight text-white sm:text-6xl ${OUTLINE}`}>
           Learn the Bible. <span className="text-[#FFD23F]">Play. Compete.</span>
         </h1>
-        <div className="relative mx-auto mt-5 flex max-w-xl items-end gap-3 text-left">
-          <Lumi className="h-28 w-28 shrink-0 animate-bob sm:h-36 sm:w-36" />
+        <div className="relative mx-auto mt-5 flex max-w-xl flex-col items-center gap-3 text-center min-[380px]:flex-row min-[380px]:items-end min-[380px]:text-left">
+          <Lumi className="h-24 w-24 shrink-0 animate-bob min-[380px]:h-28 min-[380px]:w-28 sm:h-36 sm:w-36" />
           <p className="rounded-2xl border-[3px] border-edge bg-surface px-4 py-3 text-sm font-bold text-ink shadow-card sm:text-base">
             Bible quizzes and games for children, teens and adults, from beginners to competition players. Every question is tied to a verse you can read.
           </p>
         </div>
         <div className="relative mx-auto mt-6 flex max-w-xl flex-col justify-center gap-4 sm:flex-row">
-          <Link href="/play" className="btn-gold py-4 text-2xl font-extrabold">▶ Start Playing Free</Link>
+          <Link href="/play" className="btn-gold py-4 text-xl font-extrabold min-[380px]:text-2xl">▶ Start Playing Free</Link>
           <Link href="/daily" className="btn bg-[#7648E2] py-4 text-lg text-white hover:brightness-110">Today&apos;s Daily Challenge</Link>
         </div>
         <p className="relative mx-auto mt-6 inline-block rounded-full border-2 border-edge bg-surface px-4 py-1 text-sm font-bold text-ink">
