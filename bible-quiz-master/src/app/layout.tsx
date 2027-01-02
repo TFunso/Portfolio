@@ -14,7 +14,13 @@ import "./globals.css";
 const display = Baloo_2({ subsets: ["latin"], variable: "--font-display" });
 const body = Nunito({ subsets: ["latin"], variable: "--font-body" });
 
+// The picture WhatsApp, Facebook and others show when a link to the app is shared.
+const shareImage = { url: "/share-banner.jpg", width: 1200, height: 630, alt: "Bible Quiz Master: free to play, for all ages" };
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://quiz.theabidingyear.com"),
+  openGraph: { type: "website", siteName: "Bible Quiz Master", images: [shareImage] },
+  twitter: { card: "summary_large_image", images: [shareImage] },
   title: { default: "Bible Quiz Master", template: "%s | Bible Quiz Master" },
   description: "Learn, play and compete with Bible quizzes from Genesis to Revelation. Every question is tied to a verse and checked against the King James text.",
   manifest: "/manifest.webmanifest",
