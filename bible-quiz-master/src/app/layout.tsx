@@ -59,6 +59,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/unlock" className="underline">Enter a code</Link>
               <Link href="/churches" className="underline">For churches</Link>
               {emailEnabled() && <Link href="/free-questions" className="underline">Free PDF</Link>}
+              <a href="https://theabidingyear.com/?utm_source=quiz&utm_content=footer" className="underline">Planners</a>
             </p>
           </footer>
           <BottomTabs />

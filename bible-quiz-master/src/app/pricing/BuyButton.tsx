@@ -4,12 +4,30 @@ import { useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { currentSource } from "@/lib/sources";
 
+/** Set while someone is creating an account in order to buy. */
+export const BUYING = "bqm-buying";
+
 export function BuyButton({ product, label, className = "btn-gold" }: { product: string; label: string; className?: string }) {
   const { me } = useProgress();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   if (!me) return <span className={`${className} w-full opacity-60`}>{label}</span>;
-  if (!me.user) return <Link href="/account" className={`${className} w-full`}>Sign in to buy</Link>;
+  if (!me.user) {
+    // Buying needs an account, so say what comes next and remember they were on the way to checkout.
+    const remember = () => {
+      try {
+        localStorage.setItem(BUYING, "1");
+      } catch {
+        /* storage blocked: the account page just won't offer the way back */
+      }
+    };
+    return (
+      <div className="space-y-3">
+        <Link href="/account" onClick={remember} className={`${className} w-full`}>{label}</Link>
+        <p className="text-center text-xs muted">First a free account with your email, then secure checkout.</p>
+      </div>
+    );
+  }
 
   const buy = async () => {
     setBusy(true);

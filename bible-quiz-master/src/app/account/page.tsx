@@ -5,6 +5,7 @@ import { Suspense, useEffect, useState } from "react";
 import { useProgress } from "@/components/ProgressProvider";
 import { newProgress } from "@/lib/progress";
 import { browserSupabase } from "@/lib/supabase/browser";
+import { BUYING } from "@/app/pricing/BuyButton";
 
 const PLAN_NAME = { free: "Free", premium: "Premium", church: "Church" } as const;
 
@@ -36,8 +37,16 @@ function Account() {
   const [state, setState] = useState<"idle" | "sending" | "sent" | "verifying">("idle");
   const [error, setError] = useState<string | null>(params.get("error") === "link" ? "That sign-in link has expired or was already used. Send yourself a new one." : null);
   const [inApp, setInApp] = useState(false);
+  const [buying, setBuying] = useState(false);
   const sb = browserSupabase();
   useEffect(() => {
+    try {
+      // A finished purchase ends the reminder.
+      if (justPaid) localStorage.removeItem(BUYING);
+      else setBuying(localStorage.getItem(BUYING) === "1");
+    } catch {
+      /* storage blocked */
+    }
     setInApp(window.matchMedia("(display-mode: standalone)").matches || (navigator as { standalone?: boolean }).standalone === true);
     try {
       const p = JSON.parse(localStorage.getItem(PENDING) ?? "null") as { email: string; at: number } | null;
@@ -48,7 +57,7 @@ function Account() {
     } catch {
       forget();
     }
-  }, []);
+  }, [justPaid]);
   useEffect(() => {
     if (me?.user) forget();
   }, [me]);
@@ -100,6 +109,7 @@ function Account() {
     return (
       <div className="mx-auto max-w-xl space-y-6">
         <div>
+          {buying && <p className="eyebrow text-royal-ink">Step 1 of 2, then secure checkout</p>}
           <h1 className="text-3xl font-bold">Sign in or create an account</h1>
           <p className="mt-2 muted">Free. Keeps your progress, streak and badges on every device, and links your purchases and ebook code to you. No password: we email you a sign-in link.</p>
         </div>
@@ -160,6 +170,12 @@ function Account() {
         <p className={`notice ${me.paid ? "bg-ok-soft" : ""}`} role="status">
           {me.paid ? "Thank you! Your purchase is active." : waited >= 10 ? "Payment received. Your access is taking longer than usual to appear; refresh in a minute, or contact us with your Stripe receipt." : "Thank you! Confirming your payment with Stripe…"}
         </p>
+      )}
+      {buying && me.plan === "free" && (
+        <section className="card space-y-3 border-gold bg-gold-soft">
+          <h2 className="text-xl font-bold">Step 2 of 2: finish your purchase</h2>
+          <Link href="/pricing" className="btn-gold">Continue to checkout</Link>
+        </section>
       )}
       <section className="card space-y-2">
         <p className="text-sm muted">Signed in as</p>
