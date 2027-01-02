@@ -26,7 +26,7 @@ export function Header() {
       <nav className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-2.5" aria-label="Main">
         <Link href="/" className="flex items-center gap-2 font-serif text-lg font-bold">
           <Lumi className="h-9 w-9" />
-          <span className="hidden min-[380px]:inline">Bible Quiz Master</span>
+          <span className="text-sm leading-tight min-[380px]:text-lg">Bible Quiz Master</span>
         </Link>
         <div className="hidden items-center gap-1 text-sm md:flex">
           {SECTIONS.map((s) => (
